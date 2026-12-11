@@ -381,3 +381,18 @@ describe('lesson system 2.0', () => {
     expect(home.totalUnits).toBe(content.unitsForCategory('BB').filter((u) => u.pool !== 'drill').length);
   });
 });
+
+describe('admin accounts', () => {
+  it('keep their merit on days they do not train', async () => {
+    const u = (await store.getUser('u1'))!;
+    u.streak.lastDay = '2026-11-02';
+    u.game = { ...u.game, merit: 1000, decayedThrough: '2026-11-02' };
+    await store.saveUser(u);
+    premiumSettings.emails = ['aynur@example.az'];
+    now = T0 + 10 * DAY;
+    try {
+      expect((await getMe(ctx(), 'u1')).rank.merit).toBe(1000);
+    } finally { premiumSettings.emails = []; }
+    expect((await getMe(ctx(), 'u1')).rank.merit).toBeLessThan(1000);
+  });
+});

@@ -18,7 +18,7 @@ import {
 } from './military';
 import { isLearned, newSrsState, priority, readingMs, retrievability, schedule, toGrade } from './srs';
 import type { Store } from './store';
-import { DAY, HOUR, MINUTE, dayKey, dayStart, daysBetween, periodEnd, periodStartKey } from './time';
+import { DAY, HOUR, MINUTE, addDays, dayKey, dayStart, daysBetween, periodEnd, periodStartKey } from './time';
 import { displayRankCode } from './memoryStore';
 import { seededRandom } from './random';
 import type {
@@ -80,7 +80,9 @@ async function loadUser(ctx: EngineCtx, userId: string): Promise<UserRecord> {
   // Accounts created before ranks existed get a fresh record; then inactivity is charged up to yesterday.
   u.game = u.game ? { ...freshGame(ctx.now), ...u.game } : freshGame(ctx.now);
   u.fullName ??= null;
-  u.game = applyDecay(u.game, u.streak, ctx.now);
+  // Admin accounts (the Premium-by-email list) keep their merit on days they do not train.
+  const admin = premiumSettings.emails.includes((u.email ?? '').trim().toLowerCase());
+  u.game = admin ? { ...u.game, decayedThrough: addDays(today, -1) } : applyDecay(u.game, u.streak, ctx.now);
   return u;
 }
 
