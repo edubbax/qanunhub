@@ -2825,5 +2825,39 @@
  "konstitusiya-bb196a-8": {
   "explanation": "Konstitusiyanın 8-ci maddəsi: Prezident Azərbaycan Respublikasının TƏRƏFDAR ÇIXDIĞI beynəlxalq müqavilələrə riayət olunmasının təminatçısıdır — bütün beynəlxalq müqavilələrin deyil.",
   "note": "açar B; izah"
+ },
+ "konstitusiya-bb196a-140": {
+  "options": [
+   "qanun",
+   "fərman",
+   "sərəncam",
+   "referendum aktı"
+  ],
+  "answer": [
+   3
+  ],
+  "expect": "referendum aktı",
+  "note": "Mənbədə düzgün cavab «qərar» idi; sərhədlər yalnız referendumla dəyişdirilə bilər (m. 3.II.2)"
+ },
+ "karguzarliq-919e39-101": {
+  "options": [
+   "Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə",
+   "Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi",
+   "Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin",
+   "Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyindən"
+  ],
+  "answer": [
+   0
+  ],
+  "expect": "Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə",
+  "note": "Mənbədə A, B, C üçü də yönlük halda idi; variantlar hal şəkilçisinə görə fərqlənəcək şəkildə düzəldildi (bənd 17.2)"
+ },
+ "informasiya-1fa27c-30": {
+  "stem": "Bələdiyyələr öz İnternet informasiya ehtiyatlarını Qanun dərc olunduqdan sonra ən geci nə qədər müddətdə formalaşdırmalıdır?",
+  "note": "Sual konteksti olmadan («bu ehtiyatları») verilmişdi"
+ },
+ "informasiya-1fa27c-31": {
+  "stem": "Publik hüquqi şəxslər və sosial sahələrdə xidmət göstərən özəl qurumlar öz İnternet informasiya ehtiyatlarını Qanun dərc olunduqdan sonra ən geci nə qədər müddətdə yaratmalıdır?",
+  "note": "Sual konteksti olmadan verilmişdi"
  }
 }
