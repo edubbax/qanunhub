@@ -12,8 +12,9 @@ import {
   AVAILABLE_CATEGORIES, AppError, SAMPLE_EMAIL_SUFFIX, CATEGORIES, COMING_SOON_CATEGORIES, EXAM_FORMATS, SUBGROUPS, answer, complete, getHome, getLeaderboard, getMe, getPath, getWeakTopics,
   grantPremium, isAppError, reportItem, startFinal, startLesson, startMock, startDrill, startReview, startSection, startWeak, updateProfile,
   adminCompetitions, createCompetition, finishCompetitionNow, getCertificate, getStandings, listCompetitions, recordConfirmedReport,
-  startCompetition,
+  startCompetition, dayKey, isPremium,
 } from '@qanunhub/core';
+import { AiAssistant } from './ai';
 import { resolveAccount } from './accounts';
 import { config } from './config';
 import type { ContentCache } from './content';
@@ -34,6 +35,8 @@ export interface AppDeps {
   /** auth.users is in this database (Supabase), so email confirmation is read from it. */
   authUsers?: boolean;
   now?: () => number;
+  /** Replaces the AI assistant in tests. */
+  ai?: AiAssistant;
 }
 
 export const PLANS = [
@@ -42,6 +45,14 @@ export const PLANS = [
 ];
 
 const answerSchema = z.object({ qid: z.number().int().min(0).max(500), answer: z.array(z.number().int().min(0).max(20)).max(20), ms: z.number().min(0).max(3_600_000) });
+const aiSchema = z.object({
+  question: z.string().max(1000).default(''),
+  item: z.object({
+    stem: z.string().max(2000), options: z.array(z.string().max(600)).max(8),
+    chosen: z.array(z.number().int().min(0).max(7)).max(8).optional(), answer: z.array(z.number().int().min(0).max(7)).max(8).optional(),
+    ref: z.string().max(200).optional(), explanation: z.string().max(3000).optional(), topic: z.string().max(200).optional(),
+  }).optional(),
+});
 const profileSchema = z.object({
   category: z.enum(['AB', 'AC', 'BA', 'BB']).optional(),
   subgroup: z.string().max(5).nullable().optional(),
@@ -142,6 +153,25 @@ export function createApp(deps: AppDeps) {
 
   // The browser builds its Supabase client from these; the publishable key is meant to be public.
   app.get('/api/config', (c) => c.json({ supabaseUrl: config.supabaseUrl, supabaseKey: config.supabasePublishableKey }));
+
+  // ------------------------------------------------------------------ AI law assistant (open to everyone)
+
+  const ai = deps.ai ?? new AiAssistant(sql, { apiKey: config.anthropicApiKey, model: config.aiModel, limits: config.aiDailyLimits });
+  const aiWho = (c: Context<Env>) => {
+    const u = c.get('user');
+    const tier: 'guest' | 'user' | 'premium' = !u ? 'guest' : u.role === 'admin' || isPremium(u, now()) ? 'premium' : 'user';
+    return { key: u ? `u:${u.id}` : `ip:${clientIp(c)}`, tier, day: dayKey(now()) };
+  };
+  app.get('/api/ai/status', async (c) => {
+    const who = aiWho(c);
+    const limit = ai.limitFor(who.tier);
+    return c.json({ enabled: ai.enabled, limit, remaining: ai.enabled ? await ai.remaining(who.key, who.tier, who.day) : limit, signedIn: who.tier !== 'guest' });
+  });
+  app.post('/api/ai/ask', async (c) => {
+    rateLimit(`ai:${clientIp(c)}`, 10, 60_000, now());
+    const input = await body(c, aiSchema);
+    return c.json(await ai.ask(content.current, { question: input.question ?? '', item: input.item }, aiWho(c)));
+  });
 
   // ------------------------------------------------------------------ learner
 

@@ -59,6 +59,8 @@ export function httpApi(auth: AuthBackend): Api {
     standings: (id) => call('GET', `/api/competitions/${encodeURIComponent(id)}`),
     certificate: (code) => call('GET', `/api/certificates/${encodeURIComponent(code)}`),
     checkout: (plan) => call('POST', '/api/billing/checkout', { plan }),
+    aiStatus: () => call('GET', '/api/ai/status'),
+    aiAsk: (question, item) => call('POST', '/api/ai/ask', { question, item }),
     admin: {
       competitions: () => call('GET', '/api/admin/competitions'),
       createCompetition: (input) => call('POST', '/api/admin/competitions', input),

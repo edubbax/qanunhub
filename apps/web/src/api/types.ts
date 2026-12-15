@@ -71,6 +71,10 @@ export interface AdminApi {
   audit(): Promise<AdminAudit[]>;
 }
 
+export interface AiStatus { enabled: boolean; limit: number; remaining: number; signedIn: boolean }
+export interface AiItem { stem: string; options: string[]; chosen?: number[]; answer?: number[]; ref?: string; explanation?: string; topic?: string }
+export interface AiAnswer { answer: string; sources: { law: string; ref: string }[]; remaining: number; limit: number }
+
 export interface Api {
   mode: 'server' | 'demo';
   /** The signed-in learner; null when signed out. Throws PROFILE_REQUIRED until the profile is complete. */
@@ -89,6 +93,9 @@ export interface Api {
   leaderboard(period: Period, scope: Scope): Promise<LeaderboardDto>;
   weak(): Promise<WeakTopicDto[]>;
   checkout(planId: string): Promise<void>;
+  /** AI law assistant; open to visitors without an account too. */
+  aiStatus(): Promise<AiStatus>;
+  aiAsk(question: string, item?: AiItem): Promise<AiAnswer>;
   admin: AdminApi;
   /** Demo-only helpers; undefined on the server build. */
   demo?: { setAdmin(on: boolean): Promise<void>; reset(): void; quickStart(): Promise<void> };

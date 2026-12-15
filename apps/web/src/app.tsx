@@ -28,18 +28,19 @@ import { Profile as ProfileScreen } from './screens/Profile';
 import { Premium } from './screens/Premium';
 import { Admin } from './screens/Admin';
 import { Landing } from './screens/Landing';
+import { AiScreen } from './screens/Ai';
 
 export type Route =
   | { name: 'landing' } | { name: 'login' } | { name: 'register' } | { name: 'forgot' }
   | { name: 'onboarding' } | { name: 'home' } | { name: 'path'; topicId?: string }
   | { name: 'session'; kind: SessionKind; lessonId?: string; topicId?: string; sectionId?: string; competitionId?: string; back?: Route }
   | { name: 'leaderboard' } | { name: 'weak' } | { name: 'profile' } | { name: 'premium' } | { name: 'admin' }
-  | { name: 'competitions' } | { name: 'competition'; id: string } | { name: 'certificate'; code?: string };
+  | { name: 'competitions' } | { name: 'competition'; id: string } | { name: 'certificate'; code?: string } | { name: 'ai' };
 
 const PATHS: Record<string, string> = {
   landing: '/', login: '/giris', register: '/qeydiyyat', forgot: '/sifre-unutdum',
   onboarding: '/baslangic', home: '/bu-gun', path: '/yol', leaderboard: '/reytinq', weak: '/zeif', profile: '/profil',
-  premium: '/premium', admin: '/admin', competitions: '/yarislar', certificate: '/sertifikat',
+  premium: '/premium', admin: '/admin', competitions: '/yarislar', certificate: '/sertifikat', ai: '/ai-huquqsunas',
 };
 const RECOVERY_PATH = '/sifre-yenile';
 
@@ -225,7 +226,10 @@ export function App({ api, auth }: { api: Api; auth: AuthBackend }) {
 
   let screen: JSX.Element;
   let chrome = false;
-  if (route.name === 'certificate') {
+  if (route.name === 'ai') {
+    // Public: the AI law assistant is open to everyone, signed in or not.
+    screen = <AiScreen />;
+  } else if (route.name === 'certificate') {
     // Public: anyone can check a certificate code, signed in or not.
     screen = <CertificateCheck code={route.code} />;
   } else if (session.status === 'out' && route.name === 'landing') {

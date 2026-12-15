@@ -52,6 +52,18 @@ export const config = {
   get contentSeed() {
     return process.env.CONTENT_SEED ?? '';
   },
+  /** Turns on the AI law assistant; without it the feature shows as "coming soon". Never sent to the browser. */
+  get anthropicApiKey() {
+    return process.env.ANTHROPIC_API_KEY ?? '';
+  },
+  get aiModel() {
+    return process.env.AI_MODEL || 'claude-opus-5-5';
+  },
+  /** Questions per day: visitors without an account, signed-in learners, Premium and admin accounts. */
+  get aiDailyLimits() {
+    const n = (v: string | undefined, d: number) => (v && Number.isFinite(Number(v)) ? Number(v) : d);
+    return { guest: n(process.env.AI_LIMIT_GUEST, 5), user: n(process.env.AI_LIMIT_USER, 15), premium: n(process.env.AI_LIMIT_PREMIUM, 100) };
+  },
   get trustProxy() {
     return bool(process.env.TRUST_PROXY, false);
   },

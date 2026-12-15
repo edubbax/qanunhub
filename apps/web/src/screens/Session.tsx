@@ -8,11 +8,15 @@ import { useApp } from '../app';
 import { ApiError } from '../api/types';
 import { comingSoon, Modal, Progress, Spinner, toast, untilText } from '../ui/components';
 import { AWARDS, ROMAN } from '@qanunhub/core';
-import { IconAlert, IconBolt, IconCheck, IconClock, IconFlag, IconFlame, IconInfo, IconShield, IconStar, IconX } from '../ui/icons';
+import { AiExplainModal } from './Ai';
+import type { AiStatus } from '../api/types';
+import { IconSpark, IconAlert, IconBolt, IconCheck, IconClock, IconFlag, IconFlame, IconInfo, IconShield, IconStar, IconX } from '../ui/icons';
 import { Epaulette, LifeStars, Medal } from '../ui/insignia';
 
 type SessionRoute = Extract<Route, { name: 'session' }>;
 const LETTERS = 'ABCDEFGH';
+/** Asked once per page load: whether the "AI ilə izah et" button is shown. */
+let aiStatusOnce: Promise<AiStatus | null> | null = null;
 
 export function SessionScreen({ route }: { route: SessionRoute }) {
   const { api, nav, refreshMe } = useApp();
@@ -247,6 +251,12 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
   const { api } = useApp();
   const [sel, setSel] = useState<number[]>([]);
   const [res, setRes] = useState<AnswerDto | null>(null);
+  const [aiOpen, setAiOpen] = useState(false);
+  const [aiOn, setAiOn] = useState(false);
+  useEffect(() => {
+    aiStatusOnce ??= api.aiStatus().catch(() => null);
+    aiStatusOnce.then((s) => setAiOn(!!s?.enabled));
+  }, [api]);
   const [busy, setBusy] = useState(false);
   const [report, setReport] = useState(false);
   const shownAt = useRef(Date.now());
@@ -342,6 +352,9 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
                 <p className="tiny muted">{[res.ref, res.source].filter(Boolean).join(' · ')}</p>
               </div>
             )}
+            {aiOn && (
+              <button className="btn ghost small" style={{ alignSelf: 'flex-start' }} onClick={() => setAiOpen(true)}><IconSpark />AI ilə izah et</button>
+            )}
             {!res.correct && <p className="small">Bu sual dərsin sonunda yenidən gələcək, sonra 1 və 3 gün sonra təkrarlanacaq.</p>}
             <div className="row">
               <button className="btn secondary" onClick={() => setReport(true)} aria-label="Səhv bildir"><IconFlag /></button>
@@ -351,6 +364,12 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
         </div>
       )}
       {report && <ReportModal sessionId={session.id} qid={q.qid} onClose={() => setReport(false)} />}
+      {aiOpen && res && (
+        <AiExplainModal
+          item={{ stem: q.statements?.length ? `${q.stem}\n${q.statements.map((x, i) => `${i + 1}. ${x}`).join('\n')}` : q.stem, options: q.options, chosen: sel, answer: res.correctIndexes, ref: res.ref, explanation: res.explanation, topic: q.topicTitle }}
+          onClose={() => setAiOpen(false)}
+        />
+      )}
     </>
   );
 }

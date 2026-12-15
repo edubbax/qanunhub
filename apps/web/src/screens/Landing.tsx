@@ -10,6 +10,7 @@ import pathShot from '../assets/landing/path.webp';
 import recapShot from '../assets/landing/m-recap.webp';
 import { IconBook, IconCheck, IconClock, IconExam, IconFlame, IconMedal, IconRepeat, IconShield, IconTarget, IconTrophy, IconUsers } from '../ui/icons';
 import { Epaulette } from '../ui/insignia';
+import { useApp } from '../app';
 
 interface Props {
   onStart: () => void;
@@ -107,6 +108,7 @@ function MilliNetBanner() {
 }
 
 export function Landing({ onStart, onLogin }: Props) {
+  const { nav } = useApp();
   const go = (id: string) => (e: React.MouseEvent) => {
     e.preventDefault();
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -120,6 +122,7 @@ export function Landing({ onStart, onLogin }: Props) {
             <a href="#nece-isleyir" onClick={go('nece-isleyir')}>Necə işləyir</a>
             <a href="#imkanlar" onClick={go('imkanlar')}>İmkanlar</a>
             <a href="#imtahan" onClick={go('imtahan')}>İmtahan</a>
+            <a href="/ai-huquqsunas" onClick={(e) => { e.preventDefault(); nav({ name: 'ai' }); }}>AI Hüquqşünas</a>
           </nav>
           <div className="lp-nav-cta">
             <button className="btn ghost" onClick={onLogin}>Daxil ol</button>
@@ -144,6 +147,7 @@ export function Landing({ onStart, onLogin }: Props) {
               <button className="btn lp-btn-outline" onClick={onLogin}>Hesabım var</button>
             </div>
             <p className="lp-note"><IconCheck /> Konstitusiya dərsləri pulsuzdur · kart tələb olunmur</p>
+            <button className="btn lp-btn-outline" style={{ alignSelf: 'flex-start' }} onClick={() => nav({ name: 'ai' })}>Qanun haqqında AI-dan soruş — qeydiyyatsız</button>
             <div className="lp-stats">
               {STATS.map(([n, l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}
             </div>

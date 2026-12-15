@@ -406,6 +406,8 @@ export async function localApi(loadBundle: () => Promise<ContentBundle>): Promis
         return grantPremium(c, id, from + plan.months * 30 * 86400_000);
       });
     },
+    aiStatus: async () => ({ enabled: false, limit: 0, remaining: 0, signedIn: true }),
+    aiAsk: async () => { throw new ApiError('AI_DISABLED', 'AI köməkçisi demoda işləmir.', 503); },
     admin,
     demo: {
       async setAdmin(on) {

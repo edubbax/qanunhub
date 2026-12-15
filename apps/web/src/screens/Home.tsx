@@ -2,7 +2,7 @@ import type { CompetitionDto } from '@qanunhub/core';
 import { useEffect, useState } from 'react';
 import { useApp } from '../app';
 import { comingSoon, ErrorBox, Progress, Spinner, ordinal, toast, untilText, useLoad } from '../ui/components';
-import { IconAlert, IconBook, IconChevron, IconExam, IconMail, IconMedal, IconPlay, IconRepeat, IconTrophy, IconWeak } from '../ui/icons';
+import { IconAlert, IconBook, IconChevron, IconExam, IconMail, IconMedal, IconPlay, IconRepeat, IconTrophy, IconWeak, IconSpark } from '../ui/icons';
 import { LifeStars } from '../ui/insignia';
 import { RankHero } from '../ui/rank';
 
@@ -49,6 +49,11 @@ export function Home() {
 
       <section className="stack">
         <h2 className="group-title">Bu günün planı</h2>
+        <button className="tile" onClick={() => nav({ name: 'ai' })}>
+          <span className="ico xp"><IconSpark /></span>
+          <span className="grow stack tight"><b>AI Hüquqşünas</b><span className="small muted">Qanun haqqında istənilən sualı ver, maddəsi ilə izah alsın</span></span>
+          <IconChevron />
+        </button>
         {h.nextLesson ? (
           <button className="tile" disabled={!!locked} onClick={() => nav({ name: 'session', kind: 'lesson', lessonId: h.nextLesson!.id, back: { name: 'home' } })}>
             <span className="ico"><IconPlay /></span>

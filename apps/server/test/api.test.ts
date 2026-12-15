@@ -8,6 +8,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { connect, migrate, type Sql } from '../src/db';
 import { ContentCache, importBundle, loadBundle } from '../src/content';
 import { createApp } from '../src/app';
+import { AiAssistant } from '../src/ai';
 import { config } from '../src/config';
 import { resetRateLimits } from '../src/rateLimit';
 import { createTokenVerifier } from '../src/supabaseAuth';
@@ -289,5 +290,46 @@ describe('content storage', () => {
     const c = await account('ab@example.az', { first: 'Elçin', last: 'Babayev', username: 'abuser' });
     const res = await c.patch('/api/me', { category: 'AB' });
     expect(res.status).toBe(400);
+  });
+});
+
+describe('AI law assistant', () => {
+  it('shows as coming soon without an API key, for visitors too', async () => {
+    const guest = client();
+    const st = await guest.get('/api/ai/status');
+    expect(st.json).toMatchObject({ enabled: false, signedIn: false });
+    const res = await guest.post('/api/ai/ask', { question: 'Milli Məclis' });
+    expect(res.status).toBe(503);
+    expect(res.json.error.code).toBe('AI_DISABLED');
+  });
+
+  it('answers visitors from the law material, caches answers and keeps to the daily allowance', async () => {
+    const prompts: string[] = [];
+    const fake = { beta: { messages: { create: async (req: any) => {
+      prompts.push(req.messages[0].content);
+      return { stop_reason: 'end_turn', content: [{ type: 'text', text: `Cavab ${prompts.length}` }] };
+    } } } };
+    const content = new ContentCache(sql);
+    await content.reload();
+    const ai = new AiAssistant(sql, { apiKey: '', model: 'test', limits: { guest: 2, user: 5, premium: 50 }, client: fake as any });
+    const aiApp = createApp({ sql, content, now: () => clock, ai, verifyToken: createTokenVerifier({ supabaseUrl: SUPABASE_URL, jwtSecret: SECRET }) });
+    const ask = async (question: string) => {
+      const res = await aiApp.request('/api/ai/ask', { method: 'POST', headers: { 'content-type': 'application/json', 'x-requested-with': 'qanunhub' }, body: JSON.stringify({ question }) });
+      return { status: res.status, json: await res.json() as any };
+    };
+    resetRateLimits();
+    const a = await ask('Konstitusiya nədir?');
+    expect(a.status).toBe(200);
+    expect(a.json).toMatchObject({ answer: 'Cavab 1', remaining: 1, limit: 2 });
+    expect(prompts[0]).toContain('<menbeler>');
+    expect(prompts[0]).toContain('<sual>\nKonstitusiya nədir?');
+    // The same question again comes from the cache and does not use the allowance.
+    expect((await ask('Konstitusiya nədir?')).json).toMatchObject({ answer: 'Cavab 1', remaining: 1 });
+    expect(prompts).toHaveLength(1);
+    expect((await ask('İkinci sual')).json.remaining).toBe(0);
+    const over = await ask('Üçüncü sual');
+    expect(over.status).toBe(429);
+    expect(over.json.error.message).toContain('Qeydiyyatdan keç');
+    expect(prompts).toHaveLength(2);
   });
 });

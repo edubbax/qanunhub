@@ -685,3 +685,12 @@ input:-webkit-autofill { -webkit-box-shadow: 0 0 0 40px var(--surface) inset; -w
 .lp-millinet { display: inline-block; border-radius: 12px; overflow: hidden; line-height: 0; box-shadow: var(--shadow); }
 .lp-millinet img { display: block; width: 200px; height: auto; max-width: 70vw; }
 .lp-ad iframe { display: block; width: 100%; max-width: 1160px; margin-inline: auto; border: 0; background: transparent; }
+
+/* AI Hüquqşünas */
+.ai-page { padding-bottom: 32px; }
+.ai-q { align-self: flex-end; max-width: 85%; background: var(--primary); color: var(--primary-ink); padding: 10px 14px; border-radius: 16px 16px 4px 16px; font-size: 15px; }
+.ai-answer p { margin: 0; line-height: 1.5; }
+.ai-input { gap: 8px; align-items: flex-end; }
+.ai-input textarea, .ai-input input { min-width: 0; font: inherit; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line, #e5d9dc); background: var(--surface, #fff); color: inherit; resize: vertical; }
+.ai-modal { max-height: 80vh; overflow-y: auto; }
+.ai-title svg { width: 1.1em; height: 1.1em; vertical-align: -0.18em; margin-right: 6px; color: var(--gold); }

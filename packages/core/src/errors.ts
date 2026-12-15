@@ -19,7 +19,8 @@ export type ErrorCode =
   | 'RATE_LIMITED'
   | 'NOT_IMPLEMENTED'
   | 'COMPETITION_CLOSED'
-  | 'PROFILE_REQUIRED';
+  | 'PROFILE_REQUIRED'
+  | 'AI_DISABLED';
 
 const STATUS: Record<ErrorCode, number> = {
   UNAUTHORIZED: 401,
@@ -41,6 +42,7 @@ const STATUS: Record<ErrorCode, number> = {
   NOT_IMPLEMENTED: 501,
   PROFILE_REQUIRED: 428,
   COMPETITION_CLOSED: 409,
+  AI_DISABLED: 503,
 };
 
 export class AppError extends Error {
