@@ -1,48 +1,19 @@
-# Paylaşım planı · Instagram + TikTok · 21.12.2026 – 31.01.2027
+# TikTok planı · 21.12.2026 – 30.12.2026 (10 gün, 83 paylaşım)
 
-Hər gün **12:00** və **18:00** (Bakı vaxtı, UTC+4). 20 yanvar 18:00 — paylaşım yoxdur.
+Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.
+Bayram təbriki 31.12-də, anma paylaşımı 20.01-də qalır — onlar tarixə bağlıdır.
+Gündə 8–9 video: 09:00-dan 21:00-a qədər təxminən 1,5 saatdan bir.
+TikTok Studio ən çoxu 10 gün irəli planlamağa icazə verir; ⚠️ işarəli paylaşımları sonra ayrıca planlayın.
 
-Fayllar: Instagram üçün `posts/<qovluq>/` (1080×1350 şəkillər), TikTok üçün `tiktok/<qovluq>.mp4` (1080×1920 video, səssiz — TikTok-da istəsəniz musiqi əlavə edin).
-`schedule.csv` — eyni plan cədvəl şəklində (Excel/Google Sheets və ya Buffer, Later kimi planlayıcılar üçün).
+Planlama: TikTok Studio → Upload → videonu seç → açıqlamanı yapışdır → When to post: Schedule → tarix və saat.
 
-## Nə vaxt planlamaq lazımdır
-
-Platformalar bir dəfəyə bütün 42 günü planlamağa icazə vermir: Instagram (Meta Business Suite, pulsuz) — ən çoxu **30 gün** irəli, TikTok Studio — ən çoxu **10 gün** irəli. Ona görə planlama bir neçə oturuma bölünür:
-
-| Platforma | Oturum | Planlanan tarixlər | Paylaşımlar |
-|---|---|---|---|
-| Instagram | İndi (20–21 dekabr) | 21.12 – 19.01 | № 1–60 (60 paylaşım) |
-| Instagram | 1 yanvardan sonra istənilən gün | 20.01 – 31.01 | № 61–83 (23 paylaşım) |
-| TikTok | 20–21 dekabr | 21.12 – 30.12 | № 1–20 (20 paylaşım) |
-| TikTok | 30 dekabr | 31.12 – 09.01 | № 21–40 (20 paylaşım) |
-| TikTok | 9 yanvar | 10.01 – 19.01 | № 41–60 (20 paylaşım) |
-| TikTok | 19 yanvar | 20.01 – 29.01 | № 61–79 (19 paylaşım) |
-| TikTok | 29 yanvar | 30.01 – 31.01 | № 80–83 (4 paylaşım) |
-
-## Instagram — Meta Business Suite (kompüterdən)
-
-1. business.facebook.com → **Planner** (Planlayıcı) → **Create post** (Paylaşım yarat). Instagram hesabını seçin (Facebook-u söndürün).
-2. **Add photo** → qovluqdakı şəkilləri **1, 2, 3...** sırası ilə əlavə edin (karusel avtomatik yaranır).
-3. Açıqlamanı `CEDVEL.md`-dən kopyalayıb yapışdırın.
-4. **Schedule** → tarix və saat (12:00 və ya 18:00) → **Schedule post**.
-5. Hesabın saat qurşağının Bakı (UTC+4) olduğunu yoxlayın.
-
-## TikTok — TikTok Studio (kompüterdən, tiktok.com/tiktokstudio/upload)
-
-1. Videonu yükləyin (`tiktok/` qovluğundan).
-2. Açıqlamanı aşağıdan kopyalayın.
-3. **When to post → Schedule** → tarix və saat → **Schedule**.
-4. Planlama üçün hesab Creator və ya Business olmalıdır. TikTok-da bio linki 1000 izləyicidən sonra açılır, ona görə açıqlamalarda «profildə» yazılıb.
+Günlər üzrə say: 21.12: 8, 22.12: 8, 23.12: 8, 24.12: 8, 25.12: 8, 26.12: 9, 27.12: 8, 28.12: 8, 29.12: 8, 30.12: 8, 31.12: 1, 20.01: 1
 
 ---
 
-# Paylaşımlar
+## 1. 21.12.2026 · 09:00 — QanunHub
+Video: `tiktok/01_qanunhub.mp4` — 8 san.
 
-## 1. 21.12.2026 · 12:00 — QanunHub
-- **Instagram:** `posts/01_2026-12-21_1200_qanunhub/` — 1 şəkil
-- **TikTok:** `tiktok/01_2026-12-21_1200_qanunhub.mp4` — 8 san. video
-
-**TikTok açıqlaması:**
 ```
 Dövlət qulluğu imtahanına hazırlaşırsan? 📚
 
@@ -60,11 +31,9 @@ Gündə 10–20 dəqiqə kifayətdir. Hər səhv sualın izahı qanunun öz söz
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 2. 21.12.2026 · 18:00 — Konstitusiyanın quruluşu
-- **Instagram:** `posts/02_2026-12-21_1800_konstitusiyanin-qurulusu/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/02_2026-12-21_1800_konstitusiyanin-qurulusu.mp4` — 21.5 san. video
+## 2. 21.12.2026 · 10:30 — Konstitusiyanın quruluşu
+Video: `tiktok/02_konstitusiyanin-qurulusu.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📖 Konstitusiyanın quruluşu — 1 dəqiqəyə
 
@@ -83,11 +52,9 @@ Karusel sürüşdür 👉 Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 3. 22.12.2026 · 12:00 — Sual: Konstitusiya
-- **Instagram:** `posts/03_2026-12-22_1200_sual-konstitusiya/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/03_2026-12-22_1200_sual-konstitusiya.mp4` — 17 san. video
+## 3. 21.12.2026 · 12:00 — Sual: Konstitusiya
+Video: `tiktok/03_sual-konstitusiya.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Konstitusiya
 
@@ -108,11 +75,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 4. 22.12.2026 · 18:00 — Milli Məclis
-- **Instagram:** `posts/04_2026-12-22_1800_milli-meclis/` — 1 şəkil
-- **TikTok:** `tiktok/04_2026-12-22_1800_milli-meclis.mp4` — 8 san. video
+## 4. 21.12.2026 · 14:00 — Milli Məclis
+Video: `tiktok/04_milli-meclis.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏛 Milli Məclis — qısa və dəqiq
 
@@ -130,11 +95,9 @@ Yadda saxla 📌 Dostunla paylaş.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 5. 23.12.2026 · 12:00 — Dövlət orqanlarının kateqoriyaları
-- **Instagram:** `posts/05_2026-12-23_1200_dovlet-orqanlarinin-kateqoriyalari/` — 6 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/05_2026-12-23_1200_dovlet-orqanlarinin-kateqoriyalari.mp4` — 26.5 san. video
+## 5. 21.12.2026 · 16:00 — Dövlət orqanlarının kateqoriyaları
+Video: `tiktok/05_dovlet-orqanlarinin-kateqoriyalari.mp4` — 26.5 san.
 
-**TikTok açıqlaması:**
 ```
 🏛 Dövlət orqanlarının kateqoriyaları
 
@@ -154,11 +117,9 @@ Saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 6. 23.12.2026 · 18:00 — Sual: Dövlət qulluğu
-- **Instagram:** `posts/06_2026-12-23_1800_sual-dovlet-qullugu/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/06_2026-12-23_1800_sual-dovlet-qullugu.mp4` — 17 san. video
+## 6. 21.12.2026 · 18:00 — Sual: Dövlət qulluğu
+Video: `tiktok/06_sual-dovlet-qullugu.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət qulluğu
 
@@ -179,11 +140,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 7. 24.12.2026 · 12:00 — Gizirdən Ordu generalına
-- **Instagram:** `posts/07_2026-12-24_1200_gizirden-ordu-generalina/` — 1 şəkil
-- **TikTok:** `tiktok/07_2026-12-24_1200_gizirden-ordu-generalina.mp4` — 8 san. video
+## 7. 21.12.2026 · 19:30 — Gizirdən Ordu generalına
+Video: `tiktok/07_gizirden-ordu-generalina.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🎖 QanunHub-da hər öyrənən bir rütbə daşıyır.
 
@@ -196,11 +155,9 @@ Paqondakı ulduzlar sənin hazırlığını göstərir. Sən hansı rütbədəs�
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 8. 24.12.2026 · 18:00 — Dövlət qulluqçusunun məzuniyyəti
-- **Instagram:** `posts/08_2026-12-24_1800_dovlet-qulluqcusunun-mezuniyyeti/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/08_2026-12-24_1800_dovlet-qulluqcusunun-mezuniyyeti.mp4` — 21.5 san. video
+## 8. 21.12.2026 · 21:00 — Dövlət qulluqçusunun məzuniyyəti
+Video: `tiktok/08_dovlet-qulluqcusunun-mezuniyyeti.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🌴 Dövlət qulluqçusunun məzuniyyəti
 
@@ -219,11 +176,9 @@ Paqondakı ulduzlar sənin hazırlığını göstərir. Sən hansı rütbədəs�
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 9. 25.12.2026 · 12:00 — Sual: Etik davranış
-- **Instagram:** `posts/09_2026-12-25_1200_sual-etik-davranis/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/09_2026-12-25_1200_sual-etik-davranis.mp4` — 17 san. video
+## 9. 22.12.2026 · 09:00 — Sual: Etik davranış
+Video: `tiktok/09_sual-etik-davranis.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Etik davranış
 
@@ -244,11 +199,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 10. 25.12.2026 · 18:00 — Konstitusiya Məhkəməsi
-- **Instagram:** `posts/10_2026-12-25_1800_konstitusiya-mehkemesi/` — 1 şəkil
-- **TikTok:** `tiktok/10_2026-12-25_1800_konstitusiya-mehkemesi.mp4` — 8 san. video
+## 10. 22.12.2026 · 10:30 — Konstitusiya Məhkəməsi
+Video: `tiktok/10_konstitusiya-mehkemesi.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 ⚖️ Konstitusiya Məhkəməsi
 
@@ -264,11 +217,9 @@ Saxla, imtahandan əvvəl bir də bax 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 11. 26.12.2026 · 12:00 — Etik davranış qaydaları
-- **Instagram:** `posts/11_2026-12-26_1200_etik-davranis-qaydalari/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/11_2026-12-26_1200_etik-davranis-qaydalari.mp4` — 21.5 san. video
+## 11. 22.12.2026 · 12:00 — Etik davranış qaydaları
+Video: `tiktok/11_etik-davranis-qaydalari.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🤝 Etik davranış qaydaları — əsas tələblər
 
@@ -286,11 +237,9 @@ Karuseli sürüşdür 👉
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 12. 26.12.2026 · 18:00 — Sual: Korrupsiya
-- **Instagram:** `posts/12_2026-12-26_1800_sual-korrupsiya/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/12_2026-12-26_1800_sual-korrupsiya.mp4` — 17 san. video
+## 12. 22.12.2026 · 14:00 — Sual: Korrupsiya
+Video: `tiktok/12_sual-korrupsiya.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Korrupsiya
 
@@ -311,11 +260,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 13. 27.12.2026 · 12:00 — Xal + ardıcıllıq = rütbə
-- **Instagram:** `posts/13_2026-12-27_1200_xal-ardicilliq-rutbe/` — 1 şəkil
-- **TikTok:** `tiktok/13_2026-12-27_1200_xal-ardicilliq-rutbe.mp4` — 8 san. video
+## 13. 22.12.2026 · 16:00 — Xal + ardıcıllıq = rütbə
+Video: `tiktok/13_xal-ardicilliq-rutbe.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 Rütbə necə qazanılır? 🎖
 
@@ -331,11 +278,9 @@ Yəni rütbə şansla yox, nizamlı məşqlə gəlir.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 14. 27.12.2026 · 18:00 — Korrupsiya hüquqpozmaları
-- **Instagram:** `posts/14_2026-12-27_1800_korrupsiya-huquqpozmalari/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/14_2026-12-27_1800_korrupsiya-huquqpozmalari.mp4` — 21.5 san. video
+## 14. 22.12.2026 · 18:00 — Korrupsiya hüquqpozmaları
+Video: `tiktok/14_korrupsiya-huquqpozmalari.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🛑 Korrupsiya hüquqpozmaları
 
@@ -351,11 +296,9 @@ Məsuliyyət 4 növdür: intizam, mülki-hüquqi, inzibati, cinayət (Maddə 10)
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 15. 28.12.2026 · 12:00 — Sual: Məlumat azadlığı
-- **Instagram:** `posts/15_2026-12-28_1200_sual-melumat-azadligi/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/15_2026-12-28_1200_sual-melumat-azadligi.mp4` — 17 san. video
+## 15. 22.12.2026 · 19:30 — Sual: Məlumat azadlığı
+Video: `tiktok/15_sual-melumat-azadligi.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Məlumat azadlığı
 
@@ -376,11 +319,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 16. 28.12.2026 · 18:00 — Ombudsman
-- **Instagram:** `posts/16_2026-12-28_1800_ombudsman/` — 1 şəkil
-- **TikTok:** `tiktok/16_2026-12-28_1800_ombudsman.mp4` — 8 san. video
+## 16. 22.12.2026 · 21:00 — Ombudsman
+Video: `tiktok/16_ombudsman.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🛡 Ombudsman — İnsan hüquqları üzrə müvəkkil
 
@@ -396,11 +337,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 17. 29.12.2026 · 12:00 — Vəzifəli şəxsin maliyyə məlumatları
-- **Instagram:** `posts/17_2026-12-29_1200_vezifeli-sexsin-maliyye-melumatlar/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/17_2026-12-29_1200_vezifeli-sexsin-maliyye-melumatlar.mp4` — 21.5 san. video
+## 17. 23.12.2026 · 09:00 — Vəzifəli şəxsin maliyyə məlumatları
+Video: `tiktok/17_vezifeli-sexsin-maliyye-melumatlar.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 💼 Vəzifəli şəxsin maliyyə məlumatları
 
@@ -421,11 +360,9 @@ Rəqəmləri qarışdırma: 5 500 və 1 100 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 18. 29.12.2026 · 18:00 — Sual: Müraciətlər
-- **Instagram:** `posts/18_2026-12-29_1800_sual-muracietler/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/18_2026-12-29_1800_sual-muracietler.mp4` — 17 san. video
+## 18. 23.12.2026 · 10:30 — Sual: Müraciətlər
+Video: `tiktok/18_sual-muracietler.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Müraciətlər
 
@@ -446,11 +383,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 19. 30.12.2026 · 12:00 — Prezident
-- **Instagram:** `posts/19_2026-12-30_1200_prezident/` — 1 şəkil
-- **TikTok:** `tiktok/19_2026-12-30_1200_prezident.mp4` — 8 san. video
+## 19. 23.12.2026 · 12:00 — Prezident
+Video: `tiktok/19_prezident.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🇦🇿 Prezident — Konstitusiyada nə yazılıb?
 
@@ -466,11 +401,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 20. 30.12.2026 · 18:00 — Vətəndaş müraciətləri
-- **Instagram:** `posts/20_2026-12-30_1800_vetendas-muracietleri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/20_2026-12-30_1800_vetendas-muracietleri.mp4` — 21.5 san. video
+## 20. 23.12.2026 · 14:00 — Vətəndaş müraciətləri
+Video: `tiktok/20_vetendas-muracietleri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ✉️ Vətəndaş müraciətləri
 
@@ -489,11 +422,9 @@ Baxılma müddəti (Maddə 10):
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 21. 31.12.2026 · 12:00 — Bayram
-- **Instagram:** `posts/21_2026-12-31_1200_bayram/` — 1 şəkil
-- **TikTok:** `tiktok/21_2026-12-31_1200_bayram.mp4` — 8 san. video
+## 21. 31.12.2026 · 12:00 — Bayram ⚠️ 10 günlük pəncərədən kənar — ayrıca planla
+Video: `tiktok/21_bayram.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🇦🇿 31 Dekabr — Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramınız mübarək!
 
@@ -504,11 +435,9 @@ QanunHub komandası
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 22. 31.12.2026 · 18:00 — İnformasiya sorğusu
-- **Instagram:** `posts/22_2026-12-31_1800_informasiya-sorgusu/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/22_2026-12-31_1800_informasiya-sorgusu.mp4` — 21.5 san. video
+## 22. 23.12.2026 · 16:00 — İnformasiya sorğusu
+Video: `tiktok/22_informasiya-sorgusu.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ℹ️ İnformasiya sorğusu
 
@@ -525,11 +454,9 @@ QanunHub komandası
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 23. 01.01.2027 · 12:00 — Sual: İnformasiya əldə etmək
-- **Instagram:** `posts/23_2027-01-01_1200_sual-informasiya-elde-etmek/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/23_2027-01-01_1200_sual-informasiya-elde-etmek.mp4` — 17 san. video
+## 23. 23.12.2026 · 18:00 — Sual: İnformasiya əldə etmək
+Video: `tiktok/23_sual-informasiya-elde-etmek.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 İnformasiya əldə etmək
 
@@ -550,11 +477,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 24. 01.01.2027 · 18:00 — General olmaq üçün bal azdır
-- **Instagram:** `posts/24_2027-01-01_1800_general-olmaq-ucun-bal-azdir/` — 1 şəkil
-- **TikTok:** `tiktok/24_2027-01-01_1800_general-olmaq-ucun-bal-azdir.mp4` — 8 san. video
+## 24. 23.12.2026 · 19:30 — General olmaq üçün bal azdır
+Video: `tiktok/24_general-olmaq-ucun-bal-azdir.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 ⭐ Generallıq yolu
 
@@ -565,18 +490,16 @@ Polkovnikə qədər rütbəni bal həll edir. Generallıqda isə ardıcıl günl
 • General-polkovnik — 30 gün
 • Ordu generalı — 45 gün
 
-Yeni ilə yeni seriya ilə başla 🔥
+Bu gün yeni seriyaya başla 🔥
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 25. 02.01.2027 · 12:00 — Dövlət sirri
-- **Instagram:** `posts/25_2027-01-02_1200_dovlet-sirri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/25_2027-01-02_1200_dovlet-sirri.mp4` — 21.5 san. video
+## 25. 23.12.2026 · 21:00 — Dövlət sirri
+Video: `tiktok/25_dovlet-sirri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🔒 Dövlət sirri — məxfilik dərəcələri
 
@@ -594,11 +517,9 @@ Tələ variantlar: «çox məxfi», «gizli» — qanunda belə dərəcə yoxdur
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 26. 02.01.2027 · 18:00 — Sual: Dövlət sirri
-- **Instagram:** `posts/26_2027-01-02_1800_sual-dovlet-sirri/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/26_2027-01-02_1800_sual-dovlet-sirri.mp4` — 17 san. video
+## 26. 24.12.2026 · 09:00 — Sual: Dövlət sirri
+Video: `tiktok/26_sual-dovlet-sirri.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət sirri
 
@@ -619,11 +540,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 27. 03.01.2027 · 12:00 — Nazirlər Kabineti
-- **Instagram:** `posts/27_2027-01-03_1200_nazirler-kabineti/` — 1 şəkil
-- **TikTok:** `tiktok/27_2027-01-03_1200_nazirler-kabineti.mp4` — 8 san. video
+## 27. 24.12.2026 · 10:30 — Nazirlər Kabineti
+Video: `tiktok/27_nazirler-kabineti.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏢 Nazirlər Kabineti
 
@@ -638,11 +557,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 28. 03.01.2027 · 18:00 — Normativ hüquqi aktların iyerarxiyası
-- **Instagram:** `posts/28_2027-01-03_1800_normativ-huquqi-aktlarin-iyerarxiy/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/28_2027-01-03_1800_normativ-huquqi-aktlarin-iyerarxiy.mp4` — 21.5 san. video
+## 28. 24.12.2026 · 12:00 — Normativ hüquqi aktların iyerarxiyası
+Video: `tiktok/28_normativ-huquqi-aktlarin-iyerarxiy.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📚 NHA iyerarxiyası (Konstitusiya, Maddə 148)
 
@@ -662,11 +579,9 @@ Sıranı əzbərlə, imtahanda mütləq düşür 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 29. 04.01.2027 · 12:00 — Sual: Normativ hüquqi aktlar
-- **Instagram:** `posts/29_2027-01-04_1200_sual-normativ-huquqi-aktlar/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/29_2027-01-04_1200_sual-normativ-huquqi-aktlar.mp4` — 17 san. video
+## 29. 24.12.2026 · 14:00 — Sual: Normativ hüquqi aktlar
+Video: `tiktok/29_sual-normativ-huquqi-aktlar.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Normativ hüquqi aktlar
 
@@ -687,11 +602,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 30. 04.01.2027 · 18:00 — Ulduzlar rütbəni göstərir
-- **Instagram:** `posts/30_2027-01-04_1800_ulduzlar-rutbeni-gosterir/` — 1 şəkil
-- **TikTok:** `tiktok/30_2027-01-04_1800_ulduzlar-rutbeni-gosterir.mp4` — 8 san. video
+## 30. 24.12.2026 · 16:00 — Ulduzlar rütbəni göstərir
+Video: `tiktok/30_ulduzlar-rutbeni-gosterir.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 ⭐ Paqondakı ulduzları oxumağı bilirsən?
 
@@ -707,11 +620,9 @@ QanunHub-da paqonun profilində görünür. Növbəti ulduz sənindir 💪
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 31. 05.01.2027 · 12:00 — Dövlət dili
-- **Instagram:** `posts/31_2027-01-05_1200_dovlet-dili/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/31_2027-01-05_1200_dovlet-dili.mp4` — 21.5 san. video
+## 31. 24.12.2026 · 18:00 — Dövlət dili
+Video: `tiktok/31_dovlet-dili.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🇦🇿 Dövlət dili — harada mütləqdir?
 
@@ -726,11 +637,9 @@ QanunHub-da paqonun profilində görünür. Növbəti ulduz sənindir 💪
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 32. 05.01.2027 · 18:00 — Sual: Dövlət dili
-- **Instagram:** `posts/32_2027-01-05_1800_sual-dovlet-dili/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/32_2027-01-05_1800_sual-dovlet-dili.mp4` — 17 san. video
+## 32. 24.12.2026 · 19:30 — Sual: Dövlət dili
+Video: `tiktok/32_sual-dovlet-dili.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət dili
 
@@ -751,11 +660,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 33. 06.01.2027 · 12:00 — Ali Məhkəmə
-- **Instagram:** `posts/33_2027-01-06_1200_ali-mehkeme/` — 1 şəkil
-- **TikTok:** `tiktok/33_2027-01-06_1200_ali-mehkeme.mp4` — 8 san. video
+## 33. 24.12.2026 · 21:00 — Ali Məhkəmə
+Video: `tiktok/33_ali-mehkeme.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 ⚖️ Ali Məhkəmə
 
@@ -771,11 +678,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 34. 06.01.2027 · 18:00 — İnzibati icraatın müddətləri
-- **Instagram:** `posts/34_2027-01-06_1800_inzibati-icraatin-muddetleri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/34_2027-01-06_1800_inzibati-icraatin-muddetleri.mp4` — 21.5 san. video
+## 34. 25.12.2026 · 09:00 — İnzibati icraatın müddətləri
+Video: `tiktok/34_inzibati-icraatin-muddetleri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ⏳ İnzibati icraatın müddətləri
 
@@ -793,11 +698,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 35. 07.01.2027 · 12:00 — Sual: İnzibati icraat
-- **Instagram:** `posts/35_2027-01-07_1200_sual-inzibati-icraat/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/35_2027-01-07_1200_sual-inzibati-icraat.mp4` — 17 san. video
+## 35. 25.12.2026 · 10:30 — Sual: İnzibati icraat
+Video: `tiktok/35_sual-inzibati-icraat.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 İnzibati icraat
 
@@ -818,11 +721,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 36. 07.01.2027 · 18:00 — «Dəmir iradə»
-- **Instagram:** `posts/36_2027-01-07_1800_demir-irade/` — 1 şəkil
-- **TikTok:** `tiktok/36_2027-01-07_1800_demir-irade.mp4` — 8 san. video
+## 36. 25.12.2026 · 12:00 — «Dəmir iradə»
+Video: `tiktok/36_demir-irade.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🔥 «Dəmir iradə» medalı
 
@@ -840,11 +741,9 @@ Sənin indiki seriyan neçə gündür? Şərhdə yaz 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 37. 08.01.2027 · 12:00 — İnzibati şikayət
-- **Instagram:** `posts/37_2027-01-08_1200_inzibati-sikayet/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/37_2027-01-08_1200_inzibati-sikayet.mp4` — 21.5 san. video
+## 37. 25.12.2026 · 14:00 — İnzibati şikayət
+Video: `tiktok/37_inzibati-sikayet.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📝 İnzibati şikayət
 
@@ -862,11 +761,9 @@ Sənin indiki seriyan neçə gündür? Şərhdə yaz 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 38. 08.01.2027 · 18:00 — Sual: Ombudsman
-- **Instagram:** `posts/38_2027-01-08_1800_sual-ombudsman/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/38_2027-01-08_1800_sual-ombudsman.mp4` — 17 san. video
+## 38. 25.12.2026 · 16:00 — Sual: Ombudsman
+Video: `tiktok/38_sual-ombudsman.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Ombudsman
 
@@ -887,11 +784,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 39. 09.01.2027 · 12:00 — Prokurorluq
-- **Instagram:** `posts/39_2027-01-09_1200_prokurorluq/` — 1 şəkil
-- **TikTok:** `tiktok/39_2027-01-09_1200_prokurorluq.mp4` — 8 san. video
+## 39. 25.12.2026 · 18:00 — Prokurorluq
+Video: `tiktok/39_prokurorluq.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 ⚖️ Prokurorluq
 
@@ -906,11 +801,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 40. 09.01.2027 · 18:00 — Ombudsmana müraciət
-- **Instagram:** `posts/40_2027-01-09_1800_ombudsmana-muraciet/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/40_2027-01-09_1800_ombudsmana-muraciet.mp4` — 21.5 san. video
+## 40. 25.12.2026 · 19:30 — Ombudsmana müraciət
+Video: `tiktok/40_ombudsmana-muraciet.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🛡 Ombudsmana müraciət
 
@@ -924,11 +817,9 @@ Ombudsman: 7 il müddətinə, 83 səslə seçilir, ən çoxu 2 dəfə.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 41. 10.01.2027 · 12:00 — Sual: Məhkəmələr və hakimlər
-- **Instagram:** `posts/41_2027-01-10_1200_sual-mehkemeler-ve-hakimler/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/41_2027-01-10_1200_sual-mehkemeler-ve-hakimler.mp4` — 17 san. video
+## 41. 25.12.2026 · 21:00 — Sual: Məhkəmələr və hakimlər
+Video: `tiktok/41_sual-mehkemeler-ve-hakimler.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Məhkəmələr və hakimlər
 
@@ -949,11 +840,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 42. 10.01.2027 · 18:00 — «Diqqətli göz»
-- **Instagram:** `posts/42_2027-01-10_1800_diqqetli-goz/` — 1 şəkil
-- **TikTok:** `tiktok/42_2027-01-10_1800_diqqetli-goz.mp4` — 8 san. video
+## 42. 26.12.2026 · 09:00 — «Diqqətli göz»
+Video: `tiktok/42_diqqetli-goz.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 👁 «Diqqətli göz» nişanı
 
@@ -970,11 +859,9 @@ Birlikdə bazanı daha dəqiq edirik 🤝
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 43. 11.01.2027 · 12:00 — Məhkəmə sistemi
-- **Instagram:** `posts/43_2027-01-11_1200_mehkeme-sistemi/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/43_2027-01-11_1200_mehkeme-sistemi.mp4` — 21.5 san. video
+## 43. 26.12.2026 · 10:30 — Məhkəmə sistemi
+Video: `tiktok/43_mehkeme-sistemi.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ⚖️ Məhkəmə sistemi
 
@@ -992,11 +879,9 @@ Prinsiplər: bərabərlik (M.7), hakimlərin müstəqilliyi (M.8), təqsirsizlik
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 44. 11.01.2027 · 18:00 — Sual: Elektron imza
-- **Instagram:** `posts/44_2027-01-11_1800_sual-elektron-imza/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/44_2027-01-11_1800_sual-elektron-imza.mp4` — 17 san. video
+## 44. 26.12.2026 · 12:00 — Sual: Elektron imza
+Video: `tiktok/44_sual-elektron-imza.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Elektron imza
 
@@ -1017,11 +902,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 45. 12.01.2027 · 12:00 — Hesablama Palatası
-- **Instagram:** `posts/45_2027-01-12_1200_hesablama-palatasi/` — 1 şəkil
-- **TikTok:** `tiktok/45_2027-01-12_1200_hesablama-palatasi.mp4` — 8 san. video
+## 45. 26.12.2026 · 13:30 — Hesablama Palatası
+Video: `tiktok/45_hesablama-palatasi.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 📊 Hesablama Palatası
 
@@ -1035,11 +918,9 @@ Tələ sual: «Hesablama Palatasını Prezident yaradır» — YANLIŞDIR ❌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 46. 12.01.2027 · 18:00 — Hakim kim ola bilər?
-- **Instagram:** `posts/46_2027-01-12_1800_hakim-kim-ola-biler/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/46_2027-01-12_1800_hakim-kim-ola-biler.mp4` — 21.5 san. video
+## 46. 26.12.2026 · 15:00 — Hakim kim ola bilər?
+Video: `tiktok/46_hakim-kim-ola-biler.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 👨‍⚖️ Hakim kim ola bilər? (Konstitusiya, Maddə 126)
 
@@ -1055,11 +936,9 @@ Tələ sual: «Hesablama Palatasını Prezident yaradır» — YANLIŞDIR ❌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 47. 13.01.2027 · 12:00 — Sual: Mülki Məcəllə
-- **Instagram:** `posts/47_2027-01-13_1200_sual-mulki-mecelle/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/47_2027-01-13_1200_sual-mulki-mecelle.mp4` — 17 san. video
+## 47. 26.12.2026 · 16:30 — Sual: Mülki Məcəllə
+Video: `tiktok/47_sual-mulki-mecelle.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Mülki Məcəllə
 
@@ -1080,11 +959,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 48. 13.01.2027 · 18:00 — Mərkəzi Bank
-- **Instagram:** `posts/48_2027-01-13_1800_merkezi-bank/` — 1 şəkil
-- **TikTok:** `tiktok/48_2027-01-13_1800_merkezi-bank.mp4` — 8 san. video
+## 48. 26.12.2026 · 18:00 — Mərkəzi Bank
+Video: `tiktok/48_merkezi-bank.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏦 Mərkəzi Bank — Konstitusiyada
 
@@ -1098,11 +975,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 49. 14.01.2027 · 12:00 — Elektron imza və elektron sənəd
-- **Instagram:** `posts/49_2027-01-14_1200_elektron-imza-ve-elektron-sened/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/49_2027-01-14_1200_elektron-imza-ve-elektron-sened.mp4` — 21.5 san. video
+## 49. 26.12.2026 · 19:30 — Elektron imza və elektron sənəd
+Video: `tiktok/49_elektron-imza-ve-elektron-sened.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ✍️ Elektron imza və elektron sənəd
 
@@ -1117,11 +992,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 50. 14.01.2027 · 18:00 — Sual: Əmək Məcəlləsi
-- **Instagram:** `posts/50_2027-01-14_1800_sual-emek-mecellesi/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/50_2027-01-14_1800_sual-emek-mecellesi.mp4` — 17 san. video
+## 50. 26.12.2026 · 21:00 — Sual: Əmək Məcəlləsi
+Video: `tiktok/50_sual-emek-mecellesi.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Əmək Məcəlləsi
 
@@ -1142,11 +1015,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 51. 15.01.2027 · 12:00 — Eyni suallar. Bir lövhə.
-- **Instagram:** `posts/51_2027-01-15_1200_eyni-suallar-bir-lovhe/` — 1 şəkil
-- **TikTok:** `tiktok/51_2027-01-15_1200_eyni-suallar-bir-lovhe.mp4` — 8 san. video
+## 51. 27.12.2026 · 09:00 — Eyni suallar. Bir lövhə.
+Video: `tiktok/51_eyni-suallar-bir-lovhe.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏆 QanunHub yarışları
 
@@ -1162,11 +1033,9 @@ Növbəti yarışda görüşək 💪
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 52. 15.01.2027 · 18:00 — Məlumat azadlığı
-- **Instagram:** `posts/52_2027-01-15_1800_melumat-azadligi/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/52_2027-01-15_1800_melumat-azadligi.mp4` — 21.5 san. video
+## 52. 27.12.2026 · 10:30 — Məlumat azadlığı
+Video: `tiktok/52_melumat-azadligi.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📰 Məlumat azadlığı
 
@@ -1183,11 +1052,9 @@ Subyektlər: fiziki və hüquqi şəxslər (Maddə 4).
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 53. 16.01.2027 · 12:00 — Sual: Kargüzarlıq
-- **Instagram:** `posts/53_2027-01-16_1200_sual-karguzarliq/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/53_2027-01-16_1200_sual-karguzarliq.mp4` — 17 san. video
+## 53. 27.12.2026 · 12:00 — Sual: Kargüzarlıq
+Video: `tiktok/53_sual-karguzarliq.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Kargüzarlıq
 
@@ -1208,11 +1075,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 54. 16.01.2027 · 18:00 — Bələdiyyələr
-- **Instagram:** `posts/54_2027-01-16_1800_belediyyeler/` — 1 şəkil
-- **TikTok:** `tiktok/54_2027-01-16_1800_belediyyeler.mp4` — 8 san. video
+## 54. 27.12.2026 · 14:00 — Bələdiyyələr
+Video: `tiktok/54_belediyyeler.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏘 Bələdiyyələr
 
@@ -1226,11 +1091,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 55. 17.01.2027 · 12:00 — Dövlət qulluğu kimlərə şamil olunmur?
-- **Instagram:** `posts/55_2027-01-17_1200_dovlet-qullugu-kimlere-samil-olunm/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/55_2027-01-17_1200_dovlet-qullugu-kimlere-samil-olunm.mp4` — 21.5 san. video
+## 55. 27.12.2026 · 16:00 — Dövlət qulluğu kimlərə şamil olunmur?
+Video: `tiktok/55_dovlet-qullugu-kimlere-samil-olunm.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ❓ Dövlət qulluğu haqqında Qanun kimlərə şamil olunmur?
 
@@ -1247,11 +1110,9 @@ Başqa hal nəzərdə tutulmayıbsa (Maddə 2.2):
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 56. 17.01.2027 · 18:00 — Sual: Dövlət rəmzləri
-- **Instagram:** `posts/56_2027-01-17_1800_sual-dovlet-remzleri/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/56_2027-01-17_1800_sual-dovlet-remzleri.mp4` — 17 san. video
+## 56. 27.12.2026 · 18:00 — Sual: Dövlət rəmzləri
+Video: `tiktok/56_sual-dovlet-remzleri.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət rəmzləri
 
@@ -1272,11 +1133,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 57. 18.01.2027 · 12:00 — İmtahan gününü əvvəlcədən yaşa
-- **Instagram:** `posts/57_2027-01-18_1200_imtahan-gununu-evvelceden-yasa/` — 1 şəkil
-- **TikTok:** `tiktok/57_2027-01-18_1200_imtahan-gununu-evvelceden-yasa.mp4` — 8 san. video
+## 57. 27.12.2026 · 19:30 — İmtahan gününü əvvəlcədən yaşa
+Video: `tiktok/57_imtahan-gununu-evvelceden-yasa.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 📝 Sınaq imtahanı
 
@@ -1292,11 +1151,9 @@ Sınaqdan keçdikcə «Sınaq qəhrəmanı», 90%-dən yuxarı nəticələr üç
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 58. 18.01.2027 · 18:00 — Hüquq və fəaliyyət qabiliyyəti
-- **Instagram:** `posts/58_2027-01-18_1800_huquq-ve-fealiyyet-qabiliyyeti/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/58_2027-01-18_1800_huquq-ve-fealiyyet-qabiliyyeti.mp4` — 21.5 san. video
+## 58. 27.12.2026 · 21:00 — Hüquq və fəaliyyət qabiliyyəti
+Video: `tiktok/58_huquq-ve-fealiyyet-qabiliyyeti.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 👶➡️🧑 Fəaliyyət qabiliyyəti (Mülki Məcəllə, Maddə 28)
 
@@ -1310,11 +1167,9 @@ Sınaqdan keçdikcə «Sınaq qəhrəmanı», 90%-dən yuxarı nəticələr üç
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 59. 19.01.2027 · 12:00 — Sual: Konstitusiya
-- **Instagram:** `posts/59_2027-01-19_1200_sual-konstitusiya/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/59_2027-01-19_1200_sual-konstitusiya.mp4` — 17 san. video
+## 59. 28.12.2026 · 09:00 — Sual: Konstitusiya
+Video: `tiktok/59_sual-konstitusiya.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Konstitusiya
 
@@ -1335,11 +1190,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 60. 19.01.2027 · 18:00 — Naxçıvan MR Ali Məclisi
-- **Instagram:** `posts/60_2027-01-19_1800_naxcivan-mr-ali-meclisi/` — 1 şəkil
-- **TikTok:** `tiktok/60_2027-01-19_1800_naxcivan-mr-ali-meclisi.mp4` — 8 san. video
+## 60. 28.12.2026 · 10:30 — Naxçıvan MR Ali Məclisi
+Video: `tiktok/60_naxcivan-mr-ali-meclisi.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🏛 Naxçıvan Muxtar Respublikasının Ali Məclisi
 
@@ -1354,11 +1207,9 @@ Tələ: Ali Məclis «ali kateqoriya» deyil — 1-ci kateqoriyadır ❗
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 61. 20.01.2027 · 12:00 — Anma
-- **Instagram:** `posts/61_2027-01-20_1200_anma/` — 1 şəkil
-- **TikTok:** `tiktok/61_2027-01-20_1200_anma.mp4` — 8 san. video
+## 61. 20.01.2027 · 12:00 — Anma ⚠️ 10 günlük pəncərədən kənar — ayrıca planla
+Video: `tiktok/61_anma.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 20 Yanvar — Ümumxalq Hüzn Günü.
 
@@ -1369,11 +1220,9 @@ Allah bütün şəhidlərimizə rəhmət eləsin. 🥀
 #20yanvar #ümumxalqhüzngünü #şəhidlərimiz #azərbaycan
 ```
 
-## 62. 21.01.2027 · 12:00 — Əmək müqaviləsinə xitam
-- **Instagram:** `posts/62_2027-01-21_1200_emek-muqavilesine-xitam/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/62_2027-01-21_1200_emek-muqavilesine-xitam.mp4` — 21.5 san. video
+## 62. 28.12.2026 · 12:00 — Əmək müqaviləsinə xitam
+Video: `tiktok/62_emek-muqavilesine-xitam.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📄 Əmək müqaviləsinə xitam (Əmək Məcəlləsi, Maddə 68)
 
@@ -1390,11 +1239,9 @@ e) müqavilədə müəyyən edilmiş hallar
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 63. 21.01.2027 · 18:00 — Sual: Dövlət qulluğu
-- **Instagram:** `posts/63_2027-01-21_1800_sual-dovlet-qullugu/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/63_2027-01-21_1800_sual-dovlet-qullugu.mp4` — 17 san. video
+## 63. 28.12.2026 · 14:00 — Sual: Dövlət qulluğu
+Video: `tiktok/63_sual-dovlet-qullugu.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət qulluğu
 
@@ -1415,11 +1262,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 64. 22.01.2027 · 12:00 — Unutmağa qoymayan sistem
-- **Instagram:** `posts/64_2027-01-22_1200_unutmaga-qoymayan-sistem/` — 1 şəkil
-- **TikTok:** `tiktok/64_2027-01-22_1200_unutmaga-qoymayan-sistem.mp4` — 8 san. video
+## 64. 28.12.2026 · 16:00 — Unutmağa qoymayan sistem
+Video: `tiktok/64_unutmaga-qoymayan-sistem.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🔁 Aralıqlı təkrar
 
@@ -1434,11 +1279,9 @@ Oxuduğunun çoxunu bir həftəyə unuduruq. QanunHub sualı unutmağa başladı
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 65. 22.01.2027 · 18:00 — İntizam tənbehləri
-- **Instagram:** `posts/65_2027-01-22_1800_intizam-tenbehleri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/65_2027-01-22_1800_intizam-tenbehleri.mp4` — 21.5 san. video
+## 65. 28.12.2026 · 18:00 — İntizam tənbehləri
+Video: `tiktok/65_intizam-tenbehleri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 ⚠️ İntizam tənbehləri (Əmək Məcəlləsi)
 
@@ -1454,11 +1297,9 @@ Xəbərdarlıq tənbeh sayılmır. Tənbeh 6 ay qüvvədə olur və vaxtından �
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 66. 23.01.2027 · 12:00 — Sual: Etik davranış
-- **Instagram:** `posts/66_2027-01-23_1200_sual-etik-davranis/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/66_2027-01-23_1200_sual-etik-davranis.mp4` — 17 san. video
+## 66. 28.12.2026 · 19:30 — Sual: Etik davranış
+Video: `tiktok/66_sual-etik-davranis.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Etik davranış
 
@@ -1479,11 +1320,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 67. 23.01.2027 · 18:00 — Korrupsiyaya qarşı mübarizə üzrə Komissiya
-- **Instagram:** `posts/67_2027-01-23_1800_korrupsiyaya-qarsi-mubarize-uzre-k/` — 1 şəkil
-- **TikTok:** `tiktok/67_2027-01-23_1800_korrupsiyaya-qarsi-mubarize-uzre-k.mp4` — 8 san. video
+## 67. 28.12.2026 · 21:00 — Korrupsiyaya qarşı mübarizə üzrə Komissiya
+Video: `tiktok/67_korrupsiyaya-qarsi-mubarize-uzre-k.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🛑 Korrupsiyaya qarşı mübarizə üzrə Komissiya
 
@@ -1500,11 +1339,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 68. 24.01.2027 · 12:00 — Sənəd blankının rekvizitləri
-- **Instagram:** `posts/68_2027-01-24_1200_sened-blankinin-rekvizitleri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/68_2027-01-24_1200_sened-blankinin-rekvizitleri.mp4` — 21.5 san. video
+## 68. 29.12.2026 · 09:00 — Sənəd blankının rekvizitləri
+Video: `tiktok/68_sened-blankinin-rekvizitleri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🗂 Sənəd blankının rekvizitləri (Kargüzarlıq)
 
@@ -1520,11 +1357,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 69. 24.01.2027 · 18:00 — Sual: Korrupsiya
-- **Instagram:** `posts/69_2027-01-24_1800_sual-korrupsiya/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/69_2027-01-24_1800_sual-korrupsiya.mp4` — 17 san. video
+## 69. 29.12.2026 · 10:30 — Sual: Korrupsiya
+Video: `tiktok/69_sual-korrupsiya.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Korrupsiya
 
@@ -1545,11 +1380,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 70. 25.01.2027 · 12:00 — «14 gün», «83 səs», «24 saat»
-- **Instagram:** `posts/70_2027-01-25_1200_14-gun-83-ses-24-saat/` — 1 şəkil
-- **TikTok:** `tiktok/70_2027-01-25_1200_14-gun-83-ses-24-saat.mp4` — 8 san. video
+## 70. 29.12.2026 · 12:00 — «14 gün», «83 səs», «24 saat»
+Video: `tiktok/70_14-gun-83-ses-24-saat.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 🔢 Rəqəm məşqi
 
@@ -1565,11 +1398,9 @@ Rəqəm məşqində qanunun öz cümləsi verilir, rəqəmi sən tamamlayırsan:
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 71. 25.01.2027 · 18:00 — Dövlət rəmzləri
-- **Instagram:** `posts/71_2027-01-25_1800_dovlet-remzleri/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/71_2027-01-25_1800_dovlet-remzleri.mp4` — 21.5 san. video
+## 71. 29.12.2026 · 14:00 — Dövlət rəmzləri
+Video: `tiktok/71_dovlet-remzleri.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🇦🇿 Dövlət rəmzləri
 
@@ -1585,11 +1416,9 @@ Bayraq: bərabər enli 3 üfüqi zolaq — mavi, qırmızı, yaşıl; qırmızı
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 72. 26.01.2027 · 12:00 — Sual: Məlumat azadlığı
-- **Instagram:** `posts/72_2027-01-26_1200_sual-melumat-azadligi/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/72_2027-01-26_1200_sual-melumat-azadligi.mp4` — 17 san. video
+## 72. 29.12.2026 · 16:00 — Sual: Məlumat azadlığı
+Video: `tiktok/72_sual-melumat-azadligi.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Məlumat azadlığı
 
@@ -1610,11 +1439,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 73. 26.01.2027 · 18:00 — Apellyasiya Şurası
-- **Instagram:** `posts/73_2027-01-26_1800_apellyasiya-surasi/` — 1 şəkil
-- **TikTok:** `tiktok/73_2027-01-26_1800_apellyasiya-surasi.mp4` — 8 san. video
+## 73. 29.12.2026 · 18:00 — Apellyasiya Şurası
+Video: `tiktok/73_apellyasiya-surasi.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 📂 Apellyasiya Şurası
 
@@ -1629,11 +1456,9 @@ Bu qanundan daha 2 rəqəm:
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 74. 27.01.2027 · 12:00 — Ən çox səhv salınan 10 rəqəm
-- **Instagram:** `posts/74_2027-01-27_1200_en-cox-sehv-salinan-10-reqem/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/74_2027-01-27_1200_en-cox-sehv-salinan-10-reqem.mp4` — 21.5 san. video
+## 74. 29.12.2026 · 19:30 — Ən çox səhv salınan 10 rəqəm
+Video: `tiktok/74_en-cox-sehv-salinan-10-reqem.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🔢 Ən çox səhv salınan 10 rəqəm
 
@@ -1655,11 +1480,9 @@ Neçəsini bilirdin? 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 75. 27.01.2027 · 18:00 — Sual: Müraciətlər
-- **Instagram:** `posts/75_2027-01-27_1800_sual-muracietler/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/75_2027-01-27_1800_sual-muracietler.mp4` — 17 san. video
+## 75. 29.12.2026 · 21:00 — Sual: Müraciətlər
+Video: `tiktok/75_sual-muracietler.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Müraciətlər
 
@@ -1680,11 +1503,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 76. 28.01.2027 · 12:00 — Hakimləri kim təyin edir?
-- **Instagram:** `posts/76_2027-01-28_1200_hakimleri-kim-teyin-edir/` — 1 şəkil
-- **TikTok:** `tiktok/76_2027-01-28_1200_hakimleri-kim-teyin-edir.mp4` — 8 san. video
+## 76. 30.12.2026 · 09:00 — Hakimləri kim təyin edir?
+Video: `tiktok/76_hakimleri-kim-teyin-edir.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 👨‍⚖️ Hakimləri kim təyin edir?
 
@@ -1700,11 +1521,9 @@ Hakim ola bilmək üçün: seçkilərdə iştirak hüququ, ali hüquq təhsili v
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 77. 28.01.2027 · 18:00 — Ən çox sual olan mövzular
-- **Instagram:** `posts/77_2027-01-28_1800_en-cox-sual-olan-movzular/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/77_2027-01-28_1800_en-cox-sual-olan-movzular.mp4` — 21.5 san. video
+## 77. 30.12.2026 · 10:30 — Ən çox sual olan mövzular
+Video: `tiktok/77_en-cox-sual-olan-movzular.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📊 Ən çox sual olan mövzular (QanunHub sual bazası)
 
@@ -1721,11 +1540,9 @@ Sualların təxminən üçdə biri Konstitusiyadandır. Hazırlığa ondan başl
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 78. 29.01.2027 · 12:00 — Sual: İnformasiya əldə etmək
-- **Instagram:** `posts/78_2027-01-29_1200_sual-informasiya-elde-etmek/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/78_2027-01-29_1200_sual-informasiya-elde-etmek.mp4` — 17 san. video
+## 78. 30.12.2026 · 12:00 — Sual: İnformasiya əldə etmək
+Video: `tiktok/78_sual-informasiya-elde-etmek.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 İnformasiya əldə etmək
 
@@ -1746,11 +1563,9 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 79. 29.01.2027 · 18:00 — Öz yerini gör
-- **Instagram:** `posts/79_2027-01-29_1800_oz-yerini-gor/` — 1 şəkil
-- **TikTok:** `tiktok/79_2027-01-29_1800_oz-yerini-gor.mp4` — 8 san. video
+## 79. 30.12.2026 · 14:00 — Öz yerini gör
+Video: `tiktok/79_oz-yerini-gor.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
 📈 QanunHub reytinqi
 
@@ -1765,11 +1580,9 @@ Bu həftə neçənci yerdəsən? 👀
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 80. 30.01.2027 · 12:00 — Konstitusiya: əsas hüquqlar
-- **Instagram:** `posts/80_2027-01-30_1200_konstitusiya-esas-huquqlar/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/80_2027-01-30_1200_konstitusiya-esas-huquqlar.mp4` — 21.5 san. video
+## 80. 30.12.2026 · 16:00 — Konstitusiya: əsas hüquqlar
+Video: `tiktok/80_konstitusiya-esas-huquqlar.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 📜 Konstitusiya: əsas hüquqlar
 
@@ -1789,11 +1602,9 @@ Maddə nömrəsi ilə hüququ birlikdə yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 81. 30.01.2027 · 18:00 — Sual: Dövlət sirri
-- **Instagram:** `posts/81_2027-01-30_1800_sual-dovlet-sirri/` — 2 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/81_2027-01-30_1800_sual-dovlet-sirri.mp4` — 17 san. video
+## 81. 30.12.2026 · 18:00 — Sual: Dövlət sirri
+Video: `tiktok/81_sual-dovlet-sirri.mp4` — 17 san.
 
-**TikTok açıqlaması:**
 ```
 📚 Dövlət sirri
 
@@ -1814,15 +1625,13 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 82. 31.01.2027 · 12:00 — Bu ay nələri öyrəndik
-- **Instagram:** `posts/82_2027-01-31_1200_bu-ay-neleri-oyrendik/` — 1 şəkil
-- **TikTok:** `tiktok/82_2027-01-31_1200_bu-ay-neleri-oyrendik.mp4` — 8 san. video
+## 82. 30.12.2026 · 19:30 — Qurumlar: 6 əsas rəqəm
+Video: `tiktok/82_qurumlar-6-esas-reqem.mp4` — 8 san.
 
-**TikTok açıqlaması:**
 ```
-📅 Yanvarın yekunu
+📅 Yekun
 
-Bu ay qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
+Qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
 
 • 125 — Milli Məclisin deputatları
 • 5 il — Milli Məclisin çağırışı
@@ -1832,18 +1641,16 @@ Bu ay qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
 • 83 səs — Ombudsmanın seçilməsi
 
 Hamısını bilirdin? Şərhdə yaz: neçəsini 👇
-Fevralda yeni mövzularla davam edirik.
+Yeni mövzularla davam edirik.
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 83. 31.01.2027 · 18:00 — 30 günlük hazırlıq planı
-- **Instagram:** `posts/83_2027-01-31_1800_30-gunluk-hazirliq-plani/` — 5 şəkil (karusel, 1→sonuncu sıra ilə)
-- **TikTok:** `tiktok/83_2027-01-31_1800_30-gunluk-hazirliq-plani.mp4` — 21.5 san. video
+## 83. 30.12.2026 · 21:00 — 30 günlük hazırlıq planı
+Video: `tiktok/83_30-gunluk-hazirliq-plani.mp4` — 21.5 san.
 
-**TikTok açıqlaması:**
 ```
 🗓 30 günlük hazırlıq planı
 
@@ -1851,7 +1658,7 @@ Fevralda yeni mövzularla davam edirik.
 11–20: Dövlət qulluğu, Etik davranış, Korrupsiya, Müraciətlər, İnformasiya, İnzibati icraat
 21–30: qalan mövzular + həftədə 2 sınaq imtahanı + zəif mövzular
 
-Hər gün 20 dəqiqə. Fevralda başlamağa hazırsan? 💪
+Hər gün 20 dəqiqə. Bu gün başlamağa hazırsan? 💪
 
 Saxla 📌
 

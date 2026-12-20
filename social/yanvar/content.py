@@ -48,7 +48,7 @@ COL1 = [
   # 8 Generallıq yolu
   dict(slides=[dict(kind='feature', kicker='Generallıq yolu', title='General olmaq üçün bal azdır', sub='General rütbələri üçün ardıcıl məşq günləri də tələb olunur.',
         stats=[('14 gün', 'General-mayor'), ('21 gün', 'General-leytenant'), ('30 gün', 'General-polkovnik'), ('45 gün', 'Ordu generalı')])],
-       cap='⭐ Generallıq yolu\n\nPolkovnikə qədər rütbəni bal həll edir. Generallıqda isə ardıcıl günlər də lazımdır:\n\n• General-mayor — 14 gün ardıcıl\n• General-leytenant — 21 gün\n• General-polkovnik — 30 gün\n• Ordu generalı — 45 gün\n\nYeni ilə yeni seriya ilə başla 🔥\n\n🔗 Link bioda',
+       cap='⭐ Generallıq yolu\n\nPolkovnikə qədər rütbəni bal həll edir. Generallıqda isə ardıcıl günlər də lazımdır:\n\n• General-mayor — 14 gün ardıcıl\n• General-leytenant — 21 gün\n• General-polkovnik — 30 gün\n• Ordu generalı — 45 gün\n\nBu gün yeni seriyaya başla 🔥\n\n🔗 Link bioda',
        tags='#rütbə #general #motivasiya ' + TAGS_BASE),
   # 9 Nazirlər Kabineti
   dict(slides=[dict(kind='inst', kicker='Qurum', title='Nazirlər Kabineti', sub='Prezidentin yuxarı icra orqanı',
@@ -150,10 +150,10 @@ COL1 = [
         stats=[('Həftəlik', 'lövhə'), ('Aylıq', 'lövhə'), ('Kateqoriya', 'üzrə ayrıca sıralama'), ('Ədalətli', 'botvari cavablar sayılmır')])],
        cap='📈 QanunHub reytinqi\n\n• Həftəlik və aylıq lövhə\n• Ümumi və öz kateqoriyan üzrə sıralama\n• Botvari sürətli cavablar sayılmır, ona görə yarış ədalətlidir\n\nBu həftə neçənci yerdəsən? 👀\n\n🔗 Link bioda',
        tags='#reytinq #yarış ' + TAGS_BASE),
-  # 27 Yanvarın yekunu
-  dict(slides=[dict(kind='feature', kicker='Yanvarın yekunu', title='Bu ay nələri öyrəndik', sub='Qurumlar haqqında 6 əsas rəqəm.',
+  # 27 Yekun
+  dict(slides=[dict(kind='feature', kicker='Yekun', title='Qurumlar: 6 əsas rəqəm', sub='Yadda saxlamalı olduğun rəqəmlər.',
         stats=[('125', 'Milli Məclisin deputatları'), ('9', 'Konstitusiya Məhkəməsinin hakimləri'), ('7 il', 'Prezident və Ombudsmanın müddəti'), ('83 səs', 'Ombudsmanın seçilməsi')])],
-       cap='📅 Yanvarın yekunu\n\nBu ay qurumlar haqqında danışdıq. Ən vacib rəqəmlər:\n\n• 125 — Milli Məclisin deputatları\n• 5 il — Milli Məclisin çağırışı\n• 9 — Konstitusiya Məhkəməsinin hakimləri\n• 7 il — Prezidentin səlahiyyət müddəti\n• 7 il — Ombudsmanın səlahiyyət müddəti\n• 83 səs — Ombudsmanın seçilməsi\n\nHamısını bilirdin? Şərhdə yaz: neçəsini 👇\nFevralda yeni mövzularla davam edirik.\n\n🔗 Link bioda',
+       cap='📅 Yekun\n\nQurumlar haqqında danışdıq. Ən vacib rəqəmlər:\n\n• 125 — Milli Məclisin deputatları\n• 5 il — Milli Məclisin çağırışı\n• 9 — Konstitusiya Məhkəməsinin hakimləri\n• 7 il — Prezidentin səlahiyyət müddəti\n• 7 il — Ombudsmanın səlahiyyət müddəti\n• 83 səs — Ombudsmanın seçilməsi\n\nHamısını bilirdin? Şərhdə yaz: neçəsini 👇\nYeni mövzularla davam edirik.\n\n🔗 Link bioda',
        tags='#yekun ' + TAGS_BASE),
 ]
 
@@ -343,5 +343,5 @@ COL2 = [
     L('1–10-cu günlər', [('', 'Konstitusiya: hər gün 2–3 dərs'), ('', 'Hər dərsdən sonra rəqəm məşqi'), ('', 'Səhvləri təkrar siyahısına burax')]),
     L('11–20-ci günlər', [('', 'Dövlət qulluğu, Etik davranış, Korrupsiya'), ('', 'Müraciətlər, İnformasiya, İnzibati icraat'), ('', 'Hər gün aralıqlı təkrar')]),
     L('21–30-cu günlər', [('', 'Qalan mövzular: Kargüzarlıq, Dövlət dili, rəmzlər...'), ('', 'Həftədə 2 sınaq imtahanı (40 sual, 50 dəqiqə)'), ('', 'Zəif mövzulara qayıt')]),
-  ], '🗓 30 günlük hazırlıq planı\n\n1–10: Konstitusiya + rəqəm məşqi\n11–20: Dövlət qulluğu, Etik davranış, Korrupsiya, Müraciətlər, İnformasiya, İnzibati icraat\n21–30: qalan mövzular + həftədə 2 sınaq imtahanı + zəif mövzular\n\nHər gün 20 dəqiqə. Fevralda başlamağa hazırsan? 💪\n\nSaxla 📌\n\n🔗 Link bioda', '#hazırlıqplanı ' + TAGS_BASE),
+  ], '🗓 30 günlük hazırlıq planı\n\n1–10: Konstitusiya + rəqəm məşqi\n11–20: Dövlət qulluğu, Etik davranış, Korrupsiya, Müraciətlər, İnformasiya, İnzibati icraat\n21–30: qalan mövzular + həftədə 2 sınaq imtahanı + zəif mövzular\n\nHər gün 20 dəqiqə. Bu gün başlamağa hazırsan? 💪\n\nSaxla 📌\n\n🔗 Link bioda', '#hazırlıqplanı ' + TAGS_BASE),
 ]

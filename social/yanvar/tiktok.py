@@ -5,7 +5,7 @@ Each post becomes a 1080x1920 silent slideshow video (posts/<folder>/*.jpg centr
 and schedule.csv / PAYLASIM-PLANI.md list date, time, file and caption for Instagram and TikTok.
 Run after render.py:  python3 social/yanvar/tiktok.py
 """
-import csv, glob, json, os, re, subprocess, tempfile
+import csv, glob, json, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 POSTS = json.load(open(os.path.join(HERE, 'posts.json')))
@@ -46,27 +46,91 @@ def video(p):
     return os.path.basename(out), sum(durs)
 
 
+from datetime import date, timedelta
+
+START = date(2026, 12, 21)
+IG_DAYS, TT_DAYS = 30, 10
+IG_TIMES = {2: ['12:00', '18:00'], 3: ['12:00', '18:00', '21:00']}
+TT_TIMES = {8: ['09:00', '10:30', '12:00', '14:00', '16:00', '18:00', '19:30', '21:00'],
+            9: ['09:00', '10:30', '12:00', '13:30', '15:00', '16:30', '18:00', '19:30', '21:00']}
+PINNED = {'Bayram': ('2026-12-31', '12:00'), 'Anma': ('2027-01-20', '12:00')}
+
+
+def slots(days, total, times):
+    out = []
+    for d in range(days):
+        n = round(total * (d + 1) / days) - round(total * d / days)
+        out += [((START + timedelta(d)).isoformat(), t) for t in times[n]]
+    return out
+
+
+def assign(posts, days, times):
+    """Regular posts fill the window in order; the two date-bound posts keep their own day."""
+    regular = [p for p in posts if p['kind'] not in PINNED]
+    inside = [p for p in posts if p['kind'] in PINNED and PINNED[p['kind']][0] < (START + timedelta(days)).isoformat()]
+    sl = slots(days, len(regular) + len(inside), times)
+    when = {}
+    for p in inside:
+        d, t = PINNED[p['kind']]
+        best = min((s for s in sl if s[0] == d), key=lambda s: abs(int(s[1][:2]) - int(t[:2])))
+        sl.remove(best); when[p['folder']] = best
+    for p, s in zip(regular, sl):
+        when[p['folder']] = s
+    for p in posts:
+        if p['folder'] not in when:
+            when[p['folder']] = PINNED[p['kind']]
+    return when
+
+
+def az(d):
+    return f'{d[8:10]}.{d[5:7]}.{d[:4]}'
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
-    rows, md = [], []
+    ig = assign(POSTS, IG_DAYS, IG_TIMES)
+    tt = assign(POSTS, TT_DAYS, TT_TIMES)
+    end_ig, end_tt = (START + timedelta(IG_DAYS - 1)).isoformat(), (START + timedelta(TT_DAYS - 1)).isoformat()
+    rows, igmd, ttmd = [], [], []
     for k, p in enumerate(POSTS, 1):
-        vid, secs = video(p)
-        d = f'{p["date"][8:10]}.{p["date"][5:7]}.{p["date"][:4]}'
-        ig_cap = p['cap'] + '\n\n' + p['tags']
-        tt_cap = tiktok_caption(p)
-        rows.append(dict(no=k, date=p['date'], time=p['time'], column=p['col'], type=p['kind'],
-                         instagram_files=f'posts/{p["folder"]}/ ({p["slides"]} şəkil)', tiktok_file=f'tiktok/{vid}',
+        vid, secs = video(p) if '--no-video' not in sys.argv else (p['folder'] + '.mp4', 0)
+        f = p['folder']
+        ig_cap, tt_cap = p['cap'] + '\n\n' + p['tags'], tiktok_caption(p)
+        (di, ti), (dt, tm) = ig[f], tt[f]
+        rows.append(dict(no=k, title=p['title'], instagram_date=di, instagram_time=ti, tiktok_date=dt, tiktok_time=tm,
+                         instagram_files=f'posts/{f}/ ({p["slides"]} şəkil)', tiktok_file=f'tiktok/{vid}',
                          instagram_caption=ig_cap, tiktok_caption=tt_cap))
-        md += [f'## {k}. {d} · {p["time"]} — {p["title"]}',
-               f'- **Instagram:** `posts/{p["folder"]}/` — {p["slides"]} şəkil' + (' (karusel, 1→sonuncu sıra ilə)' if p['slides'] > 1 else ''),
-               f'- **TikTok:** `tiktok/{vid}` — {secs:g} san. video', '',
-               '**TikTok açıqlaması:**', '```', tt_cap, '```', '']
-        print(k, vid, secs)
-    with open(os.path.join(HERE, 'schedule.csv'), 'w', newline='', encoding='utf-8-sig') as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
-        w.writeheader(); w.writerows(rows)
-    head = open(os.path.join(HERE, 'PLAN-HEAD.md')).read()
-    open(os.path.join(HERE, 'PAYLASIM-PLANI.md'), 'w').write(head + '\n'.join(md))
+        later_ig = ' ⚠️ 30 günlük pəncərədən kənar — ayrıca planla' if di > end_ig else ''
+        later_tt = ' ⚠️ 10 günlük pəncərədən kənar — ayrıca planla' if dt > end_tt else ''
+        igmd += [f'## {k}. {az(di)} · {ti} — {p["title"]}{later_ig}',
+                 f'Şəkillər: `posts/{f}/` — {p["slides"]} ədəd' + (' (karusel: 1→sonuncu sıra ilə)' if p['slides'] > 1 else ''), '',
+                 '```', ig_cap, '```', '']
+        ttmd += [f'## {k}. {az(dt)} · {tm} — {p["title"]}{later_tt}', f'Video: `tiktok/{vid}`' + (f' — {secs:g} san.' if secs else ''), '',
+                 '```', tt_cap, '```', '']
+    rows.sort(key=lambda r: r['no'])
+    with open(os.path.join(HERE, 'schedule.csv'), 'w', newline='', encoding='utf-8-sig') as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
+
+    def daytable(when):
+        from collections import Counter
+        c = Counter(d for d, _ in when.values())
+        return ', '.join(f'{az(d)[:5]}: {n}' for d, n in sorted(c.items()))
+    common = ('Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.\n'
+              'Bayram təbriki 31.12-də, anma paylaşımı 20.01-də qalır — onlar tarixə bağlıdır.\n')
+    open(os.path.join(HERE, 'INSTAGRAM-PLAN.md'), 'w').write(
+        f'# Instagram planı · {az(START.isoformat())} – {az(end_ig)} (30 gün, 83 paylaşım)\n\n{common}'
+        'Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.\n\n'
+        'Planlama: Meta Business Suite → Planner → Create post → Instagram → şəkilləri sıra ilə əlavə et → açıqlamanı yapışdır → Schedule.\n\n'
+        f'Günlər üzrə say: {daytable(ig)}\n\n---\n\n' + '\n'.join(igmd))
+    open(os.path.join(HERE, 'TIKTOK-PLAN.md'), 'w').write(
+        f'# TikTok planı · {az(START.isoformat())} – {az(end_tt)} (10 gün, 83 paylaşım)\n\n{common}'
+        'Gündə 8–9 video: 09:00-dan 21:00-a qədər təxminən 1,5 saatdan bir.\n'
+        'TikTok Studio ən çoxu 10 gün irəli planlamağa icazə verir; ⚠️ işarəli paylaşımları sonra ayrıca planlayın.\n\n'
+        'Planlama: TikTok Studio → Upload → videonu seç → açıqlamanı yapışdır → When to post: Schedule → tarix və saat.\n\n'
+        f'Günlər üzrə say: {daytable(tt)}\n\n---\n\n' + '\n'.join(ttmd))
+    for old in ('PAYLASIM-PLANI.md', 'CEDVEL.md'):
+        if os.path.exists(os.path.join(HERE, old)):
+            os.remove(os.path.join(HERE, old))
 
 
 if __name__ == '__main__':

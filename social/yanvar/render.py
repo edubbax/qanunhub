@@ -216,7 +216,7 @@ def render_slide(s, idx, total):
         inner = ('<div class="rule"></div><div class="cta-big">Yadda saxla.<br><span class="gold">Paylaş.</span></div>'
                  '<div class="cta-list"><div><i>1</i>Postu saxla — imtahandan əvvəl bir də bax</div>'
                  '<div><i>2</i>Birlikdə hazırlaşdığın dosta göndər</div>'
-                 '<div><i>3</i>Hər gün 12:00 və 18:00-da yeni paylaşım</div></div>'
+                 '<div><i>3</i>Hər gün yeni paylaşım — izləməyi unutma</div></div>'
                  '<div class="sub gold" style="margin-top:56px">Daha çox dərs və izahlı sual — QanunHub-da. Link bioda.</div>')
         return page('dark', None, inner, idx, total, sw)
     if k == 'special':
@@ -312,7 +312,7 @@ def main():
     body = []
     for k, p in enumerate(posts, 1):
         d = p['date'][8:10] + '.' + p['date'][5:7]
-        folder = f'{k:02d}_{p["date"]}_{p["time"].replace(":", "")}_{slug(p["title"])}'
+        folder = f'{k:02d}_{slug(p["title"])}'
         p['folder'] = folder
         os.makedirs(os.path.join(OUT_HTML, folder), exist_ok=True)
         for i, s in enumerate(p['slides']):

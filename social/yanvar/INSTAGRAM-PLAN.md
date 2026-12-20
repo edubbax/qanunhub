@@ -1,96 +1,17 @@
-# QanunHub Instagram cədvəli · 21 dekabr 2026 – 31 yanvar 2027
+# Instagram planı · 21.12.2026 – 19.01.2027 (30 gün, 83 paylaşım)
 
-Hər gün 2 paylaşım: **12:00** və **18:00**. 20 yanvar 18:00-da paylaşım yoxdur (Ümumxalq Hüzn Günü).
-Hər paylaşımın şəkilləri `posts/` qovluğunda öz alt qovluğundadır (1.jpg, 2.jpg, ... — karuseldə bu sıra ilə yüklə).
+Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.
+Bayram təbriki 31.12-də, anma paylaşımı 20.01-də qalır — onlar tarixə bağlıdır.
+Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.
 
-| № | Tarix | Saat | Sütun | Qovluq | Slayd |
-|---|---|---|---|---|---|
-| 1 | 21.12.2026 | 12:00 | 1 | `01_2026-12-21_1200_qanunhub` | 1 |
-| 2 | 21.12.2026 | 18:00 | 2 | `02_2026-12-21_1800_konstitusiyanin-qurulusu` | 5 |
-| 3 | 22.12.2026 | 12:00 | 3 | `03_2026-12-22_1200_sual-konstitusiya` | 2 |
-| 4 | 22.12.2026 | 18:00 | 1 | `04_2026-12-22_1800_milli-meclis` | 1 |
-| 5 | 23.12.2026 | 12:00 | 2 | `05_2026-12-23_1200_dovlet-orqanlarinin-kateqoriyalari` | 6 |
-| 6 | 23.12.2026 | 18:00 | 3 | `06_2026-12-23_1800_sual-dovlet-qullugu` | 2 |
-| 7 | 24.12.2026 | 12:00 | 1 | `07_2026-12-24_1200_gizirden-ordu-generalina` | 1 |
-| 8 | 24.12.2026 | 18:00 | 2 | `08_2026-12-24_1800_dovlet-qulluqcusunun-mezuniyyeti` | 5 |
-| 9 | 25.12.2026 | 12:00 | 3 | `09_2026-12-25_1200_sual-etik-davranis` | 2 |
-| 10 | 25.12.2026 | 18:00 | 1 | `10_2026-12-25_1800_konstitusiya-mehkemesi` | 1 |
-| 11 | 26.12.2026 | 12:00 | 2 | `11_2026-12-26_1200_etik-davranis-qaydalari` | 5 |
-| 12 | 26.12.2026 | 18:00 | 3 | `12_2026-12-26_1800_sual-korrupsiya` | 2 |
-| 13 | 27.12.2026 | 12:00 | 1 | `13_2026-12-27_1200_xal-ardicilliq-rutbe` | 1 |
-| 14 | 27.12.2026 | 18:00 | 2 | `14_2026-12-27_1800_korrupsiya-huquqpozmalari` | 5 |
-| 15 | 28.12.2026 | 12:00 | 3 | `15_2026-12-28_1200_sual-melumat-azadligi` | 2 |
-| 16 | 28.12.2026 | 18:00 | 1 | `16_2026-12-28_1800_ombudsman` | 1 |
-| 17 | 29.12.2026 | 12:00 | 2 | `17_2026-12-29_1200_vezifeli-sexsin-maliyye-melumatlar` | 5 |
-| 18 | 29.12.2026 | 18:00 | 3 | `18_2026-12-29_1800_sual-muracietler` | 2 |
-| 19 | 30.12.2026 | 12:00 | 1 | `19_2026-12-30_1200_prezident` | 1 |
-| 20 | 30.12.2026 | 18:00 | 2 | `20_2026-12-30_1800_vetendas-muracietleri` | 5 |
-| 21 | 31.12.2026 | 12:00 | 1 | `21_2026-12-31_1200_bayram` | 1 |
-| 22 | 31.12.2026 | 18:00 | 2 | `22_2026-12-31_1800_informasiya-sorgusu` | 5 |
-| 23 | 01.01.2027 | 12:00 | 3 | `23_2027-01-01_1200_sual-informasiya-elde-etmek` | 2 |
-| 24 | 01.01.2027 | 18:00 | 1 | `24_2027-01-01_1800_general-olmaq-ucun-bal-azdir` | 1 |
-| 25 | 02.01.2027 | 12:00 | 2 | `25_2027-01-02_1200_dovlet-sirri` | 5 |
-| 26 | 02.01.2027 | 18:00 | 3 | `26_2027-01-02_1800_sual-dovlet-sirri` | 2 |
-| 27 | 03.01.2027 | 12:00 | 1 | `27_2027-01-03_1200_nazirler-kabineti` | 1 |
-| 28 | 03.01.2027 | 18:00 | 2 | `28_2027-01-03_1800_normativ-huquqi-aktlarin-iyerarxiy` | 5 |
-| 29 | 04.01.2027 | 12:00 | 3 | `29_2027-01-04_1200_sual-normativ-huquqi-aktlar` | 2 |
-| 30 | 04.01.2027 | 18:00 | 1 | `30_2027-01-04_1800_ulduzlar-rutbeni-gosterir` | 1 |
-| 31 | 05.01.2027 | 12:00 | 2 | `31_2027-01-05_1200_dovlet-dili` | 5 |
-| 32 | 05.01.2027 | 18:00 | 3 | `32_2027-01-05_1800_sual-dovlet-dili` | 2 |
-| 33 | 06.01.2027 | 12:00 | 1 | `33_2027-01-06_1200_ali-mehkeme` | 1 |
-| 34 | 06.01.2027 | 18:00 | 2 | `34_2027-01-06_1800_inzibati-icraatin-muddetleri` | 5 |
-| 35 | 07.01.2027 | 12:00 | 3 | `35_2027-01-07_1200_sual-inzibati-icraat` | 2 |
-| 36 | 07.01.2027 | 18:00 | 1 | `36_2027-01-07_1800_demir-irade` | 1 |
-| 37 | 08.01.2027 | 12:00 | 2 | `37_2027-01-08_1200_inzibati-sikayet` | 5 |
-| 38 | 08.01.2027 | 18:00 | 3 | `38_2027-01-08_1800_sual-ombudsman` | 2 |
-| 39 | 09.01.2027 | 12:00 | 1 | `39_2027-01-09_1200_prokurorluq` | 1 |
-| 40 | 09.01.2027 | 18:00 | 2 | `40_2027-01-09_1800_ombudsmana-muraciet` | 5 |
-| 41 | 10.01.2027 | 12:00 | 3 | `41_2027-01-10_1200_sual-mehkemeler-ve-hakimler` | 2 |
-| 42 | 10.01.2027 | 18:00 | 1 | `42_2027-01-10_1800_diqqetli-goz` | 1 |
-| 43 | 11.01.2027 | 12:00 | 2 | `43_2027-01-11_1200_mehkeme-sistemi` | 5 |
-| 44 | 11.01.2027 | 18:00 | 3 | `44_2027-01-11_1800_sual-elektron-imza` | 2 |
-| 45 | 12.01.2027 | 12:00 | 1 | `45_2027-01-12_1200_hesablama-palatasi` | 1 |
-| 46 | 12.01.2027 | 18:00 | 2 | `46_2027-01-12_1800_hakim-kim-ola-biler` | 5 |
-| 47 | 13.01.2027 | 12:00 | 3 | `47_2027-01-13_1200_sual-mulki-mecelle` | 2 |
-| 48 | 13.01.2027 | 18:00 | 1 | `48_2027-01-13_1800_merkezi-bank` | 1 |
-| 49 | 14.01.2027 | 12:00 | 2 | `49_2027-01-14_1200_elektron-imza-ve-elektron-sened` | 5 |
-| 50 | 14.01.2027 | 18:00 | 3 | `50_2027-01-14_1800_sual-emek-mecellesi` | 2 |
-| 51 | 15.01.2027 | 12:00 | 1 | `51_2027-01-15_1200_eyni-suallar-bir-lovhe` | 1 |
-| 52 | 15.01.2027 | 18:00 | 2 | `52_2027-01-15_1800_melumat-azadligi` | 5 |
-| 53 | 16.01.2027 | 12:00 | 3 | `53_2027-01-16_1200_sual-karguzarliq` | 2 |
-| 54 | 16.01.2027 | 18:00 | 1 | `54_2027-01-16_1800_belediyyeler` | 1 |
-| 55 | 17.01.2027 | 12:00 | 2 | `55_2027-01-17_1200_dovlet-qullugu-kimlere-samil-olunm` | 5 |
-| 56 | 17.01.2027 | 18:00 | 3 | `56_2027-01-17_1800_sual-dovlet-remzleri` | 2 |
-| 57 | 18.01.2027 | 12:00 | 1 | `57_2027-01-18_1200_imtahan-gununu-evvelceden-yasa` | 1 |
-| 58 | 18.01.2027 | 18:00 | 2 | `58_2027-01-18_1800_huquq-ve-fealiyyet-qabiliyyeti` | 5 |
-| 59 | 19.01.2027 | 12:00 | 3 | `59_2027-01-19_1200_sual-konstitusiya` | 2 |
-| 60 | 19.01.2027 | 18:00 | 1 | `60_2027-01-19_1800_naxcivan-mr-ali-meclisi` | 1 |
-| 61 | 20.01.2027 | 12:00 | 1 | `61_2027-01-20_1200_anma` | 1 |
-| 62 | 21.01.2027 | 12:00 | 2 | `62_2027-01-21_1200_emek-muqavilesine-xitam` | 5 |
-| 63 | 21.01.2027 | 18:00 | 3 | `63_2027-01-21_1800_sual-dovlet-qullugu` | 2 |
-| 64 | 22.01.2027 | 12:00 | 1 | `64_2027-01-22_1200_unutmaga-qoymayan-sistem` | 1 |
-| 65 | 22.01.2027 | 18:00 | 2 | `65_2027-01-22_1800_intizam-tenbehleri` | 5 |
-| 66 | 23.01.2027 | 12:00 | 3 | `66_2027-01-23_1200_sual-etik-davranis` | 2 |
-| 67 | 23.01.2027 | 18:00 | 1 | `67_2027-01-23_1800_korrupsiyaya-qarsi-mubarize-uzre-k` | 1 |
-| 68 | 24.01.2027 | 12:00 | 2 | `68_2027-01-24_1200_sened-blankinin-rekvizitleri` | 5 |
-| 69 | 24.01.2027 | 18:00 | 3 | `69_2027-01-24_1800_sual-korrupsiya` | 2 |
-| 70 | 25.01.2027 | 12:00 | 1 | `70_2027-01-25_1200_14-gun-83-ses-24-saat` | 1 |
-| 71 | 25.01.2027 | 18:00 | 2 | `71_2027-01-25_1800_dovlet-remzleri` | 5 |
-| 72 | 26.01.2027 | 12:00 | 3 | `72_2027-01-26_1200_sual-melumat-azadligi` | 2 |
-| 73 | 26.01.2027 | 18:00 | 1 | `73_2027-01-26_1800_apellyasiya-surasi` | 1 |
-| 74 | 27.01.2027 | 12:00 | 2 | `74_2027-01-27_1200_en-cox-sehv-salinan-10-reqem` | 5 |
-| 75 | 27.01.2027 | 18:00 | 3 | `75_2027-01-27_1800_sual-muracietler` | 2 |
-| 76 | 28.01.2027 | 12:00 | 1 | `76_2027-01-28_1200_hakimleri-kim-teyin-edir` | 1 |
-| 77 | 28.01.2027 | 18:00 | 2 | `77_2027-01-28_1800_en-cox-sual-olan-movzular` | 5 |
-| 78 | 29.01.2027 | 12:00 | 3 | `78_2027-01-29_1200_sual-informasiya-elde-etmek` | 2 |
-| 79 | 29.01.2027 | 18:00 | 1 | `79_2027-01-29_1800_oz-yerini-gor` | 1 |
-| 80 | 30.01.2027 | 12:00 | 2 | `80_2027-01-30_1200_konstitusiya-esas-huquqlar` | 5 |
-| 81 | 30.01.2027 | 18:00 | 3 | `81_2027-01-30_1800_sual-dovlet-sirri` | 2 |
-| 82 | 31.01.2027 | 12:00 | 1 | `82_2027-01-31_1200_bu-ay-neleri-oyrendik` | 1 |
-| 83 | 31.01.2027 | 18:00 | 2 | `83_2027-01-31_1800_30-gunluk-hazirliq-plani` | 5 |
+Planlama: Meta Business Suite → Planner → Create post → Instagram → şəkilləri sıra ilə əlavə et → açıqlamanı yapışdır → Schedule.
 
-## 1. 21.12.2026 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/01_2026-12-21_1200_qanunhub/` · 1 şəkil
+Günlər üzrə say: 21.12: 3, 22.12: 2, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 2, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 2, 31.12: 3, 01.01: 3, 02.01: 3, 03.01: 2, 04.01: 3, 05.01: 3, 06.01: 2, 07.01: 3, 08.01: 3, 09.01: 3, 10.01: 2, 11.01: 3, 12.01: 3, 13.01: 3, 14.01: 2, 15.01: 3, 16.01: 3, 17.01: 3, 18.01: 2, 19.01: 3, 20.01: 1
+
+---
+
+## 1. 21.12.2026 · 12:00 — QanunHub
+Şəkillər: `posts/01_qanunhub/` — 1 ədəd
 
 ```
 Dövlət qulluğu imtahanına hazırlaşırsan? 📚
@@ -109,8 +30,8 @@ Gündə 10–20 dəqiqə kifayətdir. Hər səhv sualın izahı qanunun öz söz
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq #qanunvericilik
 ```
 
-## 2. 21.12.2026 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/02_2026-12-21_1800_konstitusiyanin-qurulusu/` · 5 şəkil
+## 2. 21.12.2026 · 18:00 — Konstitusiyanın quruluşu
+Şəkillər: `posts/02_konstitusiyanin-qurulusu/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📖 Konstitusiyanın quruluşu — 1 dəqiqəyə
@@ -130,8 +51,8 @@ Karusel sürüşdür 👉 Yadda saxla 📌
 #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 3. 22.12.2026 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/03_2026-12-22_1200_sual-konstitusiya/` · 2 şəkil
+## 3. 21.12.2026 · 21:00 — Sual: Konstitusiya
+Şəkillər: `posts/03_sual-konstitusiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Konstitusiya
@@ -153,8 +74,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 4. 22.12.2026 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/04_2026-12-22_1800_milli-meclis/` · 1 şəkil
+## 4. 22.12.2026 · 12:00 — Milli Məclis
+Şəkillər: `posts/04_milli-meclis/` — 1 ədəd
 
 ```
 🏛 Milli Məclis — qısa və dəqiq
@@ -173,8 +94,8 @@ Yadda saxla 📌 Dostunla paylaş.
 #millimeclis #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 5. 23.12.2026 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/05_2026-12-23_1200_dovlet-orqanlarinin-kateqoriyalari/` · 6 şəkil
+## 5. 22.12.2026 · 18:00 — Dövlət orqanlarının kateqoriyaları
+Şəkillər: `posts/05_dovlet-orqanlarinin-kateqoriyalari/` — 6 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🏛 Dövlət orqanlarının kateqoriyaları
@@ -195,8 +116,8 @@ Saxla 📌
 #dövlətqulluğu #kateqoriya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 6. 23.12.2026 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/06_2026-12-23_1800_sual-dovlet-qullugu/` · 2 şəkil
+## 6. 23.12.2026 · 12:00 — Sual: Dövlət qulluğu
+Şəkillər: `posts/06_sual-dovlet-qullugu/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət qulluğu
@@ -218,8 +139,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 7. 24.12.2026 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/07_2026-12-24_1200_gizirden-ordu-generalina/` · 1 şəkil
+## 7. 23.12.2026 · 18:00 — Gizirdən Ordu generalına
+Şəkillər: `posts/07_gizirden-ordu-generalina/` — 1 ədəd
 
 ```
 🎖 QanunHub-da hər öyrənən bir rütbə daşıyır.
@@ -233,8 +154,8 @@ Paqondakı ulduzlar sənin hazırlığını göstərir. Sən hansı rütbədəs�
 #rütbə #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 8. 24.12.2026 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/08_2026-12-24_1800_dovlet-qulluqcusunun-mezuniyyeti/` · 5 şəkil
+## 8. 23.12.2026 · 21:00 — Dövlət qulluqçusunun məzuniyyəti
+Şəkillər: `posts/08_dovlet-qulluqcusunun-mezuniyyeti/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🌴 Dövlət qulluqçusunun məzuniyyəti
@@ -254,8 +175,8 @@ Qovluq: `posts/08_2026-12-24_1800_dovlet-qulluqcusunun-mezuniyyeti/` · 5 şəki
 #məzuniyyət #dövlətqulluğu #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 9. 25.12.2026 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/09_2026-12-25_1200_sual-etik-davranis/` · 2 şəkil
+## 9. 24.12.2026 · 12:00 — Sual: Etik davranış
+Şəkillər: `posts/09_sual-etik-davranis/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Etik davranış
@@ -277,8 +198,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 10. 25.12.2026 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/10_2026-12-25_1800_konstitusiya-mehkemesi/` · 1 şəkil
+## 10. 24.12.2026 · 18:00 — Konstitusiya Məhkəməsi
+Şəkillər: `posts/10_konstitusiya-mehkemesi/` — 1 ədəd
 
 ```
 ⚖️ Konstitusiya Məhkəməsi
@@ -295,8 +216,8 @@ Saxla, imtahandan əvvəl bir də bax 📌
 #konstitusiyaməhkəməsi #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 11. 26.12.2026 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/11_2026-12-26_1200_etik-davranis-qaydalari/` · 5 şəkil
+## 11. 24.12.2026 · 21:00 — Etik davranış qaydaları
+Şəkillər: `posts/11_etik-davranis-qaydalari/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🤝 Etik davranış qaydaları — əsas tələblər
@@ -315,8 +236,8 @@ Karuseli sürüşdür 👉
 #etikdavranış #dövlətqulluğu #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 12. 26.12.2026 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/12_2026-12-26_1800_sual-korrupsiya/` · 2 şəkil
+## 12. 25.12.2026 · 12:00 — Sual: Korrupsiya
+Şəkillər: `posts/12_sual-korrupsiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Korrupsiya
@@ -338,8 +259,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 13. 27.12.2026 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/13_2026-12-27_1200_xal-ardicilliq-rutbe/` · 1 şəkil
+## 13. 25.12.2026 · 18:00 — Xal + ardıcıllıq = rütbə
+Şəkillər: `posts/13_xal-ardicilliq-rutbe/` — 1 ədəd
 
 ```
 Rütbə necə qazanılır? 🎖
@@ -356,8 +277,8 @@ Yəni rütbə şansla yox, nizamlı məşqlə gəlir.
 #rütbə #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 14. 27.12.2026 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/14_2026-12-27_1800_korrupsiya-huquqpozmalari/` · 5 şəkil
+## 14. 25.12.2026 · 21:00 — Korrupsiya hüquqpozmaları
+Şəkillər: `posts/14_korrupsiya-huquqpozmalari/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🛑 Korrupsiya hüquqpozmaları
@@ -374,8 +295,8 @@ Məsuliyyət 4 növdür: intizam, mülki-hüquqi, inzibati, cinayət (Maddə 10)
 #korrupsiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 15. 28.12.2026 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/15_2026-12-28_1200_sual-melumat-azadligi/` · 2 şəkil
+## 15. 26.12.2026 · 12:00 — Sual: Məlumat azadlığı
+Şəkillər: `posts/15_sual-melumat-azadligi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Məlumat azadlığı
@@ -397,8 +318,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 16. 28.12.2026 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/16_2026-12-28_1800_ombudsman/` · 1 şəkil
+## 16. 26.12.2026 · 18:00 — Ombudsman
+Şəkillər: `posts/16_ombudsman/` — 1 ədəd
 
 ```
 🛡 Ombudsman — İnsan hüquqları üzrə müvəkkil
@@ -415,8 +336,8 @@ Qovluq: `posts/16_2026-12-28_1800_ombudsman/` · 1 şəkil
 #ombudsman #insanhüquqları #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 17. 29.12.2026 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/17_2026-12-29_1200_vezifeli-sexsin-maliyye-melumatlar/` · 5 şəkil
+## 17. 27.12.2026 · 12:00 — Vəzifəli şəxsin maliyyə məlumatları
+Şəkillər: `posts/17_vezifeli-sexsin-maliyye-melumatlar/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 💼 Vəzifəli şəxsin maliyyə məlumatları
@@ -438,8 +359,8 @@ Rəqəmləri qarışdırma: 5 500 və 1 100 📌
 #korrupsiya #bəyannamə #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 18. 29.12.2026 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/18_2026-12-29_1800_sual-muracietler/` · 2 şəkil
+## 18. 27.12.2026 · 18:00 — Sual: Müraciətlər
+Şəkillər: `posts/18_sual-muracietler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Müraciətlər
@@ -461,8 +382,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 19. 30.12.2026 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/19_2026-12-30_1200_prezident/` · 1 şəkil
+## 19. 27.12.2026 · 21:00 — Prezident
+Şəkillər: `posts/19_prezident/` — 1 ədəd
 
 ```
 🇦🇿 Prezident — Konstitusiyada nə yazılıb?
@@ -479,8 +400,8 @@ Qovluq: `posts/19_2026-12-30_1200_prezident/` · 1 şəkil
 #prezident #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 20. 30.12.2026 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/20_2026-12-30_1800_vetendas-muracietleri/` · 5 şəkil
+## 20. 28.12.2026 · 12:00 — Vətəndaş müraciətləri
+Şəkillər: `posts/20_vetendas-muracietleri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ✉️ Vətəndaş müraciətləri
@@ -500,8 +421,8 @@ Baxılma müddəti (Maddə 10):
 #müraciət #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 21. 31.12.2026 · 12:00 · Bayram
-Qovluq: `posts/21_2026-12-31_1200_bayram/` · 1 şəkil
+## 21. 31.12.2026 · 12:00 — Bayram
+Şəkillər: `posts/21_bayram/` — 1 ədəd
 
 ```
 🇦🇿 31 Dekabr — Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramınız mübarək!
@@ -513,8 +434,8 @@ QanunHub komandası
 #31dekabr #həmrəylikgünü #yeniil #qanunhub #azərbaycan
 ```
 
-## 22. 31.12.2026 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/22_2026-12-31_1800_informasiya-sorgusu/` · 5 şəkil
+## 22. 28.12.2026 · 18:00 — İnformasiya sorğusu
+Şəkillər: `posts/22_informasiya-sorgusu/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ℹ️ İnformasiya sorğusu
@@ -532,8 +453,8 @@ Qovluq: `posts/22_2026-12-31_1800_informasiya-sorgusu/` · 5 şəkil
 #informasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 23. 01.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/23_2027-01-01_1200_sual-informasiya-elde-etmek/` · 2 şəkil
+## 23. 28.12.2026 · 21:00 — Sual: İnformasiya əldə etmək
+Şəkillər: `posts/23_sual-informasiya-elde-etmek/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 İnformasiya əldə etmək
@@ -555,8 +476,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 24. 01.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/24_2027-01-01_1800_general-olmaq-ucun-bal-azdir/` · 1 şəkil
+## 24. 29.12.2026 · 12:00 — General olmaq üçün bal azdır
+Şəkillər: `posts/24_general-olmaq-ucun-bal-azdir/` — 1 ədəd
 
 ```
 ⭐ Generallıq yolu
@@ -568,15 +489,15 @@ Polkovnikə qədər rütbəni bal həll edir. Generallıqda isə ardıcıl günl
 • General-polkovnik — 30 gün
 • Ordu generalı — 45 gün
 
-Yeni ilə yeni seriya ilə başla 🔥
+Bu gün yeni seriyaya başla 🔥
 
 🔗 Link bioda
 
 #rütbə #general #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 25. 02.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/25_2027-01-02_1200_dovlet-sirri/` · 5 şəkil
+## 25. 29.12.2026 · 18:00 — Dövlət sirri
+Şəkillər: `posts/25_dovlet-sirri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🔒 Dövlət sirri — məxfilik dərəcələri
@@ -595,8 +516,8 @@ Tələ variantlar: «çox məxfi», «gizli» — qanunda belə dərəcə yoxdur
 #dövlətsirri #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 26. 02.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/26_2027-01-02_1800_sual-dovlet-sirri/` · 2 şəkil
+## 26. 29.12.2026 · 21:00 — Sual: Dövlət sirri
+Şəkillər: `posts/26_sual-dovlet-sirri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət sirri
@@ -618,8 +539,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 27. 03.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/27_2027-01-03_1200_nazirler-kabineti/` · 1 şəkil
+## 27. 30.12.2026 · 12:00 — Nazirlər Kabineti
+Şəkillər: `posts/27_nazirler-kabineti/` — 1 ədəd
 
 ```
 🏢 Nazirlər Kabineti
@@ -635,8 +556,8 @@ Qovluq: `posts/27_2027-01-03_1200_nazirler-kabineti/` · 1 şəkil
 #nazirlərkabineti #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 28. 03.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/28_2027-01-03_1800_normativ-huquqi-aktlarin-iyerarxiy/` · 5 şəkil
+## 28. 30.12.2026 · 18:00 — Normativ hüquqi aktların iyerarxiyası
+Şəkillər: `posts/28_normativ-huquqi-aktlarin-iyerarxiy/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 NHA iyerarxiyası (Konstitusiya, Maddə 148)
@@ -657,8 +578,8 @@ Sıranı əzbərlə, imtahanda mütləq düşür 📌
 #normativhüquqiakt #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 29. 04.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/29_2027-01-04_1200_sual-normativ-huquqi-aktlar/` · 2 şəkil
+## 29. 31.12.2026 · 18:00 — Sual: Normativ hüquqi aktlar
+Şəkillər: `posts/29_sual-normativ-huquqi-aktlar/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Normativ hüquqi aktlar
@@ -680,8 +601,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 30. 04.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/30_2027-01-04_1800_ulduzlar-rutbeni-gosterir/` · 1 şəkil
+## 30. 31.12.2026 · 21:00 — Ulduzlar rütbəni göstərir
+Şəkillər: `posts/30_ulduzlar-rutbeni-gosterir/` — 1 ədəd
 
 ```
 ⭐ Paqondakı ulduzları oxumağı bilirsən?
@@ -698,8 +619,8 @@ QanunHub-da paqonun profilində görünür. Növbəti ulduz sənindir 💪
 #rütbə #paqon #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 31. 05.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/31_2027-01-05_1200_dovlet-dili/` · 5 şəkil
+## 31. 01.01.2027 · 12:00 — Dövlət dili
+Şəkillər: `posts/31_dovlet-dili/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🇦🇿 Dövlət dili — harada mütləqdir?
@@ -715,8 +636,8 @@ Qovluq: `posts/31_2027-01-05_1200_dovlet-dili/` · 5 şəkil
 #dövlətdili #azərbaycandili #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 32. 05.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/32_2027-01-05_1800_sual-dovlet-dili/` · 2 şəkil
+## 32. 01.01.2027 · 18:00 — Sual: Dövlət dili
+Şəkillər: `posts/32_sual-dovlet-dili/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət dili
@@ -738,8 +659,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 33. 06.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/33_2027-01-06_1200_ali-mehkeme/` · 1 şəkil
+## 33. 01.01.2027 · 21:00 — Ali Məhkəmə
+Şəkillər: `posts/33_ali-mehkeme/` — 1 ədəd
 
 ```
 ⚖️ Ali Məhkəmə
@@ -756,8 +677,8 @@ Qovluq: `posts/33_2027-01-06_1200_ali-mehkeme/` · 1 şəkil
 #alimehkeme #məhkəmə #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 34. 06.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/34_2027-01-06_1800_inzibati-icraatin-muddetleri/` · 5 şəkil
+## 34. 02.01.2027 · 12:00 — İnzibati icraatın müddətləri
+Şəkillər: `posts/34_inzibati-icraatin-muddetleri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ⏳ İnzibati icraatın müddətləri
@@ -776,8 +697,8 @@ Qovluq: `posts/34_2027-01-06_1800_inzibati-icraatin-muddetleri/` · 5 şəkil
 #inzibatiicraat #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 35. 07.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/35_2027-01-07_1200_sual-inzibati-icraat/` · 2 şəkil
+## 35. 02.01.2027 · 18:00 — Sual: İnzibati icraat
+Şəkillər: `posts/35_sual-inzibati-icraat/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 İnzibati icraat
@@ -799,8 +720,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 36. 07.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/36_2027-01-07_1800_demir-irade/` · 1 şəkil
+## 36. 02.01.2027 · 21:00 — «Dəmir iradə»
+Şəkillər: `posts/36_demir-irade/` — 1 ədəd
 
 ```
 🔥 «Dəmir iradə» medalı
@@ -819,8 +740,8 @@ Sənin indiki seriyan neçə gündür? Şərhdə yaz 👇
 #medal #ardıcıllıq #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 37. 08.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/37_2027-01-08_1200_inzibati-sikayet/` · 5 şəkil
+## 37. 03.01.2027 · 12:00 — İnzibati şikayət
+Şəkillər: `posts/37_inzibati-sikayet/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📝 İnzibati şikayət
@@ -839,8 +760,8 @@ Qovluq: `posts/37_2027-01-08_1200_inzibati-sikayet/` · 5 şəkil
 #inzibatişikayət #inzibatiicraat #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 38. 08.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/38_2027-01-08_1800_sual-ombudsman/` · 2 şəkil
+## 38. 03.01.2027 · 18:00 — Sual: Ombudsman
+Şəkillər: `posts/38_sual-ombudsman/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Ombudsman
@@ -862,8 +783,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 39. 09.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/39_2027-01-09_1200_prokurorluq/` · 1 şəkil
+## 39. 04.01.2027 · 12:00 — Prokurorluq
+Şəkillər: `posts/39_prokurorluq/` — 1 ədəd
 
 ```
 ⚖️ Prokurorluq
@@ -879,8 +800,8 @@ Qovluq: `posts/39_2027-01-09_1200_prokurorluq/` · 1 şəkil
 #prokurorluq #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 40. 09.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/40_2027-01-09_1800_ombudsmana-muraciet/` · 5 şəkil
+## 40. 04.01.2027 · 18:00 — Ombudsmana müraciət
+Şəkillər: `posts/40_ombudsmana-muraciet/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🛡 Ombudsmana müraciət
@@ -895,8 +816,8 @@ Ombudsman: 7 il müddətinə, 83 səslə seçilir, ən çoxu 2 dəfə.
 #ombudsman #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 41. 10.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/41_2027-01-10_1200_sual-mehkemeler-ve-hakimler/` · 2 şəkil
+## 41. 04.01.2027 · 21:00 — Sual: Məhkəmələr və hakimlər
+Şəkillər: `posts/41_sual-mehkemeler-ve-hakimler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Məhkəmələr və hakimlər
@@ -918,8 +839,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 42. 10.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/42_2027-01-10_1800_diqqetli-goz/` · 1 şəkil
+## 42. 05.01.2027 · 12:00 — «Diqqətli göz»
+Şəkillər: `posts/42_diqqetli-goz/` — 1 ədəd
 
 ```
 👁 «Diqqətli göz» nişanı
@@ -937,8 +858,8 @@ Birlikdə bazanı daha dəqiq edirik 🤝
 #nişan #motivasiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 43. 11.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/43_2027-01-11_1200_mehkeme-sistemi/` · 5 şəkil
+## 43. 05.01.2027 · 18:00 — Məhkəmə sistemi
+Şəkillər: `posts/43_mehkeme-sistemi/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ⚖️ Məhkəmə sistemi
@@ -957,8 +878,8 @@ Prinsiplər: bərabərlik (M.7), hakimlərin müstəqilliyi (M.8), təqsirsizlik
 #məhkəmə #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 44. 11.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/44_2027-01-11_1800_sual-elektron-imza/` · 2 şəkil
+## 44. 05.01.2027 · 21:00 — Sual: Elektron imza
+Şəkillər: `posts/44_sual-elektron-imza/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Elektron imza
@@ -980,8 +901,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 45. 12.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/45_2027-01-12_1200_hesablama-palatasi/` · 1 şəkil
+## 45. 06.01.2027 · 12:00 — Hesablama Palatası
+Şəkillər: `posts/45_hesablama-palatasi/` — 1 ədəd
 
 ```
 📊 Hesablama Palatası
@@ -996,8 +917,8 @@ Tələ sual: «Hesablama Palatasını Prezident yaradır» — YANLIŞDIR ❌
 #hesablamapalatası #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 46. 12.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/46_2027-01-12_1800_hakim-kim-ola-biler/` · 5 şəkil
+## 46. 06.01.2027 · 18:00 — Hakim kim ola bilər?
+Şəkillər: `posts/46_hakim-kim-ola-biler/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 👨‍⚖️ Hakim kim ola bilər? (Konstitusiya, Maddə 126)
@@ -1014,8 +935,8 @@ Qovluq: `posts/46_2027-01-12_1800_hakim-kim-ola-biler/` · 5 şəkil
 #hakim #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 47. 13.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/47_2027-01-13_1200_sual-mulki-mecelle/` · 2 şəkil
+## 47. 07.01.2027 · 12:00 — Sual: Mülki Məcəllə
+Şəkillər: `posts/47_sual-mulki-mecelle/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Mülki Məcəllə
@@ -1037,8 +958,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 48. 13.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/48_2027-01-13_1800_merkezi-bank/` · 1 şəkil
+## 48. 07.01.2027 · 18:00 — Mərkəzi Bank
+Şəkillər: `posts/48_merkezi-bank/` — 1 ədəd
 
 ```
 🏦 Mərkəzi Bank — Konstitusiyada
@@ -1053,8 +974,8 @@ Qovluq: `posts/48_2027-01-13_1800_merkezi-bank/` · 1 şəkil
 #mərkəzibank #manat #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 49. 14.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/49_2027-01-14_1200_elektron-imza-ve-elektron-sened/` · 5 şəkil
+## 49. 07.01.2027 · 21:00 — Elektron imza və elektron sənəd
+Şəkillər: `posts/49_elektron-imza-ve-elektron-sened/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ✍️ Elektron imza və elektron sənəd
@@ -1070,8 +991,8 @@ Qovluq: `posts/49_2027-01-14_1200_elektron-imza-ve-elektron-sened/` · 5 şəkil
 #elektronimza #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 50. 14.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/50_2027-01-14_1800_sual-emek-mecellesi/` · 2 şəkil
+## 50. 08.01.2027 · 12:00 — Sual: Əmək Məcəlləsi
+Şəkillər: `posts/50_sual-emek-mecellesi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Əmək Məcəlləsi
@@ -1093,8 +1014,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 51. 15.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/51_2027-01-15_1200_eyni-suallar-bir-lovhe/` · 1 şəkil
+## 51. 08.01.2027 · 18:00 — Eyni suallar. Bir lövhə.
+Şəkillər: `posts/51_eyni-suallar-bir-lovhe/` — 1 ədəd
 
 ```
 🏆 QanunHub yarışları
@@ -1111,8 +1032,8 @@ Növbəti yarışda görüşək 💪
 #yarış #sertifikat #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 52. 15.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/52_2027-01-15_1800_melumat-azadligi/` · 5 şəkil
+## 52. 08.01.2027 · 21:00 — Məlumat azadlığı
+Şəkillər: `posts/52_melumat-azadligi/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📰 Məlumat azadlığı
@@ -1130,8 +1051,8 @@ Subyektlər: fiziki və hüquqi şəxslər (Maddə 4).
 #məlumatazadlığı #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 53. 16.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/53_2027-01-16_1200_sual-karguzarliq/` · 2 şəkil
+## 53. 09.01.2027 · 12:00 — Sual: Kargüzarlıq
+Şəkillər: `posts/53_sual-karguzarliq/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Kargüzarlıq
@@ -1153,8 +1074,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 54. 16.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/54_2027-01-16_1800_belediyyeler/` · 1 şəkil
+## 54. 09.01.2027 · 18:00 — Bələdiyyələr
+Şəkillər: `posts/54_belediyyeler/` — 1 ədəd
 
 ```
 🏘 Bələdiyyələr
@@ -1169,8 +1090,8 @@ Qovluq: `posts/54_2027-01-16_1800_belediyyeler/` · 1 şəkil
 #bələdiyyə #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 55. 17.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/55_2027-01-17_1200_dovlet-qullugu-kimlere-samil-olunm/` · 5 şəkil
+## 55. 09.01.2027 · 21:00 — Dövlət qulluğu kimlərə şamil olunmur?
+Şəkillər: `posts/55_dovlet-qullugu-kimlere-samil-olunm/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ❓ Dövlət qulluğu haqqında Qanun kimlərə şamil olunmur?
@@ -1188,8 +1109,8 @@ Başqa hal nəzərdə tutulmayıbsa (Maddə 2.2):
 #dövlətqulluğu #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 56. 17.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/56_2027-01-17_1800_sual-dovlet-remzleri/` · 2 şəkil
+## 56. 10.01.2027 · 12:00 — Sual: Dövlət rəmzləri
+Şəkillər: `posts/56_sual-dovlet-remzleri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət rəmzləri
@@ -1211,8 +1132,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 57. 18.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/57_2027-01-18_1200_imtahan-gununu-evvelceden-yasa/` · 1 şəkil
+## 57. 10.01.2027 · 18:00 — İmtahan gününü əvvəlcədən yaşa
+Şəkillər: `posts/57_imtahan-gununu-evvelceden-yasa/` — 1 ədəd
 
 ```
 📝 Sınaq imtahanı
@@ -1229,8 +1150,8 @@ Sınaqdan keçdikcə «Sınaq qəhrəmanı», 90%-dən yuxarı nəticələr üç
 #sınaqimtahanı #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 58. 18.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/58_2027-01-18_1800_huquq-ve-fealiyyet-qabiliyyeti/` · 5 şəkil
+## 58. 11.01.2027 · 12:00 — Hüquq və fəaliyyət qabiliyyəti
+Şəkillər: `posts/58_huquq-ve-fealiyyet-qabiliyyeti/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 👶➡️🧑 Fəaliyyət qabiliyyəti (Mülki Məcəllə, Maddə 28)
@@ -1245,8 +1166,8 @@ Qovluq: `posts/58_2027-01-18_1800_huquq-ve-fealiyyet-qabiliyyeti/` · 5 şəkil
 #mülkiməcəllə #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 59. 19.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/59_2027-01-19_1200_sual-konstitusiya/` · 2 şəkil
+## 59. 11.01.2027 · 18:00 — Sual: Konstitusiya
+Şəkillər: `posts/59_sual-konstitusiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Konstitusiya
@@ -1268,8 +1189,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 60. 19.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/60_2027-01-19_1800_naxcivan-mr-ali-meclisi/` · 1 şəkil
+## 60. 11.01.2027 · 21:00 — Naxçıvan MR Ali Məclisi
+Şəkillər: `posts/60_naxcivan-mr-ali-meclisi/` — 1 ədəd
 
 ```
 🏛 Naxçıvan Muxtar Respublikasının Ali Məclisi
@@ -1285,8 +1206,8 @@ Tələ: Ali Məclis «ali kateqoriya» deyil — 1-ci kateqoriyadır ❗
 #naxçıvan #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 61. 20.01.2027 · 12:00 · Anma
-Qovluq: `posts/61_2027-01-20_1200_anma/` · 1 şəkil
+## 61. 20.01.2027 · 12:00 — Anma ⚠️ 30 günlük pəncərədən kənar — ayrıca planla
+Şəkillər: `posts/61_anma/` — 1 ədəd
 
 ```
 20 Yanvar — Ümumxalq Hüzn Günü.
@@ -1298,8 +1219,8 @@ Allah bütün şəhidlərimizə rəhmət eləsin. 🥀
 #20yanvar #ümumxalqhüzngünü #şəhidlərimiz #azərbaycan
 ```
 
-## 62. 21.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/62_2027-01-21_1200_emek-muqavilesine-xitam/` · 5 şəkil
+## 62. 12.01.2027 · 12:00 — Əmək müqaviləsinə xitam
+Şəkillər: `posts/62_emek-muqavilesine-xitam/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📄 Əmək müqaviləsinə xitam (Əmək Məcəlləsi, Maddə 68)
@@ -1317,8 +1238,8 @@ e) müqavilədə müəyyən edilmiş hallar
 #əməkməcəlləsi #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 63. 21.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/63_2027-01-21_1800_sual-dovlet-qullugu/` · 2 şəkil
+## 63. 12.01.2027 · 18:00 — Sual: Dövlət qulluğu
+Şəkillər: `posts/63_sual-dovlet-qullugu/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət qulluğu
@@ -1340,8 +1261,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 64. 22.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/64_2027-01-22_1200_unutmaga-qoymayan-sistem/` · 1 şəkil
+## 64. 12.01.2027 · 21:00 — Unutmağa qoymayan sistem
+Şəkillər: `posts/64_unutmaga-qoymayan-sistem/` — 1 ədəd
 
 ```
 🔁 Aralıqlı təkrar
@@ -1357,8 +1278,8 @@ Oxuduğunun çoxunu bir həftəyə unuduruq. QanunHub sualı unutmağa başladı
 #təkrar #yaddaş #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 65. 22.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/65_2027-01-22_1800_intizam-tenbehleri/` · 5 şəkil
+## 65. 13.01.2027 · 12:00 — İntizam tənbehləri
+Şəkillər: `posts/65_intizam-tenbehleri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 ⚠️ İntizam tənbehləri (Əmək Məcəlləsi)
@@ -1375,8 +1296,8 @@ Xəbərdarlıq tənbeh sayılmır. Tənbeh 6 ay qüvvədə olur və vaxtından �
 #əməkməcəlləsi #intizam #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 66. 23.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/66_2027-01-23_1200_sual-etik-davranis/` · 2 şəkil
+## 66. 13.01.2027 · 18:00 — Sual: Etik davranış
+Şəkillər: `posts/66_sual-etik-davranis/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Etik davranış
@@ -1398,8 +1319,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 67. 23.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/67_2027-01-23_1800_korrupsiyaya-qarsi-mubarize-uzre-k/` · 1 şəkil
+## 67. 13.01.2027 · 21:00 — Korrupsiyaya qarşı mübarizə üzrə Komissiya
+Şəkillər: `posts/67_korrupsiyaya-qarsi-mubarize-uzre-k/` — 1 ədəd
 
 ```
 🛑 Korrupsiyaya qarşı mübarizə üzrə Komissiya
@@ -1417,8 +1338,8 @@ Qovluq: `posts/67_2027-01-23_1800_korrupsiyaya-qarsi-mubarize-uzre-k/` · 1 şə
 #korrupsiya #şəffaflıq #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 68. 24.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/68_2027-01-24_1200_sened-blankinin-rekvizitleri/` · 5 şəkil
+## 68. 14.01.2027 · 12:00 — Sənəd blankının rekvizitləri
+Şəkillər: `posts/68_sened-blankinin-rekvizitleri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🗂 Sənəd blankının rekvizitləri (Kargüzarlıq)
@@ -1435,8 +1356,8 @@ Qovluq: `posts/68_2027-01-24_1200_sened-blankinin-rekvizitleri/` · 5 şəkil
 #kargüzarlıq #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 69. 24.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/69_2027-01-24_1800_sual-korrupsiya/` · 2 şəkil
+## 69. 14.01.2027 · 18:00 — Sual: Korrupsiya
+Şəkillər: `posts/69_sual-korrupsiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Korrupsiya
@@ -1458,8 +1379,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 70. 25.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/70_2027-01-25_1200_14-gun-83-ses-24-saat/` · 1 şəkil
+## 70. 15.01.2027 · 12:00 — «14 gün», «83 səs», «24 saat»
+Şəkillər: `posts/70_14-gun-83-ses-24-saat/` — 1 ədəd
 
 ```
 🔢 Rəqəm məşqi
@@ -1476,8 +1397,8 @@ Rəqəm məşqində qanunun öz cümləsi verilir, rəqəmi sən tamamlayırsan:
 #rəqəmlər #yaddaş #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 71. 25.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/71_2027-01-25_1800_dovlet-remzleri/` · 5 şəkil
+## 71. 15.01.2027 · 18:00 — Dövlət rəmzləri
+Şəkillər: `posts/71_dovlet-remzleri/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🇦🇿 Dövlət rəmzləri
@@ -1494,8 +1415,8 @@ Bayraq: bərabər enli 3 üfüqi zolaq — mavi, qırmızı, yaşıl; qırmızı
 #dövlətrəmzləri #bayraq #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 72. 26.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/72_2027-01-26_1200_sual-melumat-azadligi/` · 2 şəkil
+## 72. 15.01.2027 · 21:00 — Sual: Məlumat azadlığı
+Şəkillər: `posts/72_sual-melumat-azadligi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Məlumat azadlığı
@@ -1517,8 +1438,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 73. 26.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/73_2027-01-26_1800_apellyasiya-surasi/` · 1 şəkil
+## 73. 16.01.2027 · 12:00 — Apellyasiya Şurası
+Şəkillər: `posts/73_apellyasiya-surasi/` — 1 ədəd
 
 ```
 📂 Apellyasiya Şurası
@@ -1534,8 +1455,8 @@ Bu qanundan daha 2 rəqəm:
 #inzibatiicraat #apellyasiyaşurası #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 74. 27.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/74_2027-01-27_1200_en-cox-sehv-salinan-10-reqem/` · 5 şəkil
+## 74. 16.01.2027 · 18:00 — Ən çox səhv salınan 10 rəqəm
+Şəkillər: `posts/74_en-cox-sehv-salinan-10-reqem/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🔢 Ən çox səhv salınan 10 rəqəm
@@ -1558,8 +1479,8 @@ Neçəsini bilirdin? 👇
 #rəqəmlər #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 75. 27.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/75_2027-01-27_1800_sual-muracietler/` · 2 şəkil
+## 75. 16.01.2027 · 21:00 — Sual: Müraciətlər
+Şəkillər: `posts/75_sual-muracietler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Müraciətlər
@@ -1581,8 +1502,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 76. 28.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/76_2027-01-28_1200_hakimleri-kim-teyin-edir/` · 1 şəkil
+## 76. 17.01.2027 · 12:00 — Hakimləri kim təyin edir?
+Şəkillər: `posts/76_hakimleri-kim-teyin-edir/` — 1 ədəd
 
 ```
 👨‍⚖️ Hakimləri kim təyin edir?
@@ -1599,8 +1520,8 @@ Hakim ola bilmək üçün: seçkilərdə iştirak hüququ, ali hüquq təhsili v
 #hakim #məhkəmə #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 77. 28.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/77_2027-01-28_1800_en-cox-sual-olan-movzular/` · 5 şəkil
+## 77. 17.01.2027 · 18:00 — Ən çox sual olan mövzular
+Şəkillər: `posts/77_en-cox-sual-olan-movzular/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📊 Ən çox sual olan mövzular (QanunHub sual bazası)
@@ -1618,8 +1539,8 @@ Sualların təxminən üçdə biri Konstitusiyadandır. Hazırlığa ondan başl
 #konstitusiya #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 78. 29.01.2027 · 12:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/78_2027-01-29_1200_sual-informasiya-elde-etmek/` · 2 şəkil
+## 78. 17.01.2027 · 21:00 — Sual: İnformasiya əldə etmək
+Şəkillər: `posts/78_sual-informasiya-elde-etmek/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 İnformasiya əldə etmək
@@ -1641,8 +1562,8 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 79. 29.01.2027 · 18:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/79_2027-01-29_1800_oz-yerini-gor/` · 1 şəkil
+## 79. 18.01.2027 · 12:00 — Öz yerini gör
+Şəkillər: `posts/79_oz-yerini-gor/` — 1 ədəd
 
 ```
 📈 QanunHub reytinqi
@@ -1658,8 +1579,8 @@ Bu həftə neçənci yerdəsən? 👀
 #reytinq #yarış #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 80. 30.01.2027 · 12:00 · 2-ci sütun · Karusel
-Qovluq: `posts/80_2027-01-30_1200_konstitusiya-esas-huquqlar/` · 5 şəkil
+## 80. 18.01.2027 · 18:00 — Konstitusiya: əsas hüquqlar
+Şəkillər: `posts/80_konstitusiya-esas-huquqlar/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📜 Konstitusiya: əsas hüquqlar
@@ -1680,8 +1601,8 @@ Maddə nömrəsi ilə hüququ birlikdə yadda saxla 📌
 #konstitusiya #insanhüquqları #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 81. 30.01.2027 · 18:00 · 3-cü sütun · İzahlı sual
-Qovluq: `posts/81_2027-01-30_1800_sual-dovlet-sirri/` · 2 şəkil
+## 81. 19.01.2027 · 12:00 — Sual: Dövlət sirri
+Şəkillər: `posts/81_sual-dovlet-sirri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 📚 Dövlət sirri
@@ -1703,13 +1624,13 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 #izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 82. 31.01.2027 · 12:00 · 1-ci sütun · QanunHub / Qurumlar
-Qovluq: `posts/82_2027-01-31_1200_bu-ay-neleri-oyrendik/` · 1 şəkil
+## 82. 19.01.2027 · 18:00 — Qurumlar: 6 əsas rəqəm
+Şəkillər: `posts/82_qurumlar-6-esas-reqem/` — 1 ədəd
 
 ```
-📅 Yanvarın yekunu
+📅 Yekun
 
-Bu ay qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
+Qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
 
 • 125 — Milli Məclisin deputatları
 • 5 il — Milli Məclisin çağırışı
@@ -1719,15 +1640,15 @@ Bu ay qurumlar haqqında danışdıq. Ən vacib rəqəmlər:
 • 83 səs — Ombudsmanın seçilməsi
 
 Hamısını bilirdin? Şərhdə yaz: neçəsini 👇
-Fevralda yeni mövzularla davam edirik.
+Yeni mövzularla davam edirik.
 
 🔗 Link bioda
 
 #yekun #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
-## 83. 31.01.2027 · 18:00 · 2-ci sütun · Karusel
-Qovluq: `posts/83_2027-01-31_1800_30-gunluk-hazirliq-plani/` · 5 şəkil
+## 83. 19.01.2027 · 21:00 — 30 günlük hazırlıq planı
+Şəkillər: `posts/83_30-gunluk-hazirliq-plani/` — 5 ədəd (karusel: 1→sonuncu sıra ilə)
 
 ```
 🗓 30 günlük hazırlıq planı
@@ -1736,7 +1657,7 @@ Qovluq: `posts/83_2027-01-31_1800_30-gunluk-hazirliq-plani/` · 5 şəkil
 11–20: Dövlət qulluğu, Etik davranış, Korrupsiya, Müraciətlər, İnformasiya, İnzibati icraat
 21–30: qalan mövzular + həftədə 2 sınaq imtahanı + zəif mövzular
 
-Hər gün 20 dəqiqə. Fevralda başlamağa hazırsan? 💪
+Hər gün 20 dəqiqə. Bu gün başlamağa hazırsan? 💪
 
 Saxla 📌
 
