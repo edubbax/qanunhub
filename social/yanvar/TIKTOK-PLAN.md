@@ -1,18 +1,17 @@
-# TikTok planı · 21.12.2026 – 30.12.2026 (10 gün, 83 paylaşım)
+# TikTok planı · 21.12.2026 – 30.12.2026 (10 gün, 81 paylaşım)
 
 Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.
-Bayram təbriki 31.12-də, anma paylaşımı 20.01-də qalır — onlar tarixə bağlıdır.
+Bayram təbriki (31.12) və anma paylaşımı (20.01) bu plana daxil deyil — onlar həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md).
 Gündə 8–9 video: 09:00-dan 21:00-a qədər təxminən 1,5 saatdan bir.
-TikTok Studio ən çoxu 10 gün irəli planlamağa icazə verir; ⚠️ işarəli paylaşımları sonra ayrıca planlayın.
 
 Planlama: TikTok Studio → Upload → videonu seç → açıqlamanı yapışdır → When to post: Schedule → tarix və saat.
 
-Günlər üzrə say: 21.12: 8, 22.12: 8, 23.12: 8, 24.12: 8, 25.12: 8, 26.12: 9, 27.12: 8, 28.12: 8, 29.12: 8, 30.12: 8, 31.12: 1, 20.01: 1
+Günlər üzrə say: 21.12: 8, 22.12: 8, 23.12: 8, 24.12: 8, 25.12: 8, 26.12: 9, 27.12: 8, 28.12: 8, 29.12: 8, 30.12: 8
 
 ---
 
 ## 1. 21.12.2026 · 09:00 — QanunHub
-Video: `tiktok/01_qanunhub.mp4` — 8 san.
+Video: `tiktok/01_qanunhub.mp4`
 
 ```
 Dövlət qulluğu imtahanına hazırlaşırsan? 📚
@@ -32,7 +31,7 @@ Gündə 10–20 dəqiqə kifayətdir. Hər səhv sualın izahı qanunun öz söz
 ```
 
 ## 2. 21.12.2026 · 10:30 — Konstitusiyanın quruluşu
-Video: `tiktok/02_konstitusiyanin-qurulusu.mp4` — 21.5 san.
+Video: `tiktok/02_konstitusiyanin-qurulusu.mp4`
 
 ```
 📖 Konstitusiyanın quruluşu — 1 dəqiqəyə
@@ -53,7 +52,7 @@ Karusel sürüşdür 👉 Yadda saxla 📌
 ```
 
 ## 3. 21.12.2026 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/03_sual-konstitusiya.mp4` — 17 san.
+Video: `tiktok/03_sual-konstitusiya.mp4`
 
 ```
 📚 Konstitusiya
@@ -76,7 +75,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 4. 21.12.2026 · 14:00 — Milli Məclis
-Video: `tiktok/04_milli-meclis.mp4` — 8 san.
+Video: `tiktok/04_milli-meclis.mp4`
 
 ```
 🏛 Milli Məclis — qısa və dəqiq
@@ -96,7 +95,7 @@ Yadda saxla 📌 Dostunla paylaş.
 ```
 
 ## 5. 21.12.2026 · 16:00 — Dövlət orqanlarının kateqoriyaları
-Video: `tiktok/05_dovlet-orqanlarinin-kateqoriyalari.mp4` — 26.5 san.
+Video: `tiktok/05_dovlet-orqanlarinin-kateqoriyalari.mp4`
 
 ```
 🏛 Dövlət orqanlarının kateqoriyaları
@@ -118,7 +117,7 @@ Saxla 📌
 ```
 
 ## 6. 21.12.2026 · 18:00 — Sual: Dövlət qulluğu
-Video: `tiktok/06_sual-dovlet-qullugu.mp4` — 17 san.
+Video: `tiktok/06_sual-dovlet-qullugu.mp4`
 
 ```
 📚 Dövlət qulluğu
@@ -141,7 +140,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 7. 21.12.2026 · 19:30 — Gizirdən Ordu generalına
-Video: `tiktok/07_gizirden-ordu-generalina.mp4` — 8 san.
+Video: `tiktok/07_gizirden-ordu-generalina.mp4`
 
 ```
 🎖 QanunHub-da hər öyrənən bir rütbə daşıyır.
@@ -156,7 +155,7 @@ Paqondakı ulduzlar sənin hazırlığını göstərir. Sən hansı rütbədəs�
 ```
 
 ## 8. 21.12.2026 · 21:00 — Dövlət qulluqçusunun məzuniyyəti
-Video: `tiktok/08_dovlet-qulluqcusunun-mezuniyyeti.mp4` — 21.5 san.
+Video: `tiktok/08_dovlet-qulluqcusunun-mezuniyyeti.mp4`
 
 ```
 🌴 Dövlət qulluqçusunun məzuniyyəti
@@ -177,7 +176,7 @@ Video: `tiktok/08_dovlet-qulluqcusunun-mezuniyyeti.mp4` — 21.5 san.
 ```
 
 ## 9. 22.12.2026 · 09:00 — Sual: Etik davranış
-Video: `tiktok/09_sual-etik-davranis.mp4` — 17 san.
+Video: `tiktok/09_sual-etik-davranis.mp4`
 
 ```
 📚 Etik davranış
@@ -200,7 +199,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 10. 22.12.2026 · 10:30 — Konstitusiya Məhkəməsi
-Video: `tiktok/10_konstitusiya-mehkemesi.mp4` — 8 san.
+Video: `tiktok/10_konstitusiya-mehkemesi.mp4`
 
 ```
 ⚖️ Konstitusiya Məhkəməsi
@@ -218,7 +217,7 @@ Saxla, imtahandan əvvəl bir də bax 📌
 ```
 
 ## 11. 22.12.2026 · 12:00 — Etik davranış qaydaları
-Video: `tiktok/11_etik-davranis-qaydalari.mp4` — 21.5 san.
+Video: `tiktok/11_etik-davranis-qaydalari.mp4`
 
 ```
 🤝 Etik davranış qaydaları — əsas tələblər
@@ -238,7 +237,7 @@ Karuseli sürüşdür 👉
 ```
 
 ## 12. 22.12.2026 · 14:00 — Sual: Korrupsiya
-Video: `tiktok/12_sual-korrupsiya.mp4` — 17 san.
+Video: `tiktok/12_sual-korrupsiya.mp4`
 
 ```
 📚 Korrupsiya
@@ -261,7 +260,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 13. 22.12.2026 · 16:00 — Xal + ardıcıllıq = rütbə
-Video: `tiktok/13_xal-ardicilliq-rutbe.mp4` — 8 san.
+Video: `tiktok/13_xal-ardicilliq-rutbe.mp4`
 
 ```
 Rütbə necə qazanılır? 🎖
@@ -279,7 +278,7 @@ Yəni rütbə şansla yox, nizamlı məşqlə gəlir.
 ```
 
 ## 14. 22.12.2026 · 18:00 — Korrupsiya hüquqpozmaları
-Video: `tiktok/14_korrupsiya-huquqpozmalari.mp4` — 21.5 san.
+Video: `tiktok/14_korrupsiya-huquqpozmalari.mp4`
 
 ```
 🛑 Korrupsiya hüquqpozmaları
@@ -297,7 +296,7 @@ Məsuliyyət 4 növdür: intizam, mülki-hüquqi, inzibati, cinayət (Maddə 10)
 ```
 
 ## 15. 22.12.2026 · 19:30 — Sual: Məlumat azadlığı
-Video: `tiktok/15_sual-melumat-azadligi.mp4` — 17 san.
+Video: `tiktok/15_sual-melumat-azadligi.mp4`
 
 ```
 📚 Məlumat azadlığı
@@ -320,7 +319,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 16. 22.12.2026 · 21:00 — Ombudsman
-Video: `tiktok/16_ombudsman.mp4` — 8 san.
+Video: `tiktok/16_ombudsman.mp4`
 
 ```
 🛡 Ombudsman — İnsan hüquqları üzrə müvəkkil
@@ -338,7 +337,7 @@ Video: `tiktok/16_ombudsman.mp4` — 8 san.
 ```
 
 ## 17. 23.12.2026 · 09:00 — Vəzifəli şəxsin maliyyə məlumatları
-Video: `tiktok/17_vezifeli-sexsin-maliyye-melumatlar.mp4` — 21.5 san.
+Video: `tiktok/17_vezifeli-sexsin-maliyye-melumatlar.mp4`
 
 ```
 💼 Vəzifəli şəxsin maliyyə məlumatları
@@ -361,7 +360,7 @@ Rəqəmləri qarışdırma: 5 500 və 1 100 📌
 ```
 
 ## 18. 23.12.2026 · 10:30 — Sual: Müraciətlər
-Video: `tiktok/18_sual-muracietler.mp4` — 17 san.
+Video: `tiktok/18_sual-muracietler.mp4`
 
 ```
 📚 Müraciətlər
@@ -384,7 +383,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 19. 23.12.2026 · 12:00 — Prezident
-Video: `tiktok/19_prezident.mp4` — 8 san.
+Video: `tiktok/19_prezident.mp4`
 
 ```
 🇦🇿 Prezident — Konstitusiyada nə yazılıb?
@@ -402,7 +401,7 @@ Video: `tiktok/19_prezident.mp4` — 8 san.
 ```
 
 ## 20. 23.12.2026 · 14:00 — Vətəndaş müraciətləri
-Video: `tiktok/20_vetendas-muracietleri.mp4` — 21.5 san.
+Video: `tiktok/20_vetendas-muracietleri.mp4`
 
 ```
 ✉️ Vətəndaş müraciətləri
@@ -422,21 +421,8 @@ Baxılma müddəti (Maddə 10):
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 21. 31.12.2026 · 12:00 — Bayram ⚠️ 10 günlük pəncərədən kənar — ayrıca planla
-Video: `tiktok/21_bayram.mp4` — 8 san.
-
-```
-🇦🇿 31 Dekabr — Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramınız mübarək!
-
-Yeni ildə hər kəsə sağlamlıq, uğur və arzuladığı vəzifəyə çatmağı arzulayırıq. 2027-ci il imtahanda uğur ili olsun! 🎉
-
-QanunHub komandası
-
-#qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
-```
-
 ## 22. 23.12.2026 · 16:00 — İnformasiya sorğusu
-Video: `tiktok/22_informasiya-sorgusu.mp4` — 21.5 san.
+Video: `tiktok/22_informasiya-sorgusu.mp4`
 
 ```
 ℹ️ İnformasiya sorğusu
@@ -455,7 +441,7 @@ Video: `tiktok/22_informasiya-sorgusu.mp4` — 21.5 san.
 ```
 
 ## 23. 23.12.2026 · 18:00 — Sual: İnformasiya əldə etmək
-Video: `tiktok/23_sual-informasiya-elde-etmek.mp4` — 17 san.
+Video: `tiktok/23_sual-informasiya-elde-etmek.mp4`
 
 ```
 📚 İnformasiya əldə etmək
@@ -478,7 +464,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 24. 23.12.2026 · 19:30 — General olmaq üçün bal azdır
-Video: `tiktok/24_general-olmaq-ucun-bal-azdir.mp4` — 8 san.
+Video: `tiktok/24_general-olmaq-ucun-bal-azdir.mp4`
 
 ```
 ⭐ Generallıq yolu
@@ -498,7 +484,7 @@ Bu gün yeni seriyaya başla 🔥
 ```
 
 ## 25. 23.12.2026 · 21:00 — Dövlət sirri
-Video: `tiktok/25_dovlet-sirri.mp4` — 21.5 san.
+Video: `tiktok/25_dovlet-sirri.mp4`
 
 ```
 🔒 Dövlət sirri — məxfilik dərəcələri
@@ -518,7 +504,7 @@ Tələ variantlar: «çox məxfi», «gizli» — qanunda belə dərəcə yoxdur
 ```
 
 ## 26. 24.12.2026 · 09:00 — Sual: Dövlət sirri
-Video: `tiktok/26_sual-dovlet-sirri.mp4` — 17 san.
+Video: `tiktok/26_sual-dovlet-sirri.mp4`
 
 ```
 📚 Dövlət sirri
@@ -541,7 +527,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 27. 24.12.2026 · 10:30 — Nazirlər Kabineti
-Video: `tiktok/27_nazirler-kabineti.mp4` — 8 san.
+Video: `tiktok/27_nazirler-kabineti.mp4`
 
 ```
 🏢 Nazirlər Kabineti
@@ -558,7 +544,7 @@ Video: `tiktok/27_nazirler-kabineti.mp4` — 8 san.
 ```
 
 ## 28. 24.12.2026 · 12:00 — Normativ hüquqi aktların iyerarxiyası
-Video: `tiktok/28_normativ-huquqi-aktlarin-iyerarxiy.mp4` — 21.5 san.
+Video: `tiktok/28_normativ-huquqi-aktlarin-iyerarxiy.mp4`
 
 ```
 📚 NHA iyerarxiyası (Konstitusiya, Maddə 148)
@@ -580,7 +566,7 @@ Sıranı əzbərlə, imtahanda mütləq düşür 📌
 ```
 
 ## 29. 24.12.2026 · 14:00 — Sual: Normativ hüquqi aktlar
-Video: `tiktok/29_sual-normativ-huquqi-aktlar.mp4` — 17 san.
+Video: `tiktok/29_sual-normativ-huquqi-aktlar.mp4`
 
 ```
 📚 Normativ hüquqi aktlar
@@ -603,7 +589,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 30. 24.12.2026 · 16:00 — Ulduzlar rütbəni göstərir
-Video: `tiktok/30_ulduzlar-rutbeni-gosterir.mp4` — 8 san.
+Video: `tiktok/30_ulduzlar-rutbeni-gosterir.mp4`
 
 ```
 ⭐ Paqondakı ulduzları oxumağı bilirsən?
@@ -621,7 +607,7 @@ QanunHub-da paqonun profilində görünür. Növbəti ulduz sənindir 💪
 ```
 
 ## 31. 24.12.2026 · 18:00 — Dövlət dili
-Video: `tiktok/31_dovlet-dili.mp4` — 21.5 san.
+Video: `tiktok/31_dovlet-dili.mp4`
 
 ```
 🇦🇿 Dövlət dili — harada mütləqdir?
@@ -638,7 +624,7 @@ Video: `tiktok/31_dovlet-dili.mp4` — 21.5 san.
 ```
 
 ## 32. 24.12.2026 · 19:30 — Sual: Dövlət dili
-Video: `tiktok/32_sual-dovlet-dili.mp4` — 17 san.
+Video: `tiktok/32_sual-dovlet-dili.mp4`
 
 ```
 📚 Dövlət dili
@@ -661,7 +647,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 33. 24.12.2026 · 21:00 — Ali Məhkəmə
-Video: `tiktok/33_ali-mehkeme.mp4` — 8 san.
+Video: `tiktok/33_ali-mehkeme.mp4`
 
 ```
 ⚖️ Ali Məhkəmə
@@ -679,7 +665,7 @@ Video: `tiktok/33_ali-mehkeme.mp4` — 8 san.
 ```
 
 ## 34. 25.12.2026 · 09:00 — İnzibati icraatın müddətləri
-Video: `tiktok/34_inzibati-icraatin-muddetleri.mp4` — 21.5 san.
+Video: `tiktok/34_inzibati-icraatin-muddetleri.mp4`
 
 ```
 ⏳ İnzibati icraatın müddətləri
@@ -699,7 +685,7 @@ Video: `tiktok/34_inzibati-icraatin-muddetleri.mp4` — 21.5 san.
 ```
 
 ## 35. 25.12.2026 · 10:30 — Sual: İnzibati icraat
-Video: `tiktok/35_sual-inzibati-icraat.mp4` — 17 san.
+Video: `tiktok/35_sual-inzibati-icraat.mp4`
 
 ```
 📚 İnzibati icraat
@@ -722,7 +708,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 36. 25.12.2026 · 12:00 — «Dəmir iradə»
-Video: `tiktok/36_demir-irade.mp4` — 8 san.
+Video: `tiktok/36_demir-irade.mp4`
 
 ```
 🔥 «Dəmir iradə» medalı
@@ -742,7 +728,7 @@ Sənin indiki seriyan neçə gündür? Şərhdə yaz 👇
 ```
 
 ## 37. 25.12.2026 · 14:00 — İnzibati şikayət
-Video: `tiktok/37_inzibati-sikayet.mp4` — 21.5 san.
+Video: `tiktok/37_inzibati-sikayet.mp4`
 
 ```
 📝 İnzibati şikayət
@@ -762,7 +748,7 @@ Video: `tiktok/37_inzibati-sikayet.mp4` — 21.5 san.
 ```
 
 ## 38. 25.12.2026 · 16:00 — Sual: Ombudsman
-Video: `tiktok/38_sual-ombudsman.mp4` — 17 san.
+Video: `tiktok/38_sual-ombudsman.mp4`
 
 ```
 📚 Ombudsman
@@ -785,7 +771,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 39. 25.12.2026 · 18:00 — Prokurorluq
-Video: `tiktok/39_prokurorluq.mp4` — 8 san.
+Video: `tiktok/39_prokurorluq.mp4`
 
 ```
 ⚖️ Prokurorluq
@@ -802,7 +788,7 @@ Video: `tiktok/39_prokurorluq.mp4` — 8 san.
 ```
 
 ## 40. 25.12.2026 · 19:30 — Ombudsmana müraciət
-Video: `tiktok/40_ombudsmana-muraciet.mp4` — 21.5 san.
+Video: `tiktok/40_ombudsmana-muraciet.mp4`
 
 ```
 🛡 Ombudsmana müraciət
@@ -818,7 +804,7 @@ Ombudsman: 7 il müddətinə, 83 səslə seçilir, ən çoxu 2 dəfə.
 ```
 
 ## 41. 25.12.2026 · 21:00 — Sual: Məhkəmələr və hakimlər
-Video: `tiktok/41_sual-mehkemeler-ve-hakimler.mp4` — 17 san.
+Video: `tiktok/41_sual-mehkemeler-ve-hakimler.mp4`
 
 ```
 📚 Məhkəmələr və hakimlər
@@ -841,7 +827,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 42. 26.12.2026 · 09:00 — «Diqqətli göz»
-Video: `tiktok/42_diqqetli-goz.mp4` — 8 san.
+Video: `tiktok/42_diqqetli-goz.mp4`
 
 ```
 👁 «Diqqətli göz» nişanı
@@ -860,7 +846,7 @@ Birlikdə bazanı daha dəqiq edirik 🤝
 ```
 
 ## 43. 26.12.2026 · 10:30 — Məhkəmə sistemi
-Video: `tiktok/43_mehkeme-sistemi.mp4` — 21.5 san.
+Video: `tiktok/43_mehkeme-sistemi.mp4`
 
 ```
 ⚖️ Məhkəmə sistemi
@@ -880,7 +866,7 @@ Prinsiplər: bərabərlik (M.7), hakimlərin müstəqilliyi (M.8), təqsirsizlik
 ```
 
 ## 44. 26.12.2026 · 12:00 — Sual: Elektron imza
-Video: `tiktok/44_sual-elektron-imza.mp4` — 17 san.
+Video: `tiktok/44_sual-elektron-imza.mp4`
 
 ```
 📚 Elektron imza
@@ -903,7 +889,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 45. 26.12.2026 · 13:30 — Hesablama Palatası
-Video: `tiktok/45_hesablama-palatasi.mp4` — 8 san.
+Video: `tiktok/45_hesablama-palatasi.mp4`
 
 ```
 📊 Hesablama Palatası
@@ -919,7 +905,7 @@ Tələ sual: «Hesablama Palatasını Prezident yaradır» — YANLIŞDIR ❌
 ```
 
 ## 46. 26.12.2026 · 15:00 — Hakim kim ola bilər?
-Video: `tiktok/46_hakim-kim-ola-biler.mp4` — 21.5 san.
+Video: `tiktok/46_hakim-kim-ola-biler.mp4`
 
 ```
 👨‍⚖️ Hakim kim ola bilər? (Konstitusiya, Maddə 126)
@@ -937,7 +923,7 @@ Video: `tiktok/46_hakim-kim-ola-biler.mp4` — 21.5 san.
 ```
 
 ## 47. 26.12.2026 · 16:30 — Sual: Mülki Məcəllə
-Video: `tiktok/47_sual-mulki-mecelle.mp4` — 17 san.
+Video: `tiktok/47_sual-mulki-mecelle.mp4`
 
 ```
 📚 Mülki Məcəllə
@@ -960,7 +946,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 48. 26.12.2026 · 18:00 — Mərkəzi Bank
-Video: `tiktok/48_merkezi-bank.mp4` — 8 san.
+Video: `tiktok/48_merkezi-bank.mp4`
 
 ```
 🏦 Mərkəzi Bank — Konstitusiyada
@@ -976,7 +962,7 @@ Video: `tiktok/48_merkezi-bank.mp4` — 8 san.
 ```
 
 ## 49. 26.12.2026 · 19:30 — Elektron imza və elektron sənəd
-Video: `tiktok/49_elektron-imza-ve-elektron-sened.mp4` — 21.5 san.
+Video: `tiktok/49_elektron-imza-ve-elektron-sened.mp4`
 
 ```
 ✍️ Elektron imza və elektron sənəd
@@ -993,7 +979,7 @@ Video: `tiktok/49_elektron-imza-ve-elektron-sened.mp4` — 21.5 san.
 ```
 
 ## 50. 26.12.2026 · 21:00 — Sual: Əmək Məcəlləsi
-Video: `tiktok/50_sual-emek-mecellesi.mp4` — 17 san.
+Video: `tiktok/50_sual-emek-mecellesi.mp4`
 
 ```
 📚 Əmək Məcəlləsi
@@ -1016,7 +1002,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 51. 27.12.2026 · 09:00 — Eyni suallar. Bir lövhə.
-Video: `tiktok/51_eyni-suallar-bir-lovhe.mp4` — 8 san.
+Video: `tiktok/51_eyni-suallar-bir-lovhe.mp4`
 
 ```
 🏆 QanunHub yarışları
@@ -1034,7 +1020,7 @@ Növbəti yarışda görüşək 💪
 ```
 
 ## 52. 27.12.2026 · 10:30 — Məlumat azadlığı
-Video: `tiktok/52_melumat-azadligi.mp4` — 21.5 san.
+Video: `tiktok/52_melumat-azadligi.mp4`
 
 ```
 📰 Məlumat azadlığı
@@ -1053,7 +1039,7 @@ Subyektlər: fiziki və hüquqi şəxslər (Maddə 4).
 ```
 
 ## 53. 27.12.2026 · 12:00 — Sual: Kargüzarlıq
-Video: `tiktok/53_sual-karguzarliq.mp4` — 17 san.
+Video: `tiktok/53_sual-karguzarliq.mp4`
 
 ```
 📚 Kargüzarlıq
@@ -1076,7 +1062,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 54. 27.12.2026 · 14:00 — Bələdiyyələr
-Video: `tiktok/54_belediyyeler.mp4` — 8 san.
+Video: `tiktok/54_belediyyeler.mp4`
 
 ```
 🏘 Bələdiyyələr
@@ -1092,7 +1078,7 @@ Video: `tiktok/54_belediyyeler.mp4` — 8 san.
 ```
 
 ## 55. 27.12.2026 · 16:00 — Dövlət qulluğu kimlərə şamil olunmur?
-Video: `tiktok/55_dovlet-qullugu-kimlere-samil-olunm.mp4` — 21.5 san.
+Video: `tiktok/55_dovlet-qullugu-kimlere-samil-olunm.mp4`
 
 ```
 ❓ Dövlət qulluğu haqqında Qanun kimlərə şamil olunmur?
@@ -1111,7 +1097,7 @@ Başqa hal nəzərdə tutulmayıbsa (Maddə 2.2):
 ```
 
 ## 56. 27.12.2026 · 18:00 — Sual: Dövlət rəmzləri
-Video: `tiktok/56_sual-dovlet-remzleri.mp4` — 17 san.
+Video: `tiktok/56_sual-dovlet-remzleri.mp4`
 
 ```
 📚 Dövlət rəmzləri
@@ -1134,7 +1120,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 57. 27.12.2026 · 19:30 — İmtahan gününü əvvəlcədən yaşa
-Video: `tiktok/57_imtahan-gununu-evvelceden-yasa.mp4` — 8 san.
+Video: `tiktok/57_imtahan-gununu-evvelceden-yasa.mp4`
 
 ```
 📝 Sınaq imtahanı
@@ -1152,7 +1138,7 @@ Sınaqdan keçdikcə «Sınaq qəhrəmanı», 90%-dən yuxarı nəticələr üç
 ```
 
 ## 58. 27.12.2026 · 21:00 — Hüquq və fəaliyyət qabiliyyəti
-Video: `tiktok/58_huquq-ve-fealiyyet-qabiliyyeti.mp4` — 21.5 san.
+Video: `tiktok/58_huquq-ve-fealiyyet-qabiliyyeti.mp4`
 
 ```
 👶➡️🧑 Fəaliyyət qabiliyyəti (Mülki Məcəllə, Maddə 28)
@@ -1168,7 +1154,7 @@ Video: `tiktok/58_huquq-ve-fealiyyet-qabiliyyeti.mp4` — 21.5 san.
 ```
 
 ## 59. 28.12.2026 · 09:00 — Sual: Konstitusiya
-Video: `tiktok/59_sual-konstitusiya.mp4` — 17 san.
+Video: `tiktok/59_sual-konstitusiya.mp4`
 
 ```
 📚 Konstitusiya
@@ -1191,7 +1177,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 60. 28.12.2026 · 10:30 — Naxçıvan MR Ali Məclisi
-Video: `tiktok/60_naxcivan-mr-ali-meclisi.mp4` — 8 san.
+Video: `tiktok/60_naxcivan-mr-ali-meclisi.mp4`
 
 ```
 🏛 Naxçıvan Muxtar Respublikasının Ali Məclisi
@@ -1207,21 +1193,8 @@ Tələ: Ali Məclis «ali kateqoriya» deyil — 1-ci kateqoriyadır ❗
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 61. 20.01.2027 · 12:00 — Anma ⚠️ 10 günlük pəncərədən kənar — ayrıca planla
-Video: `tiktok/61_anma.mp4` — 8 san.
-
-```
-20 Yanvar — Ümumxalq Hüzn Günü.
-
-Azərbaycanın azadlığı və müstəqilliyi uğrunda canını qurban vermiş şəhidlərimizin xatirəsini dərin hörmətlə anırıq.
-
-Allah bütün şəhidlərimizə rəhmət eləsin. 🥀
-
-#20yanvar #ümumxalqhüzngünü #şəhidlərimiz #azərbaycan
-```
-
 ## 62. 28.12.2026 · 12:00 — Əmək müqaviləsinə xitam
-Video: `tiktok/62_emek-muqavilesine-xitam.mp4` — 21.5 san.
+Video: `tiktok/62_emek-muqavilesine-xitam.mp4`
 
 ```
 📄 Əmək müqaviləsinə xitam (Əmək Məcəlləsi, Maddə 68)
@@ -1240,7 +1213,7 @@ e) müqavilədə müəyyən edilmiş hallar
 ```
 
 ## 63. 28.12.2026 · 14:00 — Sual: Dövlət qulluğu
-Video: `tiktok/63_sual-dovlet-qullugu.mp4` — 17 san.
+Video: `tiktok/63_sual-dovlet-qullugu.mp4`
 
 ```
 📚 Dövlət qulluğu
@@ -1263,7 +1236,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 64. 28.12.2026 · 16:00 — Unutmağa qoymayan sistem
-Video: `tiktok/64_unutmaga-qoymayan-sistem.mp4` — 8 san.
+Video: `tiktok/64_unutmaga-qoymayan-sistem.mp4`
 
 ```
 🔁 Aralıqlı təkrar
@@ -1280,7 +1253,7 @@ Oxuduğunun çoxunu bir həftəyə unuduruq. QanunHub sualı unutmağa başladı
 ```
 
 ## 65. 28.12.2026 · 18:00 — İntizam tənbehləri
-Video: `tiktok/65_intizam-tenbehleri.mp4` — 21.5 san.
+Video: `tiktok/65_intizam-tenbehleri.mp4`
 
 ```
 ⚠️ İntizam tənbehləri (Əmək Məcəlləsi)
@@ -1298,7 +1271,7 @@ Xəbərdarlıq tənbeh sayılmır. Tənbeh 6 ay qüvvədə olur və vaxtından �
 ```
 
 ## 66. 28.12.2026 · 19:30 — Sual: Etik davranış
-Video: `tiktok/66_sual-etik-davranis.mp4` — 17 san.
+Video: `tiktok/66_sual-etik-davranis.mp4`
 
 ```
 📚 Etik davranış
@@ -1321,7 +1294,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 67. 28.12.2026 · 21:00 — Korrupsiyaya qarşı mübarizə üzrə Komissiya
-Video: `tiktok/67_korrupsiyaya-qarsi-mubarize-uzre-k.mp4` — 8 san.
+Video: `tiktok/67_korrupsiyaya-qarsi-mubarize-uzre-k.mp4`
 
 ```
 🛑 Korrupsiyaya qarşı mübarizə üzrə Komissiya
@@ -1340,7 +1313,7 @@ Video: `tiktok/67_korrupsiyaya-qarsi-mubarize-uzre-k.mp4` — 8 san.
 ```
 
 ## 68. 29.12.2026 · 09:00 — Sənəd blankının rekvizitləri
-Video: `tiktok/68_sened-blankinin-rekvizitleri.mp4` — 21.5 san.
+Video: `tiktok/68_sened-blankinin-rekvizitleri.mp4`
 
 ```
 🗂 Sənəd blankının rekvizitləri (Kargüzarlıq)
@@ -1358,7 +1331,7 @@ Video: `tiktok/68_sened-blankinin-rekvizitleri.mp4` — 21.5 san.
 ```
 
 ## 69. 29.12.2026 · 10:30 — Sual: Korrupsiya
-Video: `tiktok/69_sual-korrupsiya.mp4` — 17 san.
+Video: `tiktok/69_sual-korrupsiya.mp4`
 
 ```
 📚 Korrupsiya
@@ -1381,7 +1354,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 70. 29.12.2026 · 12:00 — «14 gün», «83 səs», «24 saat»
-Video: `tiktok/70_14-gun-83-ses-24-saat.mp4` — 8 san.
+Video: `tiktok/70_14-gun-83-ses-24-saat.mp4`
 
 ```
 🔢 Rəqəm məşqi
@@ -1399,7 +1372,7 @@ Rəqəm məşqində qanunun öz cümləsi verilir, rəqəmi sən tamamlayırsan:
 ```
 
 ## 71. 29.12.2026 · 14:00 — Dövlət rəmzləri
-Video: `tiktok/71_dovlet-remzleri.mp4` — 21.5 san.
+Video: `tiktok/71_dovlet-remzleri.mp4`
 
 ```
 🇦🇿 Dövlət rəmzləri
@@ -1417,7 +1390,7 @@ Bayraq: bərabər enli 3 üfüqi zolaq — mavi, qırmızı, yaşıl; qırmızı
 ```
 
 ## 72. 29.12.2026 · 16:00 — Sual: Məlumat azadlığı
-Video: `tiktok/72_sual-melumat-azadligi.mp4` — 17 san.
+Video: `tiktok/72_sual-melumat-azadligi.mp4`
 
 ```
 📚 Məlumat azadlığı
@@ -1440,7 +1413,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 73. 29.12.2026 · 18:00 — Apellyasiya Şurası
-Video: `tiktok/73_apellyasiya-surasi.mp4` — 8 san.
+Video: `tiktok/73_apellyasiya-surasi.mp4`
 
 ```
 📂 Apellyasiya Şurası
@@ -1457,7 +1430,7 @@ Bu qanundan daha 2 rəqəm:
 ```
 
 ## 74. 29.12.2026 · 19:30 — Ən çox səhv salınan 10 rəqəm
-Video: `tiktok/74_en-cox-sehv-salinan-10-reqem.mp4` — 21.5 san.
+Video: `tiktok/74_en-cox-sehv-salinan-10-reqem.mp4`
 
 ```
 🔢 Ən çox səhv salınan 10 rəqəm
@@ -1481,7 +1454,7 @@ Neçəsini bilirdin? 👇
 ```
 
 ## 75. 29.12.2026 · 21:00 — Sual: Müraciətlər
-Video: `tiktok/75_sual-muracietler.mp4` — 17 san.
+Video: `tiktok/75_sual-muracietler.mp4`
 
 ```
 📚 Müraciətlər
@@ -1504,7 +1477,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 76. 30.12.2026 · 09:00 — Hakimləri kim təyin edir?
-Video: `tiktok/76_hakimleri-kim-teyin-edir.mp4` — 8 san.
+Video: `tiktok/76_hakimleri-kim-teyin-edir.mp4`
 
 ```
 👨‍⚖️ Hakimləri kim təyin edir?
@@ -1522,7 +1495,7 @@ Hakim ola bilmək üçün: seçkilərdə iştirak hüququ, ali hüquq təhsili v
 ```
 
 ## 77. 30.12.2026 · 10:30 — Ən çox sual olan mövzular
-Video: `tiktok/77_en-cox-sual-olan-movzular.mp4` — 21.5 san.
+Video: `tiktok/77_en-cox-sual-olan-movzular.mp4`
 
 ```
 📊 Ən çox sual olan mövzular (QanunHub sual bazası)
@@ -1541,7 +1514,7 @@ Sualların təxminən üçdə biri Konstitusiyadandır. Hazırlığa ondan başl
 ```
 
 ## 78. 30.12.2026 · 12:00 — Sual: İnformasiya əldə etmək
-Video: `tiktok/78_sual-informasiya-elde-etmek.mp4` — 17 san.
+Video: `tiktok/78_sual-informasiya-elde-etmek.mp4`
 
 ```
 📚 İnformasiya əldə etmək
@@ -1564,7 +1537,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 79. 30.12.2026 · 14:00 — Öz yerini gör
-Video: `tiktok/79_oz-yerini-gor.mp4` — 8 san.
+Video: `tiktok/79_oz-yerini-gor.mp4`
 
 ```
 📈 QanunHub reytinqi
@@ -1581,7 +1554,7 @@ Bu həftə neçənci yerdəsən? 👀
 ```
 
 ## 80. 30.12.2026 · 16:00 — Konstitusiya: əsas hüquqlar
-Video: `tiktok/80_konstitusiya-esas-huquqlar.mp4` — 21.5 san.
+Video: `tiktok/80_konstitusiya-esas-huquqlar.mp4`
 
 ```
 📜 Konstitusiya: əsas hüquqlar
@@ -1603,7 +1576,7 @@ Maddə nömrəsi ilə hüququ birlikdə yadda saxla 📌
 ```
 
 ## 81. 30.12.2026 · 18:00 — Sual: Dövlət sirri
-Video: `tiktok/81_sual-dovlet-sirri.mp4` — 17 san.
+Video: `tiktok/81_sual-dovlet-sirri.mp4`
 
 ```
 📚 Dövlət sirri
@@ -1626,7 +1599,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 82. 30.12.2026 · 19:30 — Qurumlar: 6 əsas rəqəm
-Video: `tiktok/82_qurumlar-6-esas-reqem.mp4` — 8 san.
+Video: `tiktok/82_qurumlar-6-esas-reqem.mp4`
 
 ```
 📅 Yekun
@@ -1649,7 +1622,7 @@ Yeni mövzularla davam edirik.
 ```
 
 ## 83. 30.12.2026 · 21:00 — 30 günlük hazırlıq planı
-Video: `tiktok/83_30-gunluk-hazirliq-plani.mp4` — 21.5 san.
+Video: `tiktok/83_30-gunluk-hazirliq-plani.mp4`
 
 ```
 🗓 30 günlük hazırlıq planı

@@ -65,21 +65,9 @@ def slots(days, total, times):
 
 
 def assign(posts, days, times):
-    """Regular posts fill the window in order; the two date-bound posts keep their own day."""
+    """Regular posts fill the window in order; holiday posts are scheduled on their own day, outside this plan."""
     regular = [p for p in posts if p['kind'] not in PINNED]
-    inside = [p for p in posts if p['kind'] in PINNED and PINNED[p['kind']][0] < (START + timedelta(days)).isoformat()]
-    sl = slots(days, len(regular) + len(inside), times)
-    when = {}
-    for p in inside:
-        d, t = PINNED[p['kind']]
-        best = min((s for s in sl if s[0] == d), key=lambda s: abs(int(s[1][:2]) - int(t[:2])))
-        sl.remove(best); when[p['folder']] = best
-    for p, s in zip(regular, sl):
-        when[p['folder']] = s
-    for p in posts:
-        if p['folder'] not in when:
-            when[p['folder']] = PINNED[p['kind']]
-    return when
+    return dict(zip((p['folder'] for p in regular), slots(days, len(regular), times)))
 
 
 def az(d):
@@ -91,8 +79,16 @@ def main():
     ig = assign(POSTS, IG_DAYS, IG_TIMES)
     tt = assign(POSTS, TT_DAYS, TT_TIMES)
     end_ig, end_tt = (START + timedelta(IG_DAYS - 1)).isoformat(), (START + timedelta(TT_DAYS - 1)).isoformat()
-    rows, igmd, ttmd = [], [], []
+    rows, igmd, ttmd, hol = [], [], [], []
     for k, p in enumerate(POSTS, 1):
+        if p['kind'] in PINNED:
+            d, t = PINNED[p['kind']]
+            vid = p['folder'] + '.mp4'
+            hol += [f'## {az(d)} · {t} — ' + {'Bayram': 'Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il', 'Anma': 'Ümumxalq Hüzn Günü'}[p['kind']],
+                    f'Instagram: `posts/{p["folder"]}/` · TikTok: `tiktok/{vid}`', '',
+                    '**Instagram açıqlaması:**', '```', p['cap'] + '\n\n' + p['tags'], '```', '',
+                    '**TikTok açıqlaması:**', '```', tiktok_caption(p), '```', '']
+            continue
         vid, secs = video(p) if '--no-video' not in sys.argv else (p['folder'] + '.mp4', 0)
         f = p['folder']
         ig_cap, tt_cap = p['cap'] + '\n\n' + p['tags'], tiktok_caption(p)
@@ -100,8 +96,7 @@ def main():
         rows.append(dict(no=k, title=p['title'], instagram_date=di, instagram_time=ti, tiktok_date=dt, tiktok_time=tm,
                          instagram_files=f'posts/{f}/ ({p["slides"]} şəkil)', tiktok_file=f'tiktok/{vid}',
                          instagram_caption=ig_cap, tiktok_caption=tt_cap))
-        later_ig = ' ⚠️ 30 günlük pəncərədən kənar — ayrıca planla' if di > end_ig else ''
-        later_tt = ' ⚠️ 10 günlük pəncərədən kənar — ayrıca planla' if dt > end_tt else ''
+        later_ig = later_tt = ''
         igmd += [f'## {k}. {az(di)} · {ti} — {p["title"]}{later_ig}',
                  f'Şəkillər: `posts/{f}/` — {p["slides"]} ədəd' + (' (karusel: 1→sonuncu sıra ilə)' if p['slides'] > 1 else ''), '',
                  '```', ig_cap, '```', '']
@@ -116,18 +111,20 @@ def main():
         c = Counter(d for d, _ in when.values())
         return ', '.join(f'{az(d)[:5]}: {n}' for d, n in sorted(c.items()))
     common = ('Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.\n'
-              'Bayram təbriki 31.12-də, anma paylaşımı 20.01-də qalır — onlar tarixə bağlıdır.\n')
+              'Bayram təbriki (31.12) və anma paylaşımı (20.01) bu plana daxil deyil — onlar həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md).\n')
     open(os.path.join(HERE, 'INSTAGRAM-PLAN.md'), 'w').write(
-        f'# Instagram planı · {az(START.isoformat())} – {az(end_ig)} (30 gün, 83 paylaşım)\n\n{common}'
+        f'# Instagram planı · {az(START.isoformat())} – {az(end_ig)} (30 gün, 81 paylaşım)\n\n{common}'
         'Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.\n\n'
         'Planlama: Meta Business Suite → Planner → Create post → Instagram → şəkilləri sıra ilə əlavə et → açıqlamanı yapışdır → Schedule.\n\n'
         f'Günlər üzrə say: {daytable(ig)}\n\n---\n\n' + '\n'.join(igmd))
     open(os.path.join(HERE, 'TIKTOK-PLAN.md'), 'w').write(
-        f'# TikTok planı · {az(START.isoformat())} – {az(end_tt)} (10 gün, 83 paylaşım)\n\n{common}'
+        f'# TikTok planı · {az(START.isoformat())} – {az(end_tt)} (10 gün, 81 paylaşım)\n\n{common}'
         'Gündə 8–9 video: 09:00-dan 21:00-a qədər təxminən 1,5 saatdan bir.\n'
-        'TikTok Studio ən çoxu 10 gün irəli planlamağa icazə verir; ⚠️ işarəli paylaşımları sonra ayrıca planlayın.\n\n'
+        '\n'
         'Planlama: TikTok Studio → Upload → videonu seç → açıqlamanı yapışdır → When to post: Schedule → tarix və saat.\n\n'
         f'Günlər üzrə say: {daytable(tt)}\n\n---\n\n' + '\n'.join(ttmd))
+    open(os.path.join(HERE, 'BAYRAM-GUNLERI.md'), 'w').write(
+        '# Bayram günləri — həmin gün ayrıca paylaşılır\n\nBu iki paylaşım həm Instagram, həm TikTok üçündür və ümumi plana daxil deyil.\n\n' + '\n'.join(hol))
     for old in ('PAYLASIM-PLANI.md', 'CEDVEL.md'):
         if os.path.exists(os.path.join(HERE, old)):
             os.remove(os.path.join(HERE, old))
