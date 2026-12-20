@@ -1,0 +1,674 @@
+[
+ {
+  "n": 1,
+  "date": "2026-12-21",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Tanış ol: QanunHub nədir — dövlət qulluğu imtahanının «Qanunvericilik» hissəsinə telefonda hazırlıq"
+ },
+ {
+  "n": 2,
+  "date": "2026-12-21",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Konstitusiyanın quruluşu: 5 bölmə, 12 fəsil, 158 maddə"
+ },
+ {
+  "n": 3,
+  "date": "2026-12-22",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Konstitusiya: Azərbaycan Respublikasının Konstitusiyası neçə bölmə, neçə fəsil və neçə maddədən ibarətdir? → B) 5 bölmə, 12 fəsil, 158 maddə (Konstitusiyanın quruluşu)"
+ },
+ {
+  "n": 4,
+  "date": "2026-12-22",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Milli Məclis: deputatların sayı, 5 illik çağırış, əsas səlahiyyətlər"
+ },
+ {
+  "n": 5,
+  "date": "2026-12-23",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət orqanlarının kateqoriyaları: ali, 1-ci, 2-ci... kim harada"
+ },
+ {
+  "n": 6,
+  "date": "2026-12-23",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət qulluğu: Naxçıvan Muxtar Respublikasının Ali Məclisi neçənci kateqoriya dövlət orqanıdır? → B) 1-ci kateqoriya dövlət orqanı. (Maddə 11)"
+ },
+ {
+  "n": 7,
+  "date": "2026-12-24",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Rütbə sistemi: Kiçik leytenantdan Ordu generalına — 13 rütbə bir şəkildə"
+ },
+ {
+  "n": 8,
+  "date": "2026-12-24",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət qulluqçusunun məzuniyyəti: əsas + staja görə əlavə günlər"
+ },
+ {
+  "n": 9,
+  "date": "2026-12-25",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Etik davranış: Maddə 13.1-ə əsasən, dövlət qulluqçusuna qanunsuz maddi və qeyri-maddi nemətlər təklif olunduqda onun ilkin addımı necə olmalıdır? → B) Həmin nemətlərdən imtina etməlidir. (Maddə 13)"
+ },
+ {
+  "n": 10,
+  "date": "2026-12-25",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Konstitusiya Məhkəməsi: tərkibi, kim müraciət edə bilər"
+ },
+ {
+  "n": 11,
+  "date": "2026-12-26",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Etik davranış qaydaları: əsas tələblər bir baxışda"
+ },
+ {
+  "n": 12,
+  "date": "2026-12-26",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Korrupsiya: Vəzifəli şəxs hansı məbləğdən yuxarı olan borcu barədə məlumat təqdim etməlidir? → D) Beş min beş yüz manatdan (m. 5.1.5)"
+ },
+ {
+  "n": 13,
+  "date": "2026-12-27",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Rütbə necə qazanılır: düzgün cavablar + ardıcıl günlər = rütbə balı"
+ },
+ {
+  "n": 14,
+  "date": "2026-12-27",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Korrupsiya: hansı hərəkətlər hüquqpozmadır"
+ },
+ {
+  "n": 15,
+  "date": "2026-12-28",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Məlumat azadlığı: “Məlumat azadlığı haqqında” qanun konstitusiyanın hansı maddəsində əks olunmuşdur? → C) 50 (Maddə 1)"
+ },
+ {
+  "n": 16,
+  "date": "2026-12-28",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Ombudsman (İnsan hüquqları üzrə müvəkkil): kim seçir, nə qədər müddətə"
+ },
+ {
+  "n": 17,
+  "date": "2026-12-29",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Vəzifəli şəxsin maliyyə məlumatları: nəyi bəyan etməlidir"
+ },
+ {
+  "n": 18,
+  "date": "2026-12-29",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Müraciətlər: «Vətəndaşların müraciətləri haqqında» Qanuna görə vətəndaşlar müraciət etmək hüququnu necə həyata keçirirlər? → D) Sərbəst və könüllü (m. 1.2)"
+ },
+ {
+  "n": 19,
+  "date": "2026-12-30",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Prezident: Konstitusiyaya görə əsas səlahiyyətlər və andiçmə"
+ },
+ {
+  "n": 20,
+  "date": "2026-12-30",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Vətəndaş müraciətləri: növləri və baxılma müddətləri"
+ },
+ {
+  "n": 21,
+  "date": "2026-12-31",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Bayram",
+  "idea": "31 dekabr — Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il təbriki"
+ },
+ {
+  "n": 22,
+  "date": "2026-12-31",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İnformasiya sorğusu: 7 iş günü, uzadılma və imtina halları"
+ },
+ {
+  "n": 23,
+  "date": "2027-01-01",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "İnformasiya əldə etmək: Azərbaycan Respublikasında informasiyanın əldə olunması necədir? → C) Azaddır (Maddə 2.1)"
+ },
+ {
+  "n": 24,
+  "date": "2027-01-01",
+  "time": "18:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Generallıq yolu: General-mayor üçün 14, Ordu generalı üçün 45 gün ardıcıllıq"
+ },
+ {
+  "n": 25,
+  "date": "2027-01-02",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət sirri: məxfilik dərəcələri və buraxılış"
+ },
+ {
+  "n": 26,
+  "date": "2027-01-02",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət sirri: “Dövlət sirri təşkil edən məlumatların daşıyıcıları” nəyi ifadə edir? → B) Məlumatların əks olunduğu maddi obyektləri (Maddə 1)"
+ },
+ {
+  "n": 27,
+  "date": "2027-01-03",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Nazirlər Kabineti: kimə tabedir, necə formalaşır"
+ },
+ {
+  "n": 28,
+  "date": "2027-01-03",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Normativ hüquqi aktların iyerarxiyası: Konstitusiyadan təlimata"
+ },
+ {
+  "n": 29,
+  "date": "2027-01-04",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Normativ hüquqi aktlar: Normativ hüquqi aktın geriyə qüvvəsi hansı hüquqi sənədlə tənzimlənir? → A) AR Konstitusiyası (Maddə 87.1)"
+ },
+ {
+  "n": 30,
+  "date": "2027-01-04",
+  "time": "18:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Paqondakı ulduzlar: səhvdə ulduz itir, təkrarla geri qazanılır"
+ },
+ {
+  "n": 31,
+  "date": "2027-01-05",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət dili: harada mütləq Azərbaycan dili işlənir"
+ },
+ {
+  "n": 32,
+  "date": "2027-01-05",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət dili: Ali və orta peşə-ixtisas təhsili müəssisələrinə qəbul prosesində dil tələbi necə müəyyən edilmişdir? → B) Qəbul zamanı Azərbaycan dili fənnindən imtahan verilməsi məcburidir. (Maddə 5)"
+ },
+ {
+  "n": 33,
+  "date": "2027-01-06",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Ali Məhkəmə: məhkəmə sistemində yeri, ali kateqoriya dövlət orqanı"
+ },
+ {
+  "n": 34,
+  "date": "2027-01-06",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İnzibati icraat: 30 gün, uzadılma, ən çoxu 90 gün"
+ },
+ {
+  "n": 35,
+  "date": "2027-01-07",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "İnzibati icraat: İnzibati orqan ərizənin qeydiyyatından ən geci nə qədər müddətdə qərar qəbul etməlidir (ümumi qayda)? → D) 30 gün (m. 52.1)"
+ },
+ {
+  "n": 36,
+  "date": "2027-01-07",
+  "time": "18:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "«Dəmir iradə» medalı: 7, 30 və 100 gün ardıcıl məşq"
+ },
+ {
+  "n": 37,
+  "date": "2027-01-08",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İnzibati şikayət: hara, nə vaxt, necə"
+ },
+ {
+  "n": 38,
+  "date": "2027-01-08",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Ombudsman: Müvəkkilin namizədliyini Milli Məclisə kim təqdim edir? → C) AR Prezidenti (Maddə 2)"
+ },
+ {
+  "n": 39,
+  "date": "2027-01-09",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Prokurorluq: vahid mərkəzləşdirilmiş orqan, Baş prokurorun təyini"
+ },
+ {
+  "n": 40,
+  "date": "2027-01-09",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Ombudsmana müraciət: kim, hansı müddətdə, necə"
+ },
+ {
+  "n": 41,
+  "date": "2027-01-10",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Məhkəmələr və hakimlər: \"Məhkəmələr və hakimlər haqqında Azərbaycan Respublikasının Qanunu\"na əsasən məhkəmələrdə işlərə hansı qayda üzrə baxılır? → D) Birinci instansiya, apellyasiya kassasiya instansiyaları üzrə (Maddə 4)"
+ },
+ {
+  "n": 42,
+  "date": "2027-01-10",
+  "time": "18:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "«Diqqətli göz»: sualda səhv tap, bildir, nişan qazan"
+ },
+ {
+  "n": 43,
+  "date": "2027-01-11",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Məhkəmə sistemi: birinci instansiya, apellyasiya, kassasiya"
+ },
+ {
+  "n": 44,
+  "date": "2027-01-11",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Elektron imza: Dövlət hakimiyyəti və yerli özünüidarəetmə orqanları tərəfindən elektron imzadan istifadə qaydası kim tərəfindən müəyyənləşdirilir? → A) Müvafiq icra hakimiyyəti orqanı tərəfindən (Maddə 6)"
+ },
+ {
+  "n": 45,
+  "date": "2027-01-12",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Hesablama Palatası: dövlət büdcəsinə nəzarət"
+ },
+ {
+  "n": 46,
+  "date": "2027-01-12",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Hakim kim ola bilər: tələblər və məhdudiyyətlər"
+ },
+ {
+  "n": 47,
+  "date": "2027-01-13",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Mülki Məcəllə: Emansipasiya qaydasında tam fəaliyyət qabiliyyətli sayılmış yetkinlik yaşına çatmayanın vurduğu ziyan üçün kim məsuliyyət daşıyır? → C) Yetkinlik yaşına çatmayan şəxsin özü. (Maddə 28)"
+ },
+ {
+  "n": 48,
+  "date": "2027-01-13",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Mərkəzi Bank: Konstitusiyaya görə statusu"
+ },
+ {
+  "n": 49,
+  "date": "2027-01-14",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Elektron imza və elektron sənəd: hüquqi qüvvəsi"
+ },
+ {
+  "n": 50,
+  "date": "2027-01-14",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Əmək Məcəlləsi: Maddə 190-a əsasən, intizam tənbehi verildiyi gündən nə qədər müddət sonra qüvvədən düşmüş hesab olunur? → B) 6 ay (Maddə 190)"
+ },
+ {
+  "n": 51,
+  "date": "2027-01-15",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Yarışlar və sertifikat: ilk üçlüyə düş, yoxlanıla bilən sertifikat al"
+ },
+ {
+  "n": 52,
+  "date": "2027-01-15",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət satınalmaları: satınalma üsulları"
+ },
+ {
+  "n": 53,
+  "date": "2027-01-16",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Kargüzarlıq: Strukturdan, habelə sənəd dövriyyəsinin həcmindən asılı olaraq, kargüzarlıq sistemi hansı formada ola bilər? → B) mərkəzləşdirilmiş, mərkəzləşdirilməmiş (bənd 5)"
+ },
+ {
+  "n": 54,
+  "date": "2027-01-16",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Bələdiyyələr: yerli özünüidarəetmə nədir, dövlət orqanından fərqi"
+ },
+ {
+  "n": 55,
+  "date": "2027-01-17",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Büdcə sistemi: büdcə ili və büdcə prosesi"
+ },
+ {
+  "n": 56,
+  "date": "2027-01-17",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət rəmzləri: Dövlət Himninin mətninin və musiqisinin (partiturasının) harada dərc edilməsi qanunla müəyyən edilmişdir? → B) Əlifba kitabının birinci səhifəsində (Maddə 7)"
+ },
+ {
+  "n": 57,
+  "date": "2027-01-18",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Sınaq imtahanı: real formatda, vaxtla, keçid balı ilə"
+ },
+ {
+  "n": 58,
+  "date": "2027-01-18",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Mülki Məcəllə: hüquq və fəaliyyət qabiliyyəti, emansipasiya"
+ },
+ {
+  "n": 59,
+  "date": "2027-01-19",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Konstitusiya: Azərbaycan Respublikasının Konstitusiyasında hansı adda bölmə yoxdur? → C) qanunvericilik hakimiyyəti (Konstitusiyanın quruluşu)"
+ },
+ {
+  "n": 60,
+  "date": "2027-01-19",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Naxçıvan MR Ali Məclisi: statusu və dövlət orqanı kateqoriyası"
+ },
+ {
+  "n": 61,
+  "date": "2027-01-20",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Anma",
+  "idea": "20 Yanvar — Ümumxalq Hüzn Günü (sakit anma paylaşımı, reklamsız)"
+ },
+ {
+  "n": 62,
+  "date": "2027-01-20",
+  "time": "18:00",
+  "col": 0,
+  "kind": "—",
+  "idea": "Paylaşım yoxdur (Hüzn Günü)"
+ },
+ {
+  "n": 63,
+  "date": "2027-01-21",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Əmək Məcəlləsi: əmək müqaviləsinə xitam əsasları"
+ },
+ {
+  "n": 64,
+  "date": "2027-01-21",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət qulluğu: Azərbaycan Respublikasının Ali Məhkəməsi neçənci kateqoriya dövlət orqanıdır? → B) Ali kateqoriya dövlət orqanı. (Maddə 16)"
+ },
+ {
+  "n": 65,
+  "date": "2027-01-22",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Gündəlik təkrar: unutmağa qoymayan sistem (1, 3, 7... gün sonra)"
+ },
+ {
+  "n": 66,
+  "date": "2027-01-22",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Əmək Məcəlləsi: intizam tənbehləri və 6 aylıq müddət"
+ },
+ {
+  "n": 67,
+  "date": "2027-01-23",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Etik davranış: Dövlət qulluqçusunun etik davranış qaydalarının pozulması nəticələrini aradan qaldırmaq borcu hansı maddədə təsbit olunub? → C) İctimai etimad (Maddə 7 — «İctimai etimad». Maddə 7.2)"
+ },
+ {
+  "n": 68,
+  "date": "2027-01-23",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Korrupsiyaya qarşı mübarizə üzrə Komissiya: vəzifələri, maliyyə məlumatları"
+ },
+ {
+  "n": 69,
+  "date": "2027-01-24",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Kargüzarlıq: sənədin rekvizitləri və qriflər"
+ },
+ {
+  "n": 70,
+  "date": "2027-01-24",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Korrupsiya: Korrupsiya barədə məlumat verən şəxsin kimliyi hansı halda açıqlanır? → D) Onun yazılı razılığı olduqda (m. 11-2.1)"
+ },
+ {
+  "n": 71,
+  "date": "2027-01-25",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Rəqəm məşqi: qanundakı müddət və rəqəmləri əzbərləmədən yadda saxla"
+ },
+ {
+  "n": 72,
+  "date": "2027-01-25",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Dövlət rəmzləri: bayraq, gerb, himn — qanunda nə yazılıb"
+ },
+ {
+  "n": 73,
+  "date": "2027-01-26",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Məlumat azadlığı: Kimlərin məlumat əldə etmək üçün müraciət etmək hüququ vardır? → A) hər kəsin (Maddə 2)"
+ },
+ {
+  "n": 74,
+  "date": "2027-01-26",
+  "time": "18:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Apellyasiya Şurası: inzibati orqanlar arasındakı mübahisələri həll edir"
+ },
+ {
+  "n": 75,
+  "date": "2027-01-27",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İmtahanda ən çox səhv salınan 10 rəqəm və müddət"
+ },
+ {
+  "n": 76,
+  "date": "2027-01-27",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Müraciətlər: Qanuna görə pozulmuş hüquq və azadlıqların bərpası və müdafiəsi ilə bağlı tələbləri nəzərdə tutan müraciət necə adlanır? → C) Şikayət (m. 3.0.5)"
+ },
+ {
+  "n": 77,
+  "date": "2027-01-28",
+  "time": "12:00",
+  "col": 1,
+  "kind": "Qurum",
+  "idea": "Mərkəzi Seçki Komissiyası: statusu və vəzifələri"
+ },
+ {
+  "n": 78,
+  "date": "2027-01-28",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İmtahanda ən çox düşən mövzular"
+ },
+ {
+  "n": 79,
+  "date": "2027-01-29",
+  "time": "12:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "İnformasiya əldə etmək: İnformasiya əldə etmək azadlığı kimə aiddir? → C) Hər kəsə (Maddə 2)"
+ },
+ {
+  "n": 80,
+  "date": "2027-01-29",
+  "time": "18:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Reytinq: həftəlik və aylıq lider cədvəli, öz yerini gör"
+ },
+ {
+  "n": 81,
+  "date": "2027-01-30",
+  "time": "12:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "Konstitusiya: əsas hüquq və azadlıqlar"
+ },
+ {
+  "n": 82,
+  "date": "2027-01-30",
+  "time": "18:00",
+  "col": 3,
+  "kind": "Sual",
+  "idea": "Dövlət sirri: Dövlət sirri haqqında qanunvericilik nəyə əsaslanır? → A) Azərbaycan Respublikasının Konstitusiyası və bu Qanuna (Maddə 2)"
+ },
+ {
+  "n": 83,
+  "date": "2027-01-31",
+  "time": "12:00",
+  "col": 1,
+  "kind": "QanunHub",
+  "idea": "Yanvarın yekunu: ən yüksək rütbələr, ən uzun ardıcıllıq (adlar olmadan statistika)"
+ },
+ {
+  "n": 84,
+  "date": "2027-01-31",
+  "time": "18:00",
+  "col": 2,
+  "kind": "Karusel",
+  "idea": "İmtahana hazırlıq planı: 30 gündə qanunvericilik bölməsi"
+ }
+]
