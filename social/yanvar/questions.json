@@ -1,0 +1,418 @@
+[
+ {
+  "id": "konstitusiya-0e3efc-5",
+  "topic": "Konstitusiya",
+  "stem": "Azərbaycan Respublikasının Konstitusiyası neçə bölmə, neçə fəsil və neçə maddədən ibarətdir?",
+  "options": [
+   "6 bölmə, 12 fəsil, 156 maddə",
+   "5 bölmə, 12 fəsil, 158 maddə",
+   "7 bölmə, 13 fəsil, 158 maddə",
+   "8 bölmə, 12 fəsil, 168 maddə"
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Konstitusiyanın quruluşu",
+  "explanation": "Konstitusiya 5 bölmədən, 12 fəsildən və 158 maddədən ibarətdir. Bölmələr: I. Ümumi müddəalar; II. Əsas hüquqlar, azadlıqlar və vəzifələr; III. Dövlət hakimiyyəti; IV. Yerli özünüidarəetmə; V. Hüquq və qanun. Sonuncu maddə 158-ci maddədir."
+ },
+ {
+  "id": "dovlet-qullugu-4122f4-16",
+  "topic": "Dövlət qulluğu",
+  "stem": "Naxçıvan Muxtar Respublikasının Ali Məclisi neçənci kateqoriya dövlət orqanıdır?",
+  "options": [
+   "Ali kateqoriya dövlət orqanı.",
+   "1-ci kateqoriya dövlət orqanı.",
+   "2-ci kateqoriya dövlət orqanı.",
+   "3-cü kateqoriya dövlət orqanı."
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 11",
+  "explanation": "Maddə 11.1.2.17: «1-ci kateqoriya dövlət orqanları aparatlarının rəhbərləri;»"
+ },
+ {
+  "id": "etik-b3cc18-12",
+  "topic": "Etik davranış",
+  "stem": "Maddə 13.1-ə əsasən, dövlət qulluqçusuna qanunsuz maddi və qeyri-maddi nemətlər təklif olunduqda onun ilkin addımı necə olmalıdır?",
+  "options": [
+   "Dərhal birbaşa rəhbərinə məlumat verməlidir.",
+   "Həmin nemətlərdən imtina etməlidir.",
+   "Nemətləri dövlət orqanına akt üzrə təhvil verməlidir.",
+   "Etik davranış üzrə müvəkkilə təqdimat verməlidir."
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 13",
+  "explanation": "Maddə 13.1: «Dövlət qulluqçusuna qanunsuz maddi və qeyri-maddi nemətlər, imtiyazlar və ya güzəştlər təklif olunduğu hallarda, dövlət qulluqçusu onlardan imtina etməlidir.»"
+ },
+ {
+  "id": "korrupsiya-004-f-f10d3cb0",
+  "topic": "Korrupsiya",
+  "stem": "Vəzifəli şəxs hansı məbləğdən yuxarı olan borcu barədə məlumat təqdim etməlidir?",
+  "options": [
+   "On min manatdan",
+   "Min yüz manatdan",
+   "Beş min manatdan",
+   "Beş min beş yüz manatdan"
+  ],
+  "answer": [
+   3
+  ],
+  "ref": "m. 5.1.5",
+  "explanation": "Qanun: «beş min beş yüz manatdan yuxarı olan borcu barədə»; digər öhdəliklər üçün hədd min yüz manatdır (5.1.6)."
+ },
+ {
+  "id": "melumat-azadligi-cc47c1-1-a033",
+  "topic": "Məlumat azadlığı",
+  "stem": "“Məlumat azadlığı haqqında” qanun konstitusiyanın hansı maddəsində əks olunmuşdur?",
+  "options": [
+   "21",
+   "57",
+   "50",
+   "51"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 1",
+  "explanation": "Maddə 1: «AR Konstitusiyasının 50-ci maddəsinə uyğun olaraq hər kəsin istədiyi məlumatı qanuni yolla: axtarmaq, əldə etmək, ötürmək, hazırlamaq yaymaq azadlığı vardır.»"
+ },
+ {
+  "id": "muraciet-001-f-425cf833",
+  "topic": "Müraciətlər",
+  "stem": "«Vətəndaşların müraciətləri haqqında» Qanuna görə vətəndaşlar müraciət etmək hüququnu necə həyata keçirirlər?",
+  "options": [
+   "Yalnız nümayəndə vasitəsilə",
+   "Yalnız yaşayış yeri üzrə orqana",
+   "Yalnız yazılı formada",
+   "Sərbəst və könüllü"
+  ],
+  "answer": [
+   3
+  ],
+  "ref": "m. 1.2",
+  "explanation": "Maddə 1.2: «Vətəndaşlar müraciət etmək hüququnu sərbəst və könüllü həyata keçirirlər.»"
+ },
+ {
+  "id": "informasiya-1fa27c-2",
+  "topic": "İnformasiya əldə etmək",
+  "stem": "Azərbaycan Respublikasında informasiyanın əldə olunması necədir?",
+  "options": [
+   "Məhdud",
+   "Qadağandır",
+   "Azaddır",
+   "Yalnız dövlət orqanları mümkündür"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 2.1",
+  "explanation": "Maddə 2.1: «Azərbaycan Respublikasında informasiyanın əldə olunması azaddır.»"
+ },
+ {
+  "id": "dovlet-sirri-481696-2",
+  "topic": "Dövlət sirri",
+  "stem": "“Dövlət sirri təşkil edən məlumatların daşıyıcıları” nəyi ifadə edir?",
+  "options": [
+   "Yalnız sənədləri",
+   "Məlumatların əks olunduğu maddi obyektləri",
+   "İnternet məlumat bazalarını",
+   "Arxiv materiallarını"
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 1",
+  "explanation": "Maddə 1.0.2: «dövlət sirri təşkil edən məlumatların daşıyıcıları - dövlət sirri təşkil edən məlumatların rəmzlər, obrazlar, siqnallar, texniki qərarlar və proseslər şəklində əks olunduğu maddi obyektlər, o cümlədən fiziki sahələrdir;»"
+ },
+ {
+  "id": "nha-47e4c5-26",
+  "topic": "Normativ hüquqi aktlar",
+  "stem": "Normativ hüquqi aktın geriyə qüvvəsi hansı hüquqi sənədlə tənzimlənir?",
+  "options": [
+   "AR Konstitusiyası",
+   "“Normativ hüquqi aktlar haqqında” AR Qanunu",
+   "AR Əmək Məcəlləsi",
+   "Heç biri"
+  ],
+  "answer": [
+   0
+  ],
+  "ref": "Maddə 87.1",
+  "explanation": "Maddə 87.1: «Normativ hüquqi aktın geriyə qüvvəsi AR Konstitusiyasının 149-cu maddəsinin VII hissəsi ilə tənzimlənir.»"
+ },
+ {
+  "id": "dovlet-dili-81ba57-12",
+  "topic": "Dövlət dili",
+  "stem": "Ali və orta peşə-ixtisas təhsili müəssisələrinə qəbul prosesində dil tələbi necə müəyyən edilmişdir?",
+  "options": [
+   "Namizədlər yalnız təhsil alacaqları dildən imtahan verməlidirlər.",
+   "Qəbul zamanı Azərbaycan dili fənnindən imtahan verilməsi məcburidir.",
+   "Yalnız dövlət dilində təhsil alacaq şəxslər imtahandan azaddırlar.",
+   "Xarici vətəndaşlar bu imtahandan mütləq qaydada azad edilirlər."
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 5",
+  "explanation": "Maddə 5.3: «AR-da ali və orta peşə-ixtisas təhsili müəssisələrinə qəbul zamanı Azərbaycan dili fənnindən imtahan verilməlidir.»"
+ },
+ {
+  "id": "inzibati-icraat-027-f-2f60e4e7",
+  "topic": "İnzibati icraat",
+  "stem": "İnzibati orqan ərizənin qeydiyyatından ən geci nə qədər müddətdə qərar qəbul etməlidir (ümumi qayda)?",
+  "options": [
+   "90 gün",
+   "60 gün",
+   "15 gün",
+   "30 gün"
+  ],
+  "answer": [
+   3
+  ],
+  "ref": "m. 52.1",
+  "explanation": "Maddə 52.1: «Səlahiyyətli inzibati orqanda ərizənin və ya müraciətin qeydiyyata alındığı vaxtdan ən geci 30 gün müddətində həmin inzibati orqan inzibati aktın qəbul edilməsi və ya onun qəbul edilməsindən imtina olunması haqqında qərar qəbul edir.»"
+ },
+ {
+  "id": "ombudsman-37f090-7-a997",
+  "topic": "Ombudsman",
+  "stem": "Müvəkkilin namizədliyini Milli Məclisə kim təqdim edir?",
+  "options": [
+   "AR Baş naziri",
+   "AR Milli Məclisinin sədri",
+   "AR Prezidenti",
+   "AR Birinci Vitse Prezidenti"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 2",
+  "explanation": "Maddə 2.2: «Azərbaycan Respublikasının Milli Məclisi Müvəkkilin seçilməsi ilə bağlı qərarı qəbul etmədikdə, Azərbaycan Respublikasının Prezidenti 15 gün müddətində digər üç şəxsin namizədliyini Azərbaycan Respublikasının Milli Məclisinə təqdim edir.»"
+ },
+ {
+  "id": "mehkemeler-92e2c6-5",
+  "topic": "Məhkəmələr və hakimlər",
+  "stem": "\"Məhkəmələr və hakimlər haqqında Azərbaycan Respublikasının Qanunu\"na əsasən məhkəmələrdə işlərə hansı qayda üzrə baxılır?",
+  "options": [
+   "Apellyasiya şikayəti üzrə",
+   "Üç hakimdən ibarət tərkibdə",
+   "Kollegial",
+   "Birinci instansiya, apellyasiya kassasiya instansiyaları üzrə"
+  ],
+  "answer": [
+   3
+  ],
+  "ref": "Maddə 4",
+  "explanation": "Maddə 4: «Məhkəmələrdə işlərə birinci instansiya, apellyasiya və kassasiya instansiyaları üzrə baxılır.»"
+ },
+ {
+  "id": "elektron-imza-36e8ad-6",
+  "topic": "Elektron imza",
+  "stem": "Dövlət hakimiyyəti və yerli özünüidarəetmə orqanları tərəfindən elektron imzadan istifadə qaydası kim tərəfindən müəyyənləşdirilir?",
+  "options": [
+   "Müvafiq icra hakimiyyəti orqanı tərəfindən",
+   "İmza sahibi tərəfindən",
+   "Yerli özünüidarəetmə orqanı tərəfindən",
+   "Fiziki və ya hüquqi şəxs tərəfindən"
+  ],
+  "answer": [
+   0
+  ],
+  "ref": "Maddə 6",
+  "explanation": "Qanun: «Dövlət hakimiyyəti və yerli özünüidarəetmə orqanları tərəfindən elektron imzadan istifadə qaydası müvafiq icra hakimiyyəti orqanı (Nazirlər Kabineti) tərəfindən müəyyənləşdirilir.»"
+ },
+ {
+  "id": "mulki-20f211-4",
+  "topic": "Mülki Məcəllə",
+  "stem": "Emansipasiya qaydasında tam fəaliyyət qabiliyyətli sayılmış yetkinlik yaşına çatmayanın vurduğu ziyan üçün kim məsuliyyət daşıyır?",
+  "options": [
+   "Onun valideynləri və ya övladlığa götürənləri.",
+   "Qəyyumluq və himayəçilik orqanı.",
+   "Yetkinlik yaşına çatmayan şəxsin özü.",
+   "Onun himayəçisi və ya işəgötürəni."
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 28",
+  "explanation": "Maddə 28.5: «Valideynlər, övladlığa götürənlər və himayəçi tam fəaliyyət qabiliyyətli sayılmış yetkinlik yaşına çatmayanın öhdəlikləri üçün, o cümlədən onun ziyan vurması nəticəsində əmələ gəlmiş öhdəliklər üçün məsuliyyət daşımırlar.»"
+ },
+ {
+  "id": "emek-668017-14",
+  "topic": "Əmək Məcəlləsi",
+  "stem": "Maddə 190-a əsasən, intizam tənbehi verildiyi gündən nə qədər müddət sonra qüvvədən düşmüş hesab olunur?",
+  "options": [
+   "3 ay",
+   "6 ay",
+   "1 il",
+   "2 il"
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 190",
+  "explanation": "Maddə 190: «İntizam tənbehi verilən gündən altı ay müddətində qüvvədə olur.»"
+ },
+ {
+  "id": "karguzarliq-919e39-3",
+  "topic": "Kargüzarlıq",
+  "stem": "Strukturdan, habelə sənəd dövriyyəsinin həcmindən asılı olaraq, kargüzarlıq sistemi hansı formada ola bilər?",
+  "options": [
+   "xüsusi və adi",
+   "mərkəzləşdirilmiş, mərkəzləşdirilməmiş",
+   "ancaq mərkəzləşdirilmiş",
+   "mərkəzləşdirilmiş və ümumi"
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "bənd 5",
+  "explanation": "Qanun: «Strukturdan, habelə sənəd dövriyyəsinin həcmindən asılı olaraq, kargüzarlıq sistemi mərkəzləşdirilmiş və mərkəzləşdirilməmiş ola bilər.»"
+ },
+ {
+  "id": "remzler-9d4278-2",
+  "topic": "Dövlət rəmzləri",
+  "stem": "Dövlət Himninin mətninin və musiqisinin (partiturasının) harada dərc edilməsi qanunla müəyyən edilmişdir?",
+  "options": [
+   "Dərsliklərin son səhifəsində",
+   "Əlifba kitabının birinci səhifəsində",
+   "Respublika qəzetlərində",
+   "Konstitusiyanın xüsusi nəşrində"
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 7",
+  "explanation": "Maddə 7.6: «AR Dövlət Himninin mətni və musiqisi (partiturası) Əlifba kitabının birinci səhifəsində dərc edilir.»"
+ },
+ {
+  "id": "konstitusiya-0e3efc-6",
+  "topic": "Konstitusiya",
+  "stem": "Azərbaycan Respublikasının Konstitusiyasında hansı adda bölmə yoxdur?",
+  "options": [
+   "ümumi müddəalar",
+   "əsas hüquqlar, azadlıqlar və vəzifələr",
+   "qanunvericilik hakimiyyəti",
+   "yerli özünüidarəetmə"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Konstitusiyanın quruluşu",
+  "explanation": "«Qanunvericilik hakimiyyəti» bölmə deyil, fəsildir: III bölmənin («Dövlət hakimiyyəti») V fəsli. Konstitusiyanın 5 bölməsi: Ümumi müddəalar; Əsas hüquqlar, azadlıqlar və vəzifələr; Dövlət hakimiyyəti; Yerli özünüidarəetmə; Hüquq və qanun."
+ },
+ {
+  "id": "dovlet-qullugu-4122f4-17",
+  "topic": "Dövlət qulluğu",
+  "stem": "Azərbaycan Respublikasının Ali Məhkəməsi neçənci kateqoriya dövlət orqanıdır?",
+  "options": [
+   "1-ci kateqoriya dövlət orqanı.",
+   "Ali kateqoriya dövlət orqanı.",
+   "2-ci kateqoriya dövlət orqanı.",
+   "3-cü kateqoriya dövlət orqanı."
+  ],
+  "answer": [
+   1
+  ],
+  "ref": "Maddə 16",
+  "explanation": "Maddə 16.2.1: «inzibati vəzifələrin ali təsnifatı üzrə – həqiqi dövlət müşaviri, 1-ci dərəcə dövlət müşaviri və 2-ci dərəcə dövlət müşaviri;»"
+ },
+ {
+  "id": "etik-b3cc18-13",
+  "topic": "Etik davranış",
+  "stem": "Dövlət qulluqçusunun etik davranış qaydalarının pozulması nəticələrini aradan qaldırmaq borcu hansı maddədə təsbit olunub?",
+  "options": [
+   "Vicdanlı davranış",
+   "Peşəkarlıq və fərdi məsuliyyətin artırılması",
+   "İctimai etimad",
+   "Mədəni davranış"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 7 — «İctimai etimad». Maddə 7.2",
+  "explanation": "Maddə 7 — «İctimai etimad». Maddə 7.2: «Dövlət qulluqçusu etik davranış qaydalarının onun tərəfindən pozulması nəticələrini aradan qaldırmağa, o cümlədən ictimai etimadın bərpası üçün tədbirlər görməyə borcludur.»"
+ },
+ {
+  "id": "korrupsiya-012-f-07dfbd87",
+  "topic": "Korrupsiya",
+  "stem": "Korrupsiya barədə məlumat verən şəxsin kimliyi hansı halda açıqlanır?",
+  "options": [
+   "Hüquqpozma təsdiq edildikdə",
+   "Orqan rəhbərinin qərarı ilə",
+   "Araşdırma başa çatdıqda",
+   "Onun yazılı razılığı olduqda"
+  ],
+  "answer": [
+   3
+  ],
+  "ref": "m. 11-2.1",
+  "explanation": "Maddə 11-2.1: «Bu məlumat korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat verən şəxsin yazılı razılığı olduqda açıqlanır.»"
+ },
+ {
+  "id": "melumat-azadligi-cc47c1-3-d196",
+  "topic": "Məlumat azadlığı",
+  "stem": "Kimlərin məlumat əldə etmək üçün müraciət etmək hüququ vardır?",
+  "options": [
+   "hər kəsin",
+   "yalnız AR vətəndaşlarının",
+   "hüquqi şəxslərin",
+   "vəzifəli şəxslərin"
+  ],
+  "answer": [
+   0
+  ],
+  "ref": "Maddə 2",
+  "explanation": "Maddə 2: «Hər kəsin məlumat əldə etmək üçün müraciət etmək hüququ vardır.»"
+ },
+ {
+  "id": "muraciet-002-f-93976149",
+  "topic": "Müraciətlər",
+  "stem": "Qanuna görə pozulmuş hüquq və azadlıqların bərpası və müdafiəsi ilə bağlı tələbləri nəzərdə tutan müraciət necə adlanır?",
+  "options": [
+   "Ərizə",
+   "Təklif",
+   "Şikayət",
+   "Təkrar müraciət"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "m. 3.0.5",
+  "explanation": "Maddə 3.0.5: «şikayət – pozulmuş hüquq və azadlıqların bərpası və müdafiəsi ilə bağlı tələbləri nəzərdə tutan müraciət»"
+ },
+ {
+  "id": "informasiya-1fa27c-3",
+  "topic": "İnformasiya əldə etmək",
+  "stem": "İnformasiya əldə etmək azadlığı kimə aiddir?",
+  "options": [
+   "Yalnız dövlət qulluqçularına",
+   "Yalnız fiziki şəxslərə",
+   "Hər kəsə",
+   "Yalnız hüquqi şəxslərə"
+  ],
+  "answer": [
+   2
+  ],
+  "ref": "Maddə 2",
+  "explanation": "Maddə 2.1–2.2: «AR-da informasiyanın əldə olunması azaddır. Hər kəs özü birbaşa və ya nümayəndəsi vasitəsilə informasiya sahibinə müraciət etmək … hüququna malikdir.»"
+ },
+ {
+  "id": "dovlet-sirri-481696-4",
+  "topic": "Dövlət sirri",
+  "stem": "Dövlət sirri haqqında qanunvericilik nəyə əsaslanır?",
+  "options": [
+   "Azərbaycan Respublikasının Konstitusiyası və bu Qanuna",
+   "Prezident fərmanlarına",
+   "BMT qərarlarına",
+   "Regional sazişlərə"
+  ],
+  "answer": [
+   0
+  ],
+  "ref": "Maddə 2",
+  "explanation": "Maddə 2: «Dövlət sirri haqqında Azərbaycan Respublikasının qanunvericiliyi Azərbaycan Respublikasının Konstitusiyasından, bu Qanundan və Azərbaycan Respublikasının digər normativ hüquqi aktlarından ibarətdir.»"
+ }
+]

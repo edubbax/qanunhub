@@ -56,10 +56,10 @@ Bütün dizaynlarda yalnız «QanunHub» markası olacaq, sayt ünvanı yazılma
 | 49 | 14 yan (C.a) | 12:00 | 2 | Karusel | Elektron imza və elektron sənəd: hüquqi qüvvəsi |
 | 50 | 14 yan (C.a) | 18:00 | 3 | Sual | Əmək Məcəlləsi: Maddə 190-a əsasən, intizam tənbehi verildiyi gündən nə qədər müddət sonra qüvvədən düşmüş hesab olunur? → B) 6 ay (Maddə 190) |
 | 51 | 15 yan (C) | 12:00 | 1 | QanunHub | Yarışlar və sertifikat: ilk üçlüyə düş, yoxlanıla bilən sertifikat al |
-| 52 | 15 yan (C) | 18:00 | 2 | Karusel | Dövlət satınalmaları: satınalma üsulları |
+| 52 | 15 yan (C) | 18:00 | 2 | Karusel | Məlumat azadlığı: hər kəsin hüququ və əsas prinsiplər (satınalma mövzusunun bazada mətni yoxdur) |
 | 53 | 16 yan (Ş) | 12:00 | 3 | Sual | Kargüzarlıq: Strukturdan, habelə sənəd dövriyyəsinin həcmindən asılı olaraq, kargüzarlıq sistemi hansı formada ola bilər? → B) mərkəzləşdirilmiş, mərkəzləşdirilməmiş (bənd 5) |
 | 54 | 16 yan (Ş) | 18:00 | 1 | Qurum | Bələdiyyələr: yerli özünüidarəetmə nədir, dövlət orqanından fərqi |
-| 55 | 17 yan (B) | 12:00 | 2 | Karusel | Büdcə sistemi: büdcə ili və büdcə prosesi |
+| 55 | 17 yan (B) | 12:00 | 2 | Karusel | Dövlət qulluğu kimlərə şamil olunmur: qanunun tətbiq dairəsi (büdcə mövzusunun bazada mətni yoxdur) |
 | 56 | 17 yan (B) | 18:00 | 3 | Sual | Dövlət rəmzləri: Dövlət Himninin mətninin və musiqisinin (partiturasının) harada dərc edilməsi qanunla müəyyən edilmişdir? → B) Əlifba kitabının birinci səhifəsində (Maddə 7) |
 | 57 | 18 yan (B.e) | 12:00 | 1 | QanunHub | Sınaq imtahanı: real formatda, vaxtla, keçid balı ilə |
 | 58 | 18 yan (B.e) | 18:00 | 2 | Karusel | Mülki Məcəllə: hüquq və fəaliyyət qabiliyyəti, emansipasiya |
@@ -81,11 +81,11 @@ Bütün dizaynlarda yalnız «QanunHub» markası olacaq, sayt ünvanı yazılma
 | 74 | 26 yan (Ç.a) | 18:00 | 1 | Qurum | Apellyasiya Şurası: inzibati orqanlar arasındakı mübahisələri həll edir |
 | 75 | 27 yan (Ç) | 12:00 | 2 | Karusel | İmtahanda ən çox səhv salınan 10 rəqəm və müddət |
 | 76 | 27 yan (Ç) | 18:00 | 3 | Sual | Müraciətlər: Qanuna görə pozulmuş hüquq və azadlıqların bərpası və müdafiəsi ilə bağlı tələbləri nəzərdə tutan müraciət necə adlanır? → C) Şikayət (m. 3.0.5) |
-| 77 | 28 yan (C.a) | 12:00 | 1 | Qurum | Mərkəzi Seçki Komissiyası: statusu və vəzifələri |
+| 77 | 28 yan (C.a) | 12:00 | 1 | Qurum | Hakimləri kim təyin edir: KM, Ali Məhkəmə, apellyasiya məhkəmələri (MSK-nın bazada mətni yoxdur) |
 | 78 | 28 yan (C.a) | 18:00 | 2 | Karusel | İmtahanda ən çox düşən mövzular |
 | 79 | 29 yan (C) | 12:00 | 3 | Sual | İnformasiya əldə etmək: İnformasiya əldə etmək azadlığı kimə aiddir? → C) Hər kəsə (Maddə 2) |
 | 80 | 29 yan (C) | 18:00 | 1 | QanunHub | Reytinq: həftəlik və aylıq lider cədvəli, öz yerini gör |
 | 81 | 30 yan (Ş) | 12:00 | 2 | Karusel | Konstitusiya: əsas hüquq və azadlıqlar |
 | 82 | 30 yan (Ş) | 18:00 | 3 | Sual | Dövlət sirri: Dövlət sirri haqqında qanunvericilik nəyə əsaslanır? → A) Azərbaycan Respublikasının Konstitusiyası və bu Qanuna (Maddə 2) |
-| 83 | 31 yan (B) | 12:00 | 1 | QanunHub | Yanvarın yekunu: ən yüksək rütbələr, ən uzun ardıcıllıq (adlar olmadan statistika) |
+| 83 | 31 yan (B) | 12:00 | 1 | QanunHub | Yanvarın yekunu: bu ay qurumlar haqqında öyrənilən əsas rəqəmlər |
 | 84 | 31 yan (B) | 18:00 | 2 | Karusel | İmtahana hazırlıq planı: 30 gündə qanunvericilik bölməsi |
