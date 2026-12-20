@@ -5,11 +5,12 @@ Each post becomes a 1080x1920 silent slideshow video (posts/<folder>/*.jpg centr
 and schedule.csv / PAYLASIM-PLANI.md list date, time, file and caption for Instagram and TikTok.
 Run after render.py:  python3 social/yanvar/tiktok.py
 """
-import csv, glob, json, os, re, subprocess, sys, tempfile
+import csv, glob, json, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 POSTS = json.load(open(os.path.join(HERE, 'posts.json')))
 OUT = os.path.join(HERE, 'tiktok')
+REELS = os.path.join(HERE, 'reels')
 TT_TAGS = '#qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq'
 
 
@@ -38,6 +39,10 @@ def video(p):
         f.write(f"file '{imgs[-1]}'\n")
         lst = f.name
     vf = ('scale=1080:1350,pad=1080:1920:0:285:color=0x4a0e17,format=yuv420p')
+    if p['col'] == 3:  # the slide says "swipe"; in a video the answer simply follows
+        vf += (",drawbox=x=690:y=1505:w=330:h=75:color=0xf6eedb:t=fill:enable='lt(t,8)'"
+               ",drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='Cavab videonun sonunda':"
+               "fontsize=26:fontcolor=0x800020:x=1000-tw:y=1530:enable='lt(t,8)'")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst,
                     '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
                     '-vf', vf, '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
@@ -89,16 +94,21 @@ def main():
                     '**Instagram açıqlaması:**', '```', p['cap'] + '\n\n' + p['tags'], '```', '',
                     '**TikTok açıqlaması:**', '```', tiktok_caption(p), '```', '']
             continue
-        vid, secs = video(p) if '--no-video' not in sys.argv else (p['folder'] + '.mp4', 0)
+        vid, secs = video(p) if ('--no-video' not in sys.argv and ('--q-only' not in sys.argv or p['col'] == 3)) else (p['folder'] + '.mp4', 0)
         f = p['folder']
         ig_cap, tt_cap = p['cap'] + '\n\n' + p['tags'], tiktok_caption(p)
+        reel = p['col'] == 3  # explained questions go to Instagram as Reels: the answer is revealed at the end
+        if reel:
+            ig_cap = ig_cap.replace('Düzgün cavab və izah 2-ci slaydda 👉', 'Düzgün cavab və izah videonun sonunda ⏳').replace('#izahlısual', '#izahlısual #reels')
+            os.makedirs(REELS, exist_ok=True)
+            shutil.copyfile(os.path.join(OUT, vid), os.path.join(REELS, vid))
         (di, ti), (dt, tm) = ig[f], tt[f]
         rows.append(dict(no=k, title=p['title'], instagram_date=di, instagram_time=ti, tiktok_date=dt, tiktok_time=tm,
                          instagram_files=f'posts/{f}/ ({p["slides"]} şəkil)', tiktok_file=f'tiktok/{vid}',
                          instagram_caption=ig_cap, tiktok_caption=tt_cap))
         later_ig = later_tt = ''
         igmd += [f'## {k}. {az(di)} · {ti} — {p["title"]}{later_ig}',
-                 f'Şəkillər: `posts/{f}/` — {p["slides"]} ədəd' + (' (karusel: 1→sonuncu sıra ilə)' if p['slides'] > 1 else ''), '',
+                 (f'🎬 **Reels:** `reels/{vid}`' if reel else f'Şəkillər: `posts/{f}/` — {p["slides"]} ədəd' + (' (karusel: 1→sonuncu sıra ilə)' if p['slides'] > 1 else '')), '',
                  '```', ig_cap, '```', '']
         ttmd += [f'## {k}. {az(dt)} · {tm} — {p["title"]}{later_tt}', f'Video: `tiktok/{vid}`' + (f' — {secs:g} san.' if secs else ''), '',
                  '```', tt_cap, '```', '']
@@ -114,7 +124,9 @@ def main():
               'Bayram təbriki (31.12) və anma paylaşımı (20.01) bu plana daxil deyil — onlar həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md).\n')
     open(os.path.join(HERE, 'INSTAGRAM-PLAN.md'), 'w').write(
         f'# Instagram planı · {az(START.isoformat())} – {az(end_ig)} (30 gün, 81 paylaşım)\n\n{common}'
-        'Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.\n\n'
+        'Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.\n'
+        f'Format: 26 izahlı sual — **Reels** (`reels/`, 9:16 video), qalanları şəkil və karusel (`posts/`).\n'
+        'Reels planlama: Meta Business Suite → Planner → Create reel → videonu seç → açıqlama → Schedule. Örtük (cover) kimi ilk kadrı (sual) saxla.\n\n'
         'Planlama: Meta Business Suite → Planner → Create post → Instagram → şəkilləri sıra ilə əlavə et → açıqlamanı yapışdır → Schedule.\n\n'
         f'Günlər üzrə say: {daytable(ig)}\n\n---\n\n' + '\n'.join(igmd))
     open(os.path.join(HERE, 'TIKTOK-PLAN.md'), 'w').write(

@@ -3,6 +3,8 @@
 Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxlayın.
 Bayram təbriki (31.12) və anma paylaşımı (20.01) bu plana daxil deyil — onlar həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md).
 Gündə 2–3 paylaşım: 12:00, 18:00 və (3 paylaşım olan günlərdə) 21:00.
+Format: 26 izahlı sual — **Reels** (`reels/`, 9:16 video), qalanları şəkil və karusel (`posts/`).
+Reels planlama: Meta Business Suite → Planner → Create reel → videonu seç → açıqlama → Schedule. Örtük (cover) kimi ilk kadrı (sual) saxla.
 
 Planlama: Meta Business Suite → Planner → Create post → Instagram → şəkilləri sıra ilə əlavə et → açıqlamanı yapışdır → Schedule.
 
@@ -52,7 +54,7 @@ Karusel sürüşdür 👉 Yadda saxla 📌
 ```
 
 ## 3. 21.12.2026 · 21:00 — Sual: Konstitusiya
-Şəkillər: `posts/03_sual-konstitusiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/03_sual-konstitusiya.mp4`
 
 ```
 📚 Konstitusiya
@@ -65,13 +67,13 @@ C) 7 bölmə, 13 fəsil, 158 maddə
 D) 8 bölmə, 12 fəsil, 168 maddə
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 4. 22.12.2026 · 12:00 — Milli Məclis
@@ -117,7 +119,7 @@ Saxla 📌
 ```
 
 ## 6. 23.12.2026 · 12:00 — Sual: Dövlət qulluğu
-Şəkillər: `posts/06_sual-dovlet-qullugu/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/06_sual-dovlet-qullugu.mp4`
 
 ```
 📚 Dövlət qulluğu
@@ -130,13 +132,13 @@ C) 2-ci kateqoriya dövlət orqanı.
 D) 3-cü kateqoriya dövlət orqanı.
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 7. 23.12.2026 · 18:00 — Gizirdən Ordu generalına
@@ -176,7 +178,7 @@ Paqondakı ulduzlar sənin hazırlığını göstərir. Sən hansı rütbədəs�
 ```
 
 ## 9. 24.12.2026 · 12:00 — Sual: Etik davranış
-Şəkillər: `posts/09_sual-etik-davranis/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/09_sual-etik-davranis.mp4`
 
 ```
 📚 Etik davranış
@@ -189,13 +191,13 @@ C) Nemətləri dövlət orqanına akt üzrə təhvil verməlidir.
 D) Etik davranış üzrə müvəkkilə təqdimat verməlidir.
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 10. 24.12.2026 · 18:00 — Konstitusiya Məhkəməsi
@@ -237,7 +239,7 @@ Karuseli sürüşdür 👉
 ```
 
 ## 12. 25.12.2026 · 12:00 — Sual: Korrupsiya
-Şəkillər: `posts/12_sual-korrupsiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/12_sual-korrupsiya.mp4`
 
 ```
 📚 Korrupsiya
@@ -250,13 +252,13 @@ C) Beş min manatdan
 D) Beş min beş yüz manatdan
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 13. 25.12.2026 · 18:00 — Xal + ardıcıllıq = rütbə
@@ -296,7 +298,7 @@ Məsuliyyət 4 növdür: intizam, mülki-hüquqi, inzibati, cinayət (Maddə 10)
 ```
 
 ## 15. 26.12.2026 · 12:00 — Sual: Məlumat azadlığı
-Şəkillər: `posts/15_sual-melumat-azadligi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/15_sual-melumat-azadligi.mp4`
 
 ```
 📚 Məlumat azadlığı
@@ -309,13 +311,13 @@ C) 50
 D) 51
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 16. 26.12.2026 · 18:00 — Ombudsman
@@ -360,7 +362,7 @@ Rəqəmləri qarışdırma: 5 500 və 1 100 📌
 ```
 
 ## 18. 27.12.2026 · 18:00 — Sual: Müraciətlər
-Şəkillər: `posts/18_sual-muracietler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/18_sual-muracietler.mp4`
 
 ```
 📚 Müraciətlər
@@ -373,13 +375,13 @@ C) Yalnız yazılı formada
 D) Sərbəst və könüllü
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 19. 27.12.2026 · 21:00 — Prezident
@@ -441,7 +443,7 @@ Baxılma müddəti (Maddə 10):
 ```
 
 ## 23. 28.12.2026 · 21:00 — Sual: İnformasiya əldə etmək
-Şəkillər: `posts/23_sual-informasiya-elde-etmek/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/23_sual-informasiya-elde-etmek.mp4`
 
 ```
 📚 İnformasiya əldə etmək
@@ -454,13 +456,13 @@ C) Azaddır
 D) Yalnız dövlət orqanları mümkündür
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 24. 29.12.2026 · 12:00 — General olmaq üçün bal azdır
@@ -504,7 +506,7 @@ Tələ variantlar: «çox məxfi», «gizli» — qanunda belə dərəcə yoxdur
 ```
 
 ## 26. 30.12.2026 · 12:00 — Sual: Dövlət sirri
-Şəkillər: `posts/26_sual-dovlet-sirri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/26_sual-dovlet-sirri.mp4`
 
 ```
 📚 Dövlət sirri
@@ -517,13 +519,13 @@ C) İnternet məlumat bazalarını
 D) Arxiv materiallarını
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 27. 30.12.2026 · 18:00 — Nazirlər Kabineti
@@ -566,7 +568,7 @@ Sıranı əzbərlə, imtahanda mütləq düşür 📌
 ```
 
 ## 29. 31.12.2026 · 12:00 — Sual: Normativ hüquqi aktlar
-Şəkillər: `posts/29_sual-normativ-huquqi-aktlar/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/29_sual-normativ-huquqi-aktlar.mp4`
 
 ```
 📚 Normativ hüquqi aktlar
@@ -579,13 +581,13 @@ C) AR Əmək Məcəlləsi
 D) Heç biri
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 30. 31.12.2026 · 18:00 — Ulduzlar rütbəni göstərir
@@ -624,7 +626,7 @@ QanunHub-da paqonun profilində görünür. Növbəti ulduz sənindir 💪
 ```
 
 ## 32. 01.01.2027 · 12:00 — Sual: Dövlət dili
-Şəkillər: `posts/32_sual-dovlet-dili/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/32_sual-dovlet-dili.mp4`
 
 ```
 📚 Dövlət dili
@@ -637,13 +639,13 @@ C) Yalnız dövlət dilində təhsil alacaq şəxslər imtahandan azaddırlar.
 D) Xarici vətəndaşlar bu imtahandan mütləq qaydada azad edilirlər.
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 33. 01.01.2027 · 18:00 — Ali Məhkəmə
@@ -685,7 +687,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 35. 02.01.2027 · 18:00 — Sual: İnzibati icraat
-Şəkillər: `posts/35_sual-inzibati-icraat/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/35_sual-inzibati-icraat.mp4`
 
 ```
 📚 İnzibati icraat
@@ -698,13 +700,13 @@ C) 15 gün
 D) 30 gün
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 36. 02.01.2027 · 21:00 — «Dəmir iradə»
@@ -748,7 +750,7 @@ Sənin indiki seriyan neçə gündür? Şərhdə yaz 👇
 ```
 
 ## 38. 03.01.2027 · 18:00 — Sual: Ombudsman
-Şəkillər: `posts/38_sual-ombudsman/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/38_sual-ombudsman.mp4`
 
 ```
 📚 Ombudsman
@@ -761,13 +763,13 @@ C) AR Prezidenti
 D) AR Birinci Vitse Prezidenti
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 39. 03.01.2027 · 21:00 — Prokurorluq
@@ -804,7 +806,7 @@ Ombudsman: 7 il müddətinə, 83 səslə seçilir, ən çoxu 2 dəfə.
 ```
 
 ## 41. 04.01.2027 · 18:00 — Sual: Məhkəmələr və hakimlər
-Şəkillər: `posts/41_sual-mehkemeler-ve-hakimler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/41_sual-mehkemeler-ve-hakimler.mp4`
 
 ```
 📚 Məhkəmələr və hakimlər
@@ -817,13 +819,13 @@ C) Kollegial
 D) Birinci instansiya, apellyasiya kassasiya instansiyaları üzrə
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 42. 05.01.2027 · 12:00 — «Diqqətli göz»
@@ -866,7 +868,7 @@ Prinsiplər: bərabərlik (M.7), hakimlərin müstəqilliyi (M.8), təqsirsizlik
 ```
 
 ## 44. 05.01.2027 · 21:00 — Sual: Elektron imza
-Şəkillər: `posts/44_sual-elektron-imza/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/44_sual-elektron-imza.mp4`
 
 ```
 📚 Elektron imza
@@ -879,13 +881,13 @@ C) Yerli özünüidarəetmə orqanı tərəfindən
 D) Fiziki və ya hüquqi şəxs tərəfindən
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 45. 06.01.2027 · 12:00 — Hesablama Palatası
@@ -923,7 +925,7 @@ Tələ sual: «Hesablama Palatasını Prezident yaradır» — YANLIŞDIR ❌
 ```
 
 ## 47. 06.01.2027 · 21:00 — Sual: Mülki Məcəllə
-Şəkillər: `posts/47_sual-mulki-mecelle/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/47_sual-mulki-mecelle.mp4`
 
 ```
 📚 Mülki Məcəllə
@@ -936,13 +938,13 @@ C) Yetkinlik yaşına çatmayan şəxsin özü.
 D) Onun himayəçisi və ya işəgötürəni.
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 48. 07.01.2027 · 12:00 — Mərkəzi Bank
@@ -979,7 +981,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 50. 07.01.2027 · 21:00 — Sual: Əmək Məcəlləsi
-Şəkillər: `posts/50_sual-emek-mecellesi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/50_sual-emek-mecellesi.mp4`
 
 ```
 📚 Əmək Məcəlləsi
@@ -992,13 +994,13 @@ C) 1 il
 D) 2 il
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 51. 08.01.2027 · 12:00 — Eyni suallar. Bir lövhə.
@@ -1039,7 +1041,7 @@ Subyektlər: fiziki və hüquqi şəxslər (Maddə 4).
 ```
 
 ## 53. 09.01.2027 · 12:00 — Sual: Kargüzarlıq
-Şəkillər: `posts/53_sual-karguzarliq/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/53_sual-karguzarliq.mp4`
 
 ```
 📚 Kargüzarlıq
@@ -1052,13 +1054,13 @@ C) ancaq mərkəzləşdirilmiş
 D) mərkəzləşdirilmiş və ümumi
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 54. 09.01.2027 · 18:00 — Bələdiyyələr
@@ -1097,7 +1099,7 @@ Başqa hal nəzərdə tutulmayıbsa (Maddə 2.2):
 ```
 
 ## 56. 10.01.2027 · 12:00 — Sual: Dövlət rəmzləri
-Şəkillər: `posts/56_sual-dovlet-remzleri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/56_sual-dovlet-remzleri.mp4`
 
 ```
 📚 Dövlət rəmzləri
@@ -1110,13 +1112,13 @@ C) Respublika qəzetlərində
 D) Konstitusiyanın xüsusi nəşrində
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 57. 10.01.2027 · 18:00 — İmtahan gününü əvvəlcədən yaşa
@@ -1154,7 +1156,7 @@ Sınaqdan keçdikcə «Sınaq qəhrəmanı», 90%-dən yuxarı nəticələr üç
 ```
 
 ## 59. 11.01.2027 · 12:00 — Sual: Konstitusiya
-Şəkillər: `posts/59_sual-konstitusiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/59_sual-konstitusiya.mp4`
 
 ```
 📚 Konstitusiya
@@ -1167,13 +1169,13 @@ C) qanunvericilik hakimiyyəti
 D) yerli özünüidarəetmə
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 60. 11.01.2027 · 18:00 — Naxçıvan MR Ali Məclisi
@@ -1213,7 +1215,7 @@ e) müqavilədə müəyyən edilmiş hallar
 ```
 
 ## 63. 12.01.2027 · 18:00 — Sual: Dövlət qulluğu
-Şəkillər: `posts/63_sual-dovlet-qullugu/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/63_sual-dovlet-qullugu.mp4`
 
 ```
 📚 Dövlət qulluğu
@@ -1226,13 +1228,13 @@ C) 2-ci kateqoriya dövlət orqanı.
 D) 3-cü kateqoriya dövlət orqanı.
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 64. 12.01.2027 · 21:00 — Unutmağa qoymayan sistem
@@ -1271,7 +1273,7 @@ Xəbərdarlıq tənbeh sayılmır. Tənbeh 6 ay qüvvədə olur və vaxtından �
 ```
 
 ## 66. 13.01.2027 · 18:00 — Sual: Etik davranış
-Şəkillər: `posts/66_sual-etik-davranis/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/66_sual-etik-davranis.mp4`
 
 ```
 📚 Etik davranış
@@ -1284,13 +1286,13 @@ C) İctimai etimad
 D) Mədəni davranış
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 67. 13.01.2027 · 21:00 — Korrupsiyaya qarşı mübarizə üzrə Komissiya
@@ -1331,7 +1333,7 @@ Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 ```
 
 ## 69. 14.01.2027 · 18:00 — Sual: Korrupsiya
-Şəkillər: `posts/69_sual-korrupsiya/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/69_sual-korrupsiya.mp4`
 
 ```
 📚 Korrupsiya
@@ -1344,13 +1346,13 @@ C) Araşdırma başa çatdıqda
 D) Onun yazılı razılığı olduqda
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 70. 14.01.2027 · 21:00 — «14 gün», «83 səs», «24 saat»
@@ -1390,7 +1392,7 @@ Bayraq: bərabər enli 3 üfüqi zolaq — mavi, qırmızı, yaşıl; qırmızı
 ```
 
 ## 72. 15.01.2027 · 18:00 — Sual: Məlumat azadlığı
-Şəkillər: `posts/72_sual-melumat-azadligi/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/72_sual-melumat-azadligi.mp4`
 
 ```
 📚 Məlumat azadlığı
@@ -1403,13 +1405,13 @@ C) hüquqi şəxslərin
 D) vəzifəli şəxslərin
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 73. 16.01.2027 · 12:00 — Apellyasiya Şurası
@@ -1454,7 +1456,7 @@ Neçəsini bilirdin? 👇
 ```
 
 ## 75. 16.01.2027 · 21:00 — Sual: Müraciətlər
-Şəkillər: `posts/75_sual-muracietler/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/75_sual-muracietler.mp4`
 
 ```
 📚 Müraciətlər
@@ -1467,13 +1469,13 @@ C) Şikayət
 D) Təkrar müraciət
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 76. 17.01.2027 · 12:00 — Hakimləri kim təyin edir?
@@ -1514,7 +1516,7 @@ Sualların təxminən üçdə biri Konstitusiyadandır. Hazırlığa ondan başl
 ```
 
 ## 78. 17.01.2027 · 21:00 — Sual: İnformasiya əldə etmək
-Şəkillər: `posts/78_sual-informasiya-elde-etmek/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/78_sual-informasiya-elde-etmek.mp4`
 
 ```
 📚 İnformasiya əldə etmək
@@ -1527,13 +1529,13 @@ C) Hər kəsə
 D) Yalnız hüquqi şəxslərə
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 79. 18.01.2027 · 12:00 — Öz yerini gör
@@ -1576,7 +1578,7 @@ Maddə nömrəsi ilə hüququ birlikdə yadda saxla 📌
 ```
 
 ## 81. 19.01.2027 · 12:00 — Sual: Dövlət sirri
-Şəkillər: `posts/81_sual-dovlet-sirri/` — 2 ədəd (karusel: 1→sonuncu sıra ilə)
+🎬 **Reels:** `reels/81_sual-dovlet-sirri.mp4`
 
 ```
 📚 Dövlət sirri
@@ -1589,13 +1591,13 @@ C) BMT qərarlarına
 D) Regional sazişlərə
 
 Cavabını şərhdə yaz 👇
-Düzgün cavab və izah 2-ci slaydda 👉
+Düzgün cavab və izah videonun sonunda ⏳
 
 Belə izahlı suallarla hər gün məşq et — QanunHub-da.
 
 🔗 Link bioda
 
-#izahlısual #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
+#izahlısual #reels #test #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq
 ```
 
 ## 82. 19.01.2027 · 18:00 — Qurumlar: 6 əsas rəqəm

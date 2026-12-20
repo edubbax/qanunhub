@@ -52,7 +52,7 @@ Karusel sürüşdür 👉 Yadda saxla 📌
 ```
 
 ## 3. 21.12.2026 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/03_sual-konstitusiya.mp4`
+Video: `tiktok/03_sual-konstitusiya.mp4` — 17 san.
 
 ```
 📚 Konstitusiya
@@ -117,7 +117,7 @@ Saxla 📌
 ```
 
 ## 6. 21.12.2026 · 18:00 — Sual: Dövlət qulluğu
-Video: `tiktok/06_sual-dovlet-qullugu.mp4`
+Video: `tiktok/06_sual-dovlet-qullugu.mp4` — 17 san.
 
 ```
 📚 Dövlət qulluğu
@@ -176,7 +176,7 @@ Video: `tiktok/08_dovlet-qulluqcusunun-mezuniyyeti.mp4`
 ```
 
 ## 9. 22.12.2026 · 09:00 — Sual: Etik davranış
-Video: `tiktok/09_sual-etik-davranis.mp4`
+Video: `tiktok/09_sual-etik-davranis.mp4` — 17 san.
 
 ```
 📚 Etik davranış
@@ -237,7 +237,7 @@ Karuseli sürüşdür 👉
 ```
 
 ## 12. 22.12.2026 · 14:00 — Sual: Korrupsiya
-Video: `tiktok/12_sual-korrupsiya.mp4`
+Video: `tiktok/12_sual-korrupsiya.mp4` — 17 san.
 
 ```
 📚 Korrupsiya
@@ -296,7 +296,7 @@ Məsuliyyət 4 növdür: intizam, mülki-hüquqi, inzibati, cinayət (Maddə 10)
 ```
 
 ## 15. 22.12.2026 · 19:30 — Sual: Məlumat azadlığı
-Video: `tiktok/15_sual-melumat-azadligi.mp4`
+Video: `tiktok/15_sual-melumat-azadligi.mp4` — 17 san.
 
 ```
 📚 Məlumat azadlığı
@@ -360,7 +360,7 @@ Rəqəmləri qarışdırma: 5 500 və 1 100 📌
 ```
 
 ## 18. 23.12.2026 · 10:30 — Sual: Müraciətlər
-Video: `tiktok/18_sual-muracietler.mp4`
+Video: `tiktok/18_sual-muracietler.mp4` — 17 san.
 
 ```
 📚 Müraciətlər
@@ -441,7 +441,7 @@ Video: `tiktok/22_informasiya-sorgusu.mp4`
 ```
 
 ## 23. 23.12.2026 · 18:00 — Sual: İnformasiya əldə etmək
-Video: `tiktok/23_sual-informasiya-elde-etmek.mp4`
+Video: `tiktok/23_sual-informasiya-elde-etmek.mp4` — 17 san.
 
 ```
 📚 İnformasiya əldə etmək
@@ -504,7 +504,7 @@ Tələ variantlar: «çox məxfi», «gizli» — qanunda belə dərəcə yoxdur
 ```
 
 ## 26. 24.12.2026 · 09:00 — Sual: Dövlət sirri
-Video: `tiktok/26_sual-dovlet-sirri.mp4`
+Video: `tiktok/26_sual-dovlet-sirri.mp4` — 17 san.
 
 ```
 📚 Dövlət sirri
@@ -566,7 +566,7 @@ Sıranı əzbərlə, imtahanda mütləq düşür 📌
 ```
 
 ## 29. 24.12.2026 · 14:00 — Sual: Normativ hüquqi aktlar
-Video: `tiktok/29_sual-normativ-huquqi-aktlar.mp4`
+Video: `tiktok/29_sual-normativ-huquqi-aktlar.mp4` — 17 san.
 
 ```
 📚 Normativ hüquqi aktlar
@@ -624,7 +624,7 @@ Video: `tiktok/31_dovlet-dili.mp4`
 ```
 
 ## 32. 24.12.2026 · 19:30 — Sual: Dövlət dili
-Video: `tiktok/32_sual-dovlet-dili.mp4`
+Video: `tiktok/32_sual-dovlet-dili.mp4` — 17 san.
 
 ```
 📚 Dövlət dili
@@ -685,7 +685,7 @@ Video: `tiktok/34_inzibati-icraatin-muddetleri.mp4`
 ```
 
 ## 35. 25.12.2026 · 10:30 — Sual: İnzibati icraat
-Video: `tiktok/35_sual-inzibati-icraat.mp4`
+Video: `tiktok/35_sual-inzibati-icraat.mp4` — 17 san.
 
 ```
 📚 İnzibati icraat
@@ -748,7 +748,7 @@ Video: `tiktok/37_inzibati-sikayet.mp4`
 ```
 
 ## 38. 25.12.2026 · 16:00 — Sual: Ombudsman
-Video: `tiktok/38_sual-ombudsman.mp4`
+Video: `tiktok/38_sual-ombudsman.mp4` — 17 san.
 
 ```
 📚 Ombudsman
@@ -804,7 +804,7 @@ Ombudsman: 7 il müddətinə, 83 səslə seçilir, ən çoxu 2 dəfə.
 ```
 
 ## 41. 25.12.2026 · 21:00 — Sual: Məhkəmələr və hakimlər
-Video: `tiktok/41_sual-mehkemeler-ve-hakimler.mp4`
+Video: `tiktok/41_sual-mehkemeler-ve-hakimler.mp4` — 17 san.
 
 ```
 📚 Məhkəmələr və hakimlər
@@ -866,7 +866,7 @@ Prinsiplər: bərabərlik (M.7), hakimlərin müstəqilliyi (M.8), təqsirsizlik
 ```
 
 ## 44. 26.12.2026 · 12:00 — Sual: Elektron imza
-Video: `tiktok/44_sual-elektron-imza.mp4`
+Video: `tiktok/44_sual-elektron-imza.mp4` — 17 san.
 
 ```
 📚 Elektron imza
@@ -923,7 +923,7 @@ Video: `tiktok/46_hakim-kim-ola-biler.mp4`
 ```
 
 ## 47. 26.12.2026 · 16:30 — Sual: Mülki Məcəllə
-Video: `tiktok/47_sual-mulki-mecelle.mp4`
+Video: `tiktok/47_sual-mulki-mecelle.mp4` — 17 san.
 
 ```
 📚 Mülki Məcəllə
@@ -979,7 +979,7 @@ Video: `tiktok/49_elektron-imza-ve-elektron-sened.mp4`
 ```
 
 ## 50. 26.12.2026 · 21:00 — Sual: Əmək Məcəlləsi
-Video: `tiktok/50_sual-emek-mecellesi.mp4`
+Video: `tiktok/50_sual-emek-mecellesi.mp4` — 17 san.
 
 ```
 📚 Əmək Məcəlləsi
@@ -1039,7 +1039,7 @@ Subyektlər: fiziki və hüquqi şəxslər (Maddə 4).
 ```
 
 ## 53. 27.12.2026 · 12:00 — Sual: Kargüzarlıq
-Video: `tiktok/53_sual-karguzarliq.mp4`
+Video: `tiktok/53_sual-karguzarliq.mp4` — 17 san.
 
 ```
 📚 Kargüzarlıq
@@ -1097,7 +1097,7 @@ Başqa hal nəzərdə tutulmayıbsa (Maddə 2.2):
 ```
 
 ## 56. 27.12.2026 · 18:00 — Sual: Dövlət rəmzləri
-Video: `tiktok/56_sual-dovlet-remzleri.mp4`
+Video: `tiktok/56_sual-dovlet-remzleri.mp4` — 17 san.
 
 ```
 📚 Dövlət rəmzləri
@@ -1154,7 +1154,7 @@ Video: `tiktok/58_huquq-ve-fealiyyet-qabiliyyeti.mp4`
 ```
 
 ## 59. 28.12.2026 · 09:00 — Sual: Konstitusiya
-Video: `tiktok/59_sual-konstitusiya.mp4`
+Video: `tiktok/59_sual-konstitusiya.mp4` — 17 san.
 
 ```
 📚 Konstitusiya
@@ -1213,7 +1213,7 @@ e) müqavilədə müəyyən edilmiş hallar
 ```
 
 ## 63. 28.12.2026 · 14:00 — Sual: Dövlət qulluğu
-Video: `tiktok/63_sual-dovlet-qullugu.mp4`
+Video: `tiktok/63_sual-dovlet-qullugu.mp4` — 17 san.
 
 ```
 📚 Dövlət qulluğu
@@ -1271,7 +1271,7 @@ Xəbərdarlıq tənbeh sayılmır. Tənbeh 6 ay qüvvədə olur və vaxtından �
 ```
 
 ## 66. 28.12.2026 · 19:30 — Sual: Etik davranış
-Video: `tiktok/66_sual-etik-davranis.mp4`
+Video: `tiktok/66_sual-etik-davranis.mp4` — 17 san.
 
 ```
 📚 Etik davranış
@@ -1331,7 +1331,7 @@ Video: `tiktok/68_sened-blankinin-rekvizitleri.mp4`
 ```
 
 ## 69. 29.12.2026 · 10:30 — Sual: Korrupsiya
-Video: `tiktok/69_sual-korrupsiya.mp4`
+Video: `tiktok/69_sual-korrupsiya.mp4` — 17 san.
 
 ```
 📚 Korrupsiya
@@ -1390,7 +1390,7 @@ Bayraq: bərabər enli 3 üfüqi zolaq — mavi, qırmızı, yaşıl; qırmızı
 ```
 
 ## 72. 29.12.2026 · 16:00 — Sual: Məlumat azadlığı
-Video: `tiktok/72_sual-melumat-azadligi.mp4`
+Video: `tiktok/72_sual-melumat-azadligi.mp4` — 17 san.
 
 ```
 📚 Məlumat azadlığı
@@ -1454,7 +1454,7 @@ Neçəsini bilirdin? 👇
 ```
 
 ## 75. 29.12.2026 · 21:00 — Sual: Müraciətlər
-Video: `tiktok/75_sual-muracietler.mp4`
+Video: `tiktok/75_sual-muracietler.mp4` — 17 san.
 
 ```
 📚 Müraciətlər
@@ -1514,7 +1514,7 @@ Sualların təxminən üçdə biri Konstitusiyadandır. Hazırlığa ondan başl
 ```
 
 ## 78. 30.12.2026 · 12:00 — Sual: İnformasiya əldə etmək
-Video: `tiktok/78_sual-informasiya-elde-etmek.mp4`
+Video: `tiktok/78_sual-informasiya-elde-etmek.mp4` — 17 san.
 
 ```
 📚 İnformasiya əldə etmək
@@ -1576,7 +1576,7 @@ Maddə nömrəsi ilə hüququ birlikdə yadda saxla 📌
 ```
 
 ## 81. 30.12.2026 · 18:00 — Sual: Dövlət sirri
-Video: `tiktok/81_sual-dovlet-sirri.mp4`
+Video: `tiktok/81_sual-dovlet-sirri.mp4` — 17 san.
 
 ```
 📚 Dövlət sirri
