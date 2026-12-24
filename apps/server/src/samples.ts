@@ -1,6 +1,6 @@
 // A few sample learners on each weekly and monthly board, so the leaderboard is never empty at launch.
 // Their scores are modest and fixed per period: real learners overtake them as they earn XP.
-import { AVAILABLE_CATEGORIES, SAMPLE_EMAIL_SUFFIX, newUser, periodStartKey, dayStart, seededRandom, type Period } from '@qanunhub/core';
+import { addMerit, AVAILABLE_CATEGORIES, SAMPLE_EMAIL_SUFFIX, newUser, periodStartKey, dayStart, seededRandom, type Period } from '@qanunhub/core';
 import type { Sql } from './db';
 
 // The hyphen keeps these names out of reach of real usernames ([a-z0-9_.] only), so no one can be blocked by them.
@@ -32,12 +32,14 @@ export async function ensureSampleBoards(sql: Sql, now: number): Promise<void> {
         const id = sampleId(i);
         const category = AVAILABLE_CATEGORIES[i % AVAILABLE_CATEGORIES.length];
         const u = newUser(id, `sample${i + 1}${SAMPLE_EMAIL_SUFFIX}`, SAMPLE_LEARNERS[i], startMs);
+        const xp = Math.round((period === 'week' ? 15 + rnd() * 160 : 60 + rnd() * 520) / 5) * 5;
+        u.game = addMerit(u.game, xp, 0); // the rank shown fits the XP shown
         await tx`
           insert into users (id, email, nickname, role, category, daily_goal, email_verified, hearts, streak, today, game, created_at)
           values (${id}, ${u.email}, ${u.nickname}, 'user', ${category}, ${u.dailyGoal}, true, ${tx.json(u.hearts as any)},
             ${tx.json(u.streak as any)}, ${tx.json(u.today as any)}, ${tx.json(u.game as any)}, ${new Date(startMs)})
-          on conflict (id) do nothing`;
-        const xp = Math.round((period === 'week' ? 15 + rnd() * 160 : 60 + rnd() * 520) / 5) * 5;
+          on conflict (id) do update set game = excluded.game
+            where coalesce((users.game->>'merit')::numeric, 0) < (excluded.game->>'merit')::numeric`;
         const answered = Math.max(3, Math.round(xp / 2.2));
         const correct = Math.round(answered * (0.62 + rnd() * 0.33));
         const reachedAt = new Date(Math.min(now - 60_000, startMs + Math.floor(rnd() * Math.max(1, now - startMs))));

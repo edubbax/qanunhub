@@ -110,7 +110,7 @@ export function visibleStreak(s: StreakState, now: number, premium: boolean): nu
 
 /**
  * Premium is announced but not on sale yet: until payments open nobody has it, whatever premiumUntil says.
- * Every learner is on the free plan (the Konstitusiya topic, three stars a day, the rank of Gizir).
+ * Every learner is on the free plan (the Konstitusiya topic, three stars a day). Ranks are open to everyone and do not depend on Premium.
  */
 /**
  * available: Premium for everyone who has a grant (still closed).

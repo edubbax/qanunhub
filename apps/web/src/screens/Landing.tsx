@@ -172,7 +172,7 @@ export function Landing({ onStart, onLogin }: Props) {
             <div key={code} className="lp-rank" role="listitem"><Epaulette code={code} size={196} /><span>{title}</span></div>
           ))}
         </div>
-        <p className="lp-foot-note">Hamı Gizir rütbəsindən başlayır. Zabit rütbələri Premium ilə tezliklə açılacaq.</p>
+        <p className="lp-foot-note">Hamı Gizir rütbəsindən başlayır. Bütün rütbələr hamıya açıqdır.</p>
       </Section>
 
       <Section title="12 təltif, 3 dərəcəyə qədər" lead="Dərslər, dəqiqlik, seriya və yarışlar üçün. Hər təltif profilindəki vitrində asılır, barmağınla fırlada bilərsən.">

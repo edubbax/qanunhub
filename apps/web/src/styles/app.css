@@ -360,7 +360,7 @@ body:has(.moment) { background: radial-gradient(90% 60% at 50% 34%, var(--hero-3
 .ai-title svg { width: 1.1em; height: 1.1em; vertical-align: -0.18em; margin-right: 6px; color: var(--gold); }
 .premium-hero { display: flex; align-items: center; gap: 20px; }
 .premium-hero .boards { display: flex; margin-left: auto; padding-right: 8px; }
-.premium-hero .boards .epaulette { margin-left: -16px; filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.45)); }
+.premium-hero .boards .art { margin-left: -16px; filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.45)); }
 .premium-hero .boards :nth-child(1) { transform: rotate(-9deg) translateY(8px); } .premium-hero .boards :nth-child(3) { transform: rotate(9deg) translateY(8px); }
 @media (max-width: 520px) { .premium-hero { flex-direction: column-reverse; align-items: stretch; } .premium-hero .boards { margin: 0 auto; } }
 .versus { display: flex; flex-direction: column; }

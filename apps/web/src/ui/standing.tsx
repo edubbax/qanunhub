@@ -72,6 +72,12 @@ export function rankProgress(me: MeDto): number {
   return Math.max(0, Math.min(100, ((r.merit - r.floorMerit) / span) * 100));
 }
 
+export function nextRankLine({ rank: r }: MeDto): string {
+  if (!r.next) return 'Ən yüksək rütbə';
+  if (r.next.merit > r.merit) return `${r.next.title} rütbəsinə ${r.next.merit - r.merit} bal`;
+  return `${r.next.title} üçün ${r.next.streak} günlük seriya lazımdır`;
+}
+
 export function RankCard({ me }: { me: MeDto }) {
   const { nav } = useApp();
   const r = me.rank;
@@ -81,11 +87,9 @@ export function RankCard({ me }: { me: MeDto }) {
       <span className="grow stack tight">
         <span className="small">Rütbən</span>
         <span className="rank-title">{r.title}</span>
-        {r.isGizir
-          ? <span className="small">Zabit rütbələri Premium ilə, tezliklə</span>
-          : r.next
-            ? <><Progress value={rankProgress(me)} /><span className="small">{r.next.title} rütbəsinə {Math.max(0, r.next.merit - r.merit)} bal</span></>
-            : <span className="small">Ən yüksək rütbə</span>}
+        {r.next
+          ? <><Progress value={rankProgress(me)} /><span className="small">{nextRankLine(me)}</span></>
+          : <span className="small">Ən yüksək rütbə</span>}
       </span>
       <IconChevron />
     </button>

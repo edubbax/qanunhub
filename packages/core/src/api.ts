@@ -14,15 +14,12 @@ export interface RankDto {
   title: string;
   tier: RankTier;
   stars: number;
-  isGizir: boolean;           // free plan: every learner is Gizir
   merit: number;
   /** Merit of the current rank and of the next one, for the progress bar. */
   floorMerit: number;
   next: { code: string; title: string; merit: number; streak: number } | null;
   inactiveDays: number;
   decayPerDay: number;
-  /** The rank a free learner has earned and will wear on Premium. */
-  earned: { code: string; title: string } | null;
 }
 
 export interface AwardDto {
@@ -207,7 +204,7 @@ export interface CompleteDto {
   streakIncreased: boolean;
   heartEarned: boolean;
   hearts: HeartsDto | null;
-  rank: { code: string; title: string; change: 'up' | 'down' | null; merit: number; meritDelta: number; isGizir: boolean };
+  rank: { code: string; title: string; change: 'up' | 'down' | null; merit: number; meritDelta: number };
   awards: { id: string; title: string; tier: number }[];
   review: ReviewEntryDto[];
   leaderboardCounted: boolean;

@@ -10,9 +10,6 @@ const TIERS: Record<string, string> = { nco: 'Gizirlər', junior: 'Kiçik zabitl
 
 function need(r: (typeof LADDER)[number]): string {
   if (r.code === 'gizir') return 'Hamı bu rütbədən başlayır';
-  if (r.code === 'bg') return 'Gizirdən sonrakı rütbə, Premium ilə';
-  if (r.code === 'kl') return 'Uzun fasilə versən, zabit rütbəsi bundan aşağı düşmür';
-  if (r.code === 'l') return 'Premium ilə başlanğıc rütbə';
   return `${r.minMerit.toLocaleString('fr-FR')} xidmət balı${r.minStreak ? ` və ${r.minStreak} günlük seriya` : ''}`;
 }
 
@@ -48,8 +45,7 @@ export function Ranks({ code }: { code?: string }) {
       <section className="card stack tight">
         <h2>Rütbə necə dəyişir?</h2>
         <p className="small muted">Hər dərs və testdən gələn XP xidmət balına çevrilir. Seriya uzandıqca bal artır, 30 gündə iki dəfə çox olur.</p>
-        <p className="small muted">Məşq etmədiyin hər gün bal azalır və rütbə tədricən Kiçik leytenanta qədər enə bilər. Ulduzların bitməsi və oxumadan verilən tələsik cavablar da bal aparır.</p>
-        <p className="small muted">Hazırda hamı Gizirdir. Zabit rütbələri Premium ilə açılacaq, tezliklə.</p>
+        <p className="small muted">Məşq etmədiyin hər gün bal azalır və rütbə enə bilər. Zabit olduqdan sonra isə Kiçik leytenantdan aşağı düşmürsən. Ulduzların bitməsi və oxumadan verilən tələsik cavablar da bal aparır.</p>
       </section>
     </main>
   );

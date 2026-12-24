@@ -2,16 +2,15 @@
 import { useApp } from '../app';
 import { comingSoon } from '../ui/components';
 import { IconBack, IconCheck } from '../ui/icons';
-import { Epaulette } from '../ui/insignia';
+import { Art } from '../ui/insignia';
 
 const FEATURES: [string, boolean, boolean][] = [
   ['Konstitusiya mövzusu: dərslər, təkrar, bölmə və final testləri', true, true],
   ['Həftəlik və aylıq reytinq', true, true],
   ['Yarışlar və PDF sertifikatlar', true, true],
-  ['Gizir rütbəsi və təltiflər', true, true],
+  ['Bütün rütbələr və təltiflər', true, true],
   ['Kateqoriyanın bütün mövzuları', false, true],
   ['Paqondakı ulduzlar tükənmir', false, true],
-  ['Zabit rütbələri: Leytenantdan Ordu generalına qədər', false, true],
   ['Real formatda sınaq imtahanı, vaxtla', false, true],
   ['Zəif mövzular üzrə gücləndirmə', false, true],
   ['Ayda 2 buraxılmış gün seriyanı qırmır', false, true],
@@ -27,9 +26,9 @@ export function Premium() {
         <div className="stack tight">
           <span className="chip" style={{ alignSelf: 'flex-start' }}>Tezliklə</span>
           <h1>Premium</h1>
-          <p className="small">Bütün proqram, tükənməyən ulduzlar, zabit rütbələri və real formatda sınaq imtahanı.</p>
+          <p className="small">Bütün proqram, tükənməyən ulduzlar və real formatda sınaq imtahanı.</p>
         </div>
-        <div className="boards" aria-hidden="true"><Epaulette code="polkovnik" size={150} /><Epaulette code="og" size={170} /><Epaulette code="gm" size={150} /></div>
+        <div className="boards" aria-hidden="true"><Art name="clock" size={104} /><Art name="star" size={128} /><Art name="target" size={104} /></div>
       </section>
 
       <section className="card versus">

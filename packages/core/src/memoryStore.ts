@@ -1,12 +1,11 @@
 // In-memory Store. Used by unit tests and by the browser demo (serialised to localStorage).
 import type { Store } from './store';
 import type {
-  Certificate, Competition, CompetitionEntry, LeaderboardRow, LessonProgress, Period, Report, ReviewLog, Scope, Session,
+  GameState,  Certificate, Competition, CompetitionEntry, LeaderboardRow, LessonProgress, Period, Report, ReviewLog, Scope, Session,
   SrsState, TopicFinal, UserRecord, XpEvent,
 } from './types';
 import { periodStartKey } from './time';
-import { GIZIR, MILITARY_RANKS } from './military';
-import { isPremium } from './gamification';
+import { GIZIR, rankAt, settleLevel } from './military';
 
 interface BoardEntry { xp: number; correct: number; answered: number; reachedAt: number }
 
@@ -32,10 +31,9 @@ export function emptyMemoryData(): MemoryData {
   };
 }
 
-/** The rank shown next to a learner: the military rank on Premium, Gizir otherwise. */
-export function displayRankCode(u: Pick<UserRecord, 'premiumUntil' | 'game'> & { email?: string | null }, now: number): string {
-  if (!isPremium(u, now)) return GIZIR.code;
-  return MILITARY_RANKS[Math.min(Math.max(u.game?.level ?? 1, 0), MILITARY_RANKS.length - 1)].code;
+/** The rank shown next to a learner on boards and in competitions. */
+export function displayRankCode(game: GameState | null | undefined): string {
+  return game ? rankAt(settleLevel(game, 0).level).code : GIZIR.code;
 }
 
 const boardKey = (period: Period, start: string, scope: Scope) => `${period}|${start}|${scope}`;
@@ -103,7 +101,7 @@ export class MemoryStore implements Store {
       .map(([uid, v]) => ({
         userId: uid, nickname: this.data.users[uid].nickname, xp: v.xp, correct: v.correct, answered: v.answered,
         reachedAt: v.reachedAt, rank: 0, sample: this.data.users[uid].email.endsWith(SAMPLE_EMAIL_SUFFIX) || undefined,
-        rankCode: displayRankCode(this.data.users[uid], Date.now()),
+        rankCode: displayRankCode(this.data.users[uid]?.game),
       }))
       .sort((a, b2) => b2.xp - a.xp || ratio(b2) - ratio(a) || a.reachedAt - b2.reachedAt);
     rows.forEach((r, i) => { r.rank = i + 1; });

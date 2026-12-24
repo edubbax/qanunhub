@@ -5,6 +5,7 @@ import type { AuthBackend, AuthEvent, AuthUser, Profile } from '../auth/types';
 import { AuthError, USERNAME_RE, normalizeUsername, validateCredentials, validateProfile } from '../auth/types';
 import { ApiError } from './types';
 import {
+  addMerit,
   AVAILABLE_CATEGORIES, AppError, CATEGORIES, COMING_SOON_CATEGORIES, ContentIndex, EXAM_FORMATS, MemoryStore, SAMPLE_EMAIL_SUFFIX, SUBGROUPS, answer, complete, emptyMemoryData,
   getHome, getLeaderboard, getMe, getPath, getWeakTopics, grantPremium, isAppError, newUser, periodStartKey, dayStart, randomId,
   reportItem, startFinal, startLesson, startMock, startDrill, startReview, startSection, startWeak, updateProfile,
@@ -134,6 +135,7 @@ export async function localApi(loadBundle: () => Promise<ContentBundle>): Promis
       for (let i = 0; i < SAMPLE_NICKS.length; i++) {
         const u = store.data.users[`sample-${i}`];
         const amount = Math.round((period === 'week' ? 40 + r() * 700 : 300 + r() * 2600) / 5) * 5;
+        u.game = addMerit(u.game, amount, 0); // the rank shown fits the XP shown
         const at = Math.min(now - 60_000, startMs + Math.floor(r() * Math.max(1, now - startMs)));
         // Each event lands on both boards of its time; book it for the period being seeded only.
         const b = (store.data.boards[`${period}|${start}|ALL`] ??= {});

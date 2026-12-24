@@ -1,5 +1,5 @@
-// Military ranks and awards. Premium learners climb from Leytenant to Ordu generalı with merit earned from
-// XP and streaks, and slide back towards Kiçik leytenant when they stop training. Free learners are Gizir.
+// Military ranks and awards. Every learner starts as Gizir and climbs to Ordu generalı with merit earned from XP and
+// streaks. Merit melts away on days without training, but an officer never falls below Kiçik leytenant.
 import { addDays, dayKey } from './time';
 import type { GameState, StreakState } from './types';
 
@@ -18,15 +18,14 @@ export interface MilitaryRank {
 }
 
 // Warrant officers wear no stars: red-piped boards with a red chevron and yellow bars (two for Gizir, three for Baş gizir).
+// The first steps are short, so that a promotion comes within the first days.
 export const GIZIR: MilitaryRank = { code: 'gizir', title: 'Gizir', tier: 'nco', stars: 0, minMerit: 0, minStreak: 0 };
-/** Shown on the rank ladder between Gizir and Kiçik leytenant; not part of the merit climb. */
-export const BAS_GIZIR: MilitaryRank = { code: 'bg', title: 'Baş gizir', tier: 'nco', stars: 0, minMerit: 0, minStreak: 0 };
+export const BAS_GIZIR: MilitaryRank = { code: 'bg', title: 'Baş gizir', tier: 'nco', stars: 0, minMerit: 50, minStreak: 0 };
 
-/** Ordered from the lowest. Index 1 (Leytenant) is where a new premium learner starts. */
+/** Officer ranks, from the lowest. A stored level counts from here: 0 is Kiçik leytenant, -1 Baş gizir, -2 Gizir. */
 export const MILITARY_RANKS: MilitaryRank[] = [
-  { code: 'kl', title: 'Kiçik leytenant', tier: 'junior', stars: 1, minMerit: -Infinity, minStreak: 0 },
-  // New premium learners start with 0 merit, so a few days away (or one bad session) does not cost Leytenant at once.
-  { code: 'l', title: 'Leytenant', tier: 'junior', stars: 2, minMerit: -250, minStreak: 0 },
+  { code: 'kl', title: 'Kiçik leytenant', tier: 'junior', stars: 1, minMerit: 120, minStreak: 0 },
+  { code: 'l', title: 'Leytenant', tier: 'junior', stars: 2, minMerit: 200, minStreak: 0 },
   { code: 'bl', title: 'Baş leytenant', tier: 'junior', stars: 3, minMerit: 400, minStreak: 0 },
   { code: 'kapitan', title: 'Kapitan', tier: 'junior', stars: 4, minMerit: 1000, minStreak: 0 },
   { code: 'mayor', title: 'Mayor', tier: 'senior', stars: 1, minMerit: 2000, minStreak: 0 },
@@ -38,19 +37,26 @@ export const MILITARY_RANKS: MilitaryRank[] = [
   { code: 'og', title: 'Ordu generalı', tier: 'army', stars: 1, minMerit: 22000, minStreak: 45 },
 ];
 
-export const START_LEVEL = 1;
-export const MERIT_FLOOR = -600;
-/** Merit lost for every day without training: 5% of the merit, at least 80 points. */
+/** All thirteen ranks in the order they are earned. */
+export const RANK_LADDER: MilitaryRank[] = [GIZIR, BAS_GIZIR, ...MILITARY_RANKS];
+export const START_LEVEL = -2;
+const TOP_LEVEL = MILITARY_RANKS.length - 1;
+
+export function rankAt(level: number): MilitaryRank {
+  return RANK_LADDER[Math.min(Math.max(level, START_LEVEL), TOP_LEVEL) - START_LEVEL];
+}
+
+/** Merit lost for every day without training: 5% of the merit, at least 80 points (20 below Baş leytenant). */
 export const DECAY_SHARE = 0.05;
 export const DECAY_MIN = 80;
+export const DECAY_MIN_LOW = 20;
+const LOW_MERIT = 400;
 /** "Məsuliyyətsizlik": running out of stars in a lesson, or answering faster than the text can be read. */
 export const PENALTY_OUT_OF_STARS = 40;
 export const PENALTY_TOO_FAST = 60;
 
 export function rankByCode(code: string): MilitaryRank | null {
-  if (code === GIZIR.code) return GIZIR;
-  if (code === BAS_GIZIR.code) return BAS_GIZIR;
-  return MILITARY_RANKS.find((r) => r.code === code) ?? null;
+  return RANK_LADDER.find((r) => r.code === code) ?? null;
 }
 
 export function freshGame(now: number): GameState {
@@ -62,20 +68,26 @@ export function meritFor(xp: number, streak: number): number {
   return Math.round(xp * (1 + Math.min(Math.max(streak, 0), 30) / 30));
 }
 
-/** Moves the learner up while merit and streak allow it, and down while merit is below the current rank. */
+/**
+ * Moves the learner up while merit and streak allow it, and down while merit is below the current rank. Records from
+ * the time when only Premium wore officer ranks have no `officer` mark yet: they are seated by their merit alone.
+ */
 export function settleLevel(g: GameState, streak: number): GameState {
-  let level = Math.min(Math.max(g.level, 0), MILITARY_RANKS.length - 1);
-  while (level > 0 && g.merit < MILITARY_RANKS[level].minMerit) level--;
-  while (level < MILITARY_RANKS.length - 1) {
-    const next = MILITARY_RANKS[level + 1];
-    if (g.merit >= next.minMerit && streak >= next.minStreak) level++;
+  const merit = Math.max(g.merit, 0);
+  const lowest = g.officer ? 0 : START_LEVEL;
+  let level = Math.min(Math.max(g.level, lowest), TOP_LEVEL);
+  while (level > lowest && merit < rankAt(level).minMerit) level--;
+  while (level < TOP_LEVEL) {
+    const next = rankAt(level + 1);
+    if (merit >= next.minMerit && streak >= next.minStreak) level++;
     else break;
   }
-  return level === g.level ? g : { ...g, level };
+  const officer = level >= 0;
+  return level === g.level && merit === g.merit && officer === !!g.officer ? g : { ...g, merit, level, officer };
 }
 
 export function addMerit(g: GameState, amount: number, streak: number): GameState {
-  return settleLevel({ ...g, merit: Math.max(MERIT_FLOOR, g.merit + amount) }, streak);
+  return settleLevel({ ...g, merit: Math.max(0, g.merit + amount) }, streak);
 }
 
 /** Days since the last training day, not counting today. */
@@ -96,15 +108,19 @@ export function applyDecay(g: GameState, streak: StreakState, now: number): Game
   let merit = g.merit;
   let days = 0;
   for (let d = start; d <= yesterday && days < 400; d = addDays(d, 1)) {
-    merit = Math.max(MERIT_FLOOR, merit - Math.max(DECAY_MIN, Math.round(Math.max(merit, 0) * DECAY_SHARE)));
+    merit = Math.max(0, merit - decayAt(merit));
     days++;
   }
   const next = { ...g, merit, decayedThrough: yesterday };
   return days ? settleLevel(next, 0) : next;
 }
 
+function decayAt(merit: number): number {
+  return Math.max(merit < LOW_MERIT ? DECAY_MIN_LOW : DECAY_MIN, Math.round(merit * DECAY_SHARE));
+}
+
 export function decayPerDay(g: GameState): number {
-  return Math.max(DECAY_MIN, Math.round(Math.max(g.merit, 0) * DECAY_SHARE));
+  return Math.min(Math.max(g.merit, 0), decayAt(Math.max(g.merit, 0)));
 }
 
 // ---------------------------------------------------------------- awards

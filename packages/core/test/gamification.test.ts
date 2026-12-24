@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  DAY, HOUR, GIZIR, MILITARY_RANKS, addMerit, applyDecay, bumpCounters, dayKey, freshGame, meritFor, settleLevel, earnHeart, freshHearts, freshStreak, lessonXp, loseHeart, normalizeHearts,
+  DAY, HOUR, RANK_LADDER, addMerit, applyDecay, bumpCounters, dayKey, freshGame, meritFor, rankAt, settleLevel, earnHeart, freshHearts, freshStreak, lessonXp, loseHeart, normalizeHearts,
   periodEnd, periodStartKey, touchStreak, visibleStreak, weekStartKey,
 } from '../src';
 
@@ -77,16 +77,20 @@ describe('streak', () => {
 });
 
 describe('military ranks', () => {
-  it('starts at Leytenant and climbs with merit, generals also need a streak', () => {
+  it('starts at Gizir and climbs with merit, generals also need a streak', () => {
     let g = freshGame(MON);
-    expect(MILITARY_RANKS[g.level].code).toBe('l');
-    g = addMerit(g, 1200, 3);
-    expect(MILITARY_RANKS[g.level].code).toBe('kapitan');
+    expect(rankAt(g.level).code).toBe('gizir');
+    g = addMerit(g, 50, 1);
+    expect(rankAt(g.level).code).toBe('bg');
+    g = addMerit(g, 70, 1);
+    expect(rankAt(g.level).code).toBe('kl');
+    g = addMerit(g, 1080, 3);
+    expect(rankAt(g.level).code).toBe('kapitan');
     g = addMerit(g, 8000, 5);
-    expect(MILITARY_RANKS[g.level].code).toBe('polkovnik');
+    expect(rankAt(g.level).code).toBe('polkovnik');
     g = settleLevel(g, 14);
-    expect(MILITARY_RANKS[g.level].code).toBe('gm');
-    expect(GIZIR.title).toBe('Gizir');
+    expect(rankAt(g.level).code).toBe('gm');
+    expect(RANK_LADDER.map((r) => r.minMerit)).toEqual([...RANK_LADDER.map((r) => r.minMerit)].sort((a, b) => a - b));
   });
 
   it('gives more merit for a longer streak', () => {
@@ -95,16 +99,26 @@ describe('military ranks', () => {
     expect(meritFor(100, 90)).toBe(200);
   });
 
-  it('slides down to Kiçik leytenant while the learner stays away', () => {
+  it('slides an officer down to Kiçik leytenant, not further, while the learner stays away', () => {
     let g = addMerit(freshGame(MON), 1200, 3);
     const streak = { ...freshStreak(MON), lastDay: dayKey(MON), current: 3 };
     g = applyDecay(g, streak, MON + 3 * DAY);
     expect(g.merit).toBe(1200 - 80 - 80);
-    expect(MILITARY_RANKS[g.level].code).toBe('kapitan');
+    expect(rankAt(g.level).code).toBe('kapitan');
     // Applying again on the same day changes nothing.
     expect(applyDecay(g, streak, MON + 3 * DAY)).toEqual(g);
-    g = applyDecay(g, streak, MON + 40 * DAY);
-    expect(MILITARY_RANKS[g.level].code).toBe('kl');
+    g = applyDecay(g, streak, MON + 60 * DAY);
+    expect(g.merit).toBe(0);
+    expect(rankAt(g.level).code).toBe('kl');
+  });
+
+  it('takes little from a beginner for a missed day, and never goes below Gizir and zero', () => {
+    let g = addMerit(freshGame(MON), 60, 1);
+    const streak = { ...freshStreak(MON), lastDay: dayKey(MON), current: 1 };
+    g = applyDecay(g, streak, MON + 2 * DAY);
+    expect([g.merit, rankAt(g.level).code]).toEqual([40, 'gizir']);
+    g = addMerit(g, -60, 0);
+    expect([g.merit, rankAt(g.level).code]).toEqual([0, 'gizir']);
   });
 
   it('awards degrees as counters grow', () => {

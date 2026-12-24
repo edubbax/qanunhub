@@ -82,7 +82,7 @@ export function ComingSoonHost() {
       <div className="soon">
         <span className="soon-badge">Tezliklə</span>
         <h2>{feature}</h2>
-        <p className="muted">Premium imkanları hazırlanır və tezliklə açılacaq. Hazırda hamı pulsuz planda öyrənir: Konstitusiya mövzusu tam açıqdır, paqonda gündə 3 ulduz var, rütbə — Gizir.</p>
+        <p className="muted">Premium imkanları hazırlanır və tezliklə açılacaq. Hazırda hamı pulsuz planda öyrənir: Konstitusiya mövzusu tam açıqdır, paqonda gündə 3 ulduz var, bütün rütbələr hamıya açıqdır.</p>
       </div>
       <button className="btn primary block" onClick={() => setFeature(null)} autoFocus>Aydındır</button>
     </Modal>

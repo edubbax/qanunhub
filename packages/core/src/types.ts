@@ -130,7 +130,8 @@ export interface StreakState {
 /** Military rank, counters and awards (see military.ts). */
 export interface GameState {
   merit: number;
-  level: number;              // index into MILITARY_RANKS
+  level: number;              // rank, counted from Kiçik leytenant = 0 (see rankAt)
+  officer?: boolean;          // reached officer rank: never falls below Kiçik leytenant again
   decayedThrough: string;     // Baku day key up to which inactivity decay was applied
   counters: Partial<Record<string, number>>;
   awards: Record<string, { tier: number; at: number }>;
@@ -260,7 +261,7 @@ export interface LeaderboardRow {
   reachedAt: number;
   rank: number;
   sample?: boolean;
-  rankCode?: string;          // military rank of the learner (premium boards only list premium learners)
+  rankCode?: string;          // military rank of the learner
 }
 
 // ---------------------------------------------------------------- competitions

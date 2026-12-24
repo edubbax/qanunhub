@@ -188,7 +188,7 @@ describe('learning flow', () => {
     expect(cert.json).toMatchObject({ code, name: 'Aynur Əliyeva', place: 1, competitionTitle: 'Noyabr yarışı' });
     const me = await c.get('/api/me');
     expect(me.json.awards.find((x: { id: string }) => x.id === 'champion').tier).toBe(1);
-    expect(me.json.rank.title).toBe('Gizir');
+    expect(me.json.rank.title).toBe('Baş gizir'); // promoted without Premium
   });
 
   it('refuses a second answer to the same question', async () => {
@@ -210,7 +210,7 @@ describe('learning flow', () => {
     const lb = await c.get('/api/leaderboard?period=week&scope=ALL');
     expect(lb.json.eligible).toBe(true);
     const rows = lb.json.rows as { nickname: string; sample?: boolean; rankCode: string }[];
-    expect(rows.find((r) => r.nickname === 'aynur.e')).toMatchObject({ rankCode: 'gizir' });
+    expect(rows.find((r) => r.nickname === 'aynur.e')).toMatchObject({ rankCode: 'bg' });
     expect(rows.filter((r) => r.sample)).toHaveLength(8);
     expect(lb.json.me.rank).toBeGreaterThan(0);
     // Seeding is idempotent and samples stay out of the admin lists.
@@ -229,7 +229,7 @@ describe('admin', () => {
   let a: Client;
   let learner: Client;
 
-  it('keeps Premium closed: a premium date unlocks nothing and everyone stays Gizir', async () => {
+  it('keeps Premium closed: a premium date unlocks nothing', async () => {
     a = admin;
     learner = aynur;
     const users = await a.get('/api/admin/users?q=aynur');
@@ -239,7 +239,6 @@ describe('admin', () => {
     expect(path.json.topics[1].locked).toBe(true);
     const me = (await learner.get('/api/me')).json;
     expect(me.premium).toBe(false);
-    expect(me.rank.title).toBe('Gizir');
     expect((await learner.post('/api/sessions', { kind: 'mock' })).json.error.code).toBe('PREMIUM_REQUIRED');
   });
 

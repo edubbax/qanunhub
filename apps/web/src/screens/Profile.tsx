@@ -6,7 +6,7 @@ import { useApp } from '../app';
 import { formatDate, Modal, Progress } from '../ui/components';
 import { IconChevron, IconSettings } from '../ui/icons';
 import { Art, Epaulette, Medal } from '../ui/insignia';
-import { rankProgress, StreakCard } from '../ui/standing';
+import { nextRankLine, rankProgress, StreakCard } from '../ui/standing';
 import { Insignia3D } from '../ui/viewer';
 
 export function Profile() {
@@ -27,12 +27,12 @@ export function Profile() {
           <h1>{me.fullName || me.nickname}</h1>
           <span className="small">@{profile?.username ?? me.nickname}{me.category ? `, kateqoriya ${me.category}` : ''}</span>
           <span className="rank-title">{r.title}</span>
-          {r.next && !r.isGizir && <Progress value={rankProgress(me)} />}
+          {r.next && <><Progress value={rankProgress(me)} /><span className="small">{nextRankLine(me)}</span></>}
           <button className="btn gilt small" onClick={() => nav({ name: 'ranks' })}>Rütbə nərdivanı</button>
         </div>
       </section>
 
-      {!r.isGizir && r.inactiveDays > 0 && <div className="banner bad"><span className="grow">{r.inactiveDays} gündür məşq yoxdur. Hər buraxılan gün rütbədən {r.decayPerDay} bal aparır.</span></div>}
+      {r.inactiveDays > 0 && r.decayPerDay > 0 && <div className="banner bad"><span className="grow">{r.inactiveDays} gündür məşq yoxdur. Hər buraxılan gün rütbədən {r.decayPerDay} bal aparır.</span></div>}
 
       <section className="record">
         <div><Art name="flame" size={46} /><b className="num">{me.streak}</b><span className="tiny muted">ardıcıl gün, rekord {me.longestStreak}</span></div>

@@ -214,11 +214,10 @@ describe('free plan leaderboard', () => {
 describe('premium closed (launch)', () => {
   beforeEach(() => { premiumSettings.available = false; });
 
-  it('keeps everyone on the free plan as Gizir, even with a premium date set', async () => {
+  it('keeps everyone on the free plan while Premium is closed, even with a premium date set', async () => {
     await grantPremium(ctx(), 'u1', now + 30 * DAY);
     const me = await getMe(ctx(), 'u1');
     expect(me.premium).toBe(false);
-    expect(me.rank.title).toBe('Gizir');
     expect(me.hearts).not.toBeNull();
     expect((await errorOf(startMock(ctx(), 'u1'))).code).toBe('PREMIUM_REQUIRED');
     expect((await errorOf(getWeakTopics(ctx(), 'u1'))).code).toBe('PREMIUM_REQUIRED');
@@ -291,14 +290,35 @@ describe('ranks, awards and competitions', () => {
     const s = await startLesson(ctx(), 'u1', 'k1');
     await answerAll(s);
     const r = await complete(ctx(), 'u1', s.id);
-    expect(r.rank.isGizir).toBe(true);
     expect(r.rank.title).toBe('Gizir');
     expect(r.rank.meritDelta).toBeGreaterThan(0);
     expect(r.awards.map((a) => a.id)).toEqual(expect.arrayContaining(['lesson', 'perfect']));
-    await grantPremium(ctx(), 'u1', T0 + 30 * DAY);
     const me = await getMe(ctx(), 'u1');
-    expect(me.rank.title).toBe('Leytenant');
+    expect(me.rank).toMatchObject({ code: 'gizir', floorMerit: 0, next: { code: 'bg', merit: 50 } });
     expect(me.awards.find((a) => a.id === 'lesson')?.tier).toBe(1);
+  });
+
+  it('promotes a learner without Premium and tells it in the result', async () => {
+    const u = (await store.getUser('u1'))!;
+    u.game = { ...u.game, merit: 119, level: -1 };
+    await store.saveUser(u);
+    const s = await startLesson(ctx(), 'u1', 'k1');
+    await answerAll(s);
+    const r = await complete(ctx(), 'u1', s.id);
+    expect(r.rank).toMatchObject({ code: 'kl', change: 'up' });
+    expect((await getMe(ctx(), 'u1')).rank.title).toBe('Kiçik leytenant');
+  });
+
+  it('seats records from the time of Premium-only ranks by their merit', async () => {
+    const u = (await store.getUser('u1'))!;
+    const seat = async (merit: number, level: number) => {
+      await store.saveUser({ ...u, game: { merit, level, decayedThrough: u.game.decayedThrough, counters: {}, awards: {} } });
+      return (await getMe(ctx(), 'u1')).rank;
+    };
+    expect((await seat(0, 1)).code).toBe('gizir');
+    expect(await seat(-300, 0)).toMatchObject({ code: 'gizir', merit: 0 });
+    expect((await seat(224, 1)).code).toBe('l');
+    expect((await seat(1200, 3)).code).toBe('kapitan');
   });
 
   it('runs a competition with one attempt, standings, winners and a verifiable certificate', async () => {

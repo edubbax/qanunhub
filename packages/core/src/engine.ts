@@ -13,8 +13,8 @@ import {
   isPremium, premiumSettings, lessonXp, loseHeart, normalizeHearts, reviewXp, touchStreak, visibleStreak,
 } from './gamification';
 import {
-  AWARDS, GIZIR, MERIT_FLOOR, MILITARY_RANKS, PENALTY_OUT_OF_STARS, PENALTY_TOO_FAST, addMerit, applyDecay, bumpCounters,
-  decayPerDay, freshGame, inactiveDays, meritFor, type CounterKey,
+  AWARDS, PENALTY_OUT_OF_STARS, PENALTY_TOO_FAST, RANK_LADDER, addMerit, applyDecay, bumpCounters,
+  decayPerDay, freshGame, inactiveDays, meritFor, rankAt, settleLevel, type CounterKey,
 } from './military';
 import { isLearned, newSrsState, priority, readingMs, retrievability, schedule, toGrade } from './srs';
 import type { Store } from './store';
@@ -83,6 +83,7 @@ async function loadUser(ctx: EngineCtx, userId: string): Promise<UserRecord> {
   // Admin accounts (the Premium-by-email list) keep their merit on days they do not train.
   const admin = premiumSettings.emails.includes((u.email ?? '').trim().toLowerCase());
   u.game = admin ? { ...u.game, decayedThrough: addDays(today, -1) } : applyDecay(u.game, u.streak, ctx.now);
+  u.game = settleLevel(u.game, 0);
   return u;
 }
 
@@ -128,20 +129,15 @@ function mastery(units: Unit[], srs: Map<string, SrsState>, now: number): number
 
 function rankDto(ctx: EngineCtx, u: UserRecord): RankDto {
   const g = u.game;
-  const level = Math.min(Math.max(g.level, 0), MILITARY_RANKS.length - 1);
-  const r = MILITARY_RANKS[level];
-  const next = MILITARY_RANKS[level + 1] ?? null;
-  const base = {
-    merit: g.merit, floorMerit: level === 0 ? MERIT_FLOOR : r.minMerit,
+  const r = rankAt(g.level);
+  const next = RANK_LADDER[RANK_LADDER.indexOf(r) + 1] ?? null;
+  return {
+    code: r.code, title: r.title, tier: r.tier, stars: r.stars,
+    // An officer who has been away can hold Kiçik leytenant with less merit than it takes to reach it.
+    merit: g.merit, floorMerit: g.merit < r.minMerit ? 0 : r.minMerit,
     next: next ? { code: next.code, title: next.title, merit: next.minMerit, streak: next.minStreak } : null,
     inactiveDays: inactiveDays(u.streak, ctx.now), decayPerDay: decayPerDay(g),
   };
-  if (!isPremium(u, ctx.now)) {
-    // While Premium is closed no officer rank is shown at all, not even as "earned".
-    const earned = premiumSettings.available ? { code: r.code, title: r.title } : null;
-    return { code: GIZIR.code, title: GIZIR.title, tier: GIZIR.tier, stars: GIZIR.stars, isGizir: true, ...base, earned };
-  }
-  return { code: r.code, title: r.title, tier: r.tier, stars: r.stars, isGizir: false, ...base, earned: null };
 }
 
 function awardsDto(u: UserRecord): AwardDto[] {
@@ -841,8 +837,8 @@ export async function complete(ctx: EngineCtx, userId: string, sessionId: string
     targetPercent: target, streak: after, streakIncreased: after > before, heartEarned,
     hearts: heartsDto(u, ctx.now),
     rank: {
-      code: rankAfter.code, title: rankAfter.title, merit: u.game.merit, meritDelta, isGizir: rankAfter.isGizir,
-      change: rankAfter.isGizir || u.game.level === levelBefore ? null : u.game.level > levelBefore ? 'up' : 'down',
+      code: rankAfter.code, title: rankAfter.title, merit: u.game.merit, meritDelta,
+      change: u.game.level === levelBefore ? null : u.game.level > levelBefore ? 'up' : 'down',
     },
     awards: bumped.gained,
     review: s.kind === 'lesson' ? reviewEntries(ctx, s).filter((x) => !x.correct) : reviewEntries(ctx, s),
@@ -1013,7 +1009,7 @@ export async function getStandings(ctx: EngineCtx, userId: string, competitionId
     const other = e.userId === userId ? u : await ctx.store.getUser(e.userId);
     rows.push({
       place: i + 1, nickname: e.nickname, pct: e.pct, points: e.points, maxPoints: e.maxPoints, durationMs: e.durationMs,
-      me: e.userId === userId, rankCode: other ? displayRankCode(other, ctx.now) : undefined,
+      me: e.userId === userId, rankCode: other ? displayRankCode(other.game) : undefined,
     });
   }
   return { competition: await competitionDto(ctx, c, u), rows };
