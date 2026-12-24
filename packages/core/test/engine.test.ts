@@ -77,6 +77,19 @@ describe('lesson flow', () => {
     expect((await complete(ctx(), 'u1', s.id)).xp).toBe(r.xp); // idempotent
   });
 
+  it('counts the lessons finished today and marks the day as active', async () => {
+    const before = await getHome(ctx(), 'u1');
+    expect([before.me.activeToday, before.lessonsToday]).toEqual([false, 0]);
+    const s = await startLesson(ctx(), 'u1', 'k1');
+    await answerAll(s);
+    await complete(ctx(), 'u1', s.id);
+    const after = await getHome(ctx(), 'u1');
+    expect([after.me.activeToday, after.lessonsToday]).toEqual([true, 1]);
+    now += 24 * 3600_000;
+    const tomorrow = await getHome(ctx(), 'u1');
+    expect([tomorrow.me.activeToday, tomorrow.me.streak, tomorrow.lessonsToday]).toEqual([false, 1, 0]);
+  });
+
   it('keeps lessons in order', async () => {
     const e = await errorOf(startLesson(ctx(), 'u1', 'k2'));
     expect(e.code).toBe('LESSON_LOCKED');

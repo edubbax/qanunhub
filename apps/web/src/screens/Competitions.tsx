@@ -5,8 +5,9 @@ import { useApp } from '../app';
 import { ApiError } from '../api/types';
 import { canvasToPdf, renderCertificate, saveFile } from '../ui/certificate';
 import { ErrorBox, Modal, Spinner, formatDate, formatTime, ordinal, toast, untilText, useLoad } from '../ui/components';
-import { IconBack, IconCalendar, IconClock, IconDownload, IconExam, IconInfo, IconMedal, IconUsers } from '../ui/icons';
-import { Epaulette } from '../ui/insignia';
+import { IconBack, IconClock, IconDownload, IconExam, IconInfo, IconMedal, IconUsers } from '../ui/icons';
+import { Art, Epaulette } from '../ui/insignia';
+import { LeagueTabs } from './Leaderboard';
 
 const STATUS: Record<CompetitionDto['status'], { label: string; tone: string }> = {
   active: { label: 'Davam edir', tone: 'ok' },
@@ -31,9 +32,10 @@ export function Competitions() {
   ];
   return (
     <main className="page stack loose">
+      <LeagueTabs on="competitions" />
       <section className="stack tight">
         <h1>Yarışlar</h1>
-        <p className="muted">Eyni sualları eyni vaxtda cavablandır. Hər yarışda bir cəhd verilir. Ən çox bal toplayan üç nəfər sertifikat və təltif alır; bal bərabər olduqda daha tez bitirən irəlidə olur.</p>
+        <p className="muted">Eyni sualları eyni vaxtda cavablandır. Hər yarışda bir cəhd var. İlk üç yer sertifikat və təltif alır, bal bərabər olsa, tez bitirən irəlidədir.</p>
       </section>
       {!me?.fullName && (
         <div className="banner">
@@ -43,7 +45,7 @@ export function Competitions() {
           </div>
         </div>
       )}
-      {data.length === 0 && <div className="card empty">Hələ yarış elan olunmayıb. Yeni yarışlar burada görünəcək.</div>}
+      {data.length === 0 && <div className="card empty"><Art name="cup" size={120} className="asleep" /><p>Hələ yarış elan olunmayıb. Yeni yarışlar burada görünəcək.</p></div>}
       {groups.map(([title, list]) => list.length > 0 && (
         <section key={title} className="stack">
           <h2 className="group-title">{title}</h2>
@@ -58,10 +60,13 @@ function CompetitionCard({ c }: { c: CompetitionDto }) {
   const { nav } = useApp();
   const st = STATUS[c.status];
   return (
-    <article className={c.status === 'active' ? 'hero-card comp-card' : 'card comp-card'}>
-      <div className="row between" style={{ alignItems: 'flex-start' }}>
-        <h2 style={{ fontSize: '1.15rem' }}>{c.title}</h2>
-        <span className={`chip ${st.tone}`}>{st.label}</span>
+    <article className={c.status === 'active' ? 'plate comp-card' : 'card comp-card'}>
+      <div className="comp-top">
+        <Art name="cup" size={68} className={c.status === 'finished' ? 'asleep' : ''} />
+        <div className="grow stack tight">
+          <span className={`chip ${st.tone}`} style={{ alignSelf: 'flex-start' }}>{st.label}</span>
+          <h2>{c.title}</h2>
+        </div>
       </div>
       {c.description && <p className="small muted">{c.description}</p>}
       <div className="comp-meta">
@@ -70,18 +75,17 @@ function CompetitionCard({ c }: { c: CompetitionDto }) {
         <span className="chip"><IconUsers />{c.participants} iştirakçı</span>
         <span className="chip">{c.category ?? 'Bütün kateqoriyalar'}</span>
       </div>
-      <p className="small muted row" style={{ gap: 6 }}>
-        <span style={{ width: 16, display: 'inline-flex' }}><IconCalendar /></span>
+      <p className="small muted">
         {c.status === 'upcoming' ? `Başlayır: ${formatTime(c.startsAt)} (${untilText(c.startsAt)} sonra)` : c.status === 'active' ? `Bitir: ${formatTime(c.endsAt)} (${untilText(c.endsAt)} qalıb)` : `${formatDate(c.startsAt)} – ${formatDate(c.endsAt)}`}
       </p>
       {c.my && (
         <div className="row wrap">
-          <span className="chip xp">Sənin nəticən: {c.my.pct}% · {duration(c.my.durationMs)}{c.my.place ? ` · ${ordinal(c.my.place)} yer` : ''}</span>
+          <span className="chip xp">Nəticən: {c.my.pct}%, {duration(c.my.durationMs)}{c.my.place ? `, ${ordinal(c.my.place)} yer` : ''}</span>
           {c.my.certificateCode && <span className="chip ok"><IconMedal />Sertifikat</span>}
         </div>
       )}
       {c.status === 'finished' && c.winners.length > 0 && (
-        <p className="small">Qaliblər: {c.winners.map((w) => `${w.place}. ${w.nickname} (${w.pct}%)`).join(' · ')}</p>
+        <p className="small">Qaliblər: {c.winners.map((w) => `${w.place}. ${w.nickname} (${w.pct}%)`).join(', ')}</p>
       )}
       <div className="row wrap">
         {c.canStart && (
@@ -108,18 +112,19 @@ export function CompetitionScreen({ id }: { id: string }) {
   const podium = data.rows.slice(0, 3);
   return (
     <main className="page stack loose">
-      <button className="btn ghost" style={{ alignSelf: 'flex-start', paddingInline: 0 }} onClick={() => nav({ name: 'competitions' })}><IconBack />Bütün yarışlar</button>
+      <button className="back-link" onClick={() => nav({ name: 'competitions' })}><IconBack />Bütün yarışlar</button>
       <CompetitionCard c={c} />
       {c.my?.certificateCode && (
         <button className="btn primary block" onClick={() => setCert(c.my!.certificateCode)}><IconDownload />Sertifikatı yüklə (PDF)</button>
       )}
       {podium.length > 0 && c.status === 'finished' && (
-        <section className="podium">
+        <section className="stand" aria-label="Qaliblər">
           {[podium[1], podium[0], podium[2]].map((r) => r && (
-            <div key={r.place} className={`p${r.place}`}>
-              <span className="place">{r.place}</span>
-              <b className="small" style={{ display: 'block', overflow: 'hidden', textOverflow: 'ellipsis' }}>{r.nickname}</b>
-              <span className="tiny muted">{r.pct}% · {duration(r.durationMs)}</span>
+            <div key={r.place} className={`stand-col p${r.place} ${r.me ? 'me' : ''}`}>
+              <Epaulette code={r.rankCode ?? 'gizir'} size={r.place === 1 ? 118 : 94} />
+              <b className="stand-name">{r.nickname}</b>
+              <span className="tiny num">{r.pct}%, {duration(r.durationMs)}</span>
+              <span className="stand-block">{r.place}</span>
             </div>
           ))}
         </section>
@@ -129,12 +134,12 @@ export function CompetitionScreen({ id }: { id: string }) {
         {data.rows.length === 0 ? (
           <div className="card empty">{c.status === 'upcoming' ? 'Yarış başlayanda nəticələr burada görünəcək.' : 'Hələ nəticə yoxdur. İlk sən ol!'}</div>
         ) : (
-          <div className="card flat" style={{ padding: 0 }}>
+          <div className="card table">
             {data.rows.map((r) => (
-              <div key={`${r.place}-${r.nickname}`} className={`st-row ${r.place <= 3 ? 'top' : ''} ${r.me ? 'me' : ''}`}>
-                <span className="place">{r.place}</span>
-                <Epaulette code={r.rankCode ?? 'gizir'} size={26} />
-                <span className="grow" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontWeight: 700 }}>{r.nickname}{r.me ? ' (sən)' : ''}</span>
+              <div key={`${r.place}-${r.nickname}`} className={`table-row ${r.me ? 'me' : ''}`}>
+                <span className="place num">{r.place}</span>
+                <Epaulette code={r.rankCode ?? 'gizir'} size={52} />
+                <b className="grow cut">{r.nickname}{r.me ? ' (sən)' : ''}</b>
                 <span className="small num" style={{ textAlign: 'right' }}><b>{r.pct}%</b><br /><span className="muted">{duration(r.durationMs)}</span></span>
               </div>
             ))}
@@ -203,7 +208,7 @@ export function CertificateCheck({ code: initial }: { code?: string }) {
   useEffect(() => { if (initial) check(initial); }, [initial]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <main className="page no-tabs stack loose">
-      <button className="btn ghost" style={{ alignSelf: 'flex-start', paddingInline: 0 }} onClick={() => nav(me ? { name: 'competitions' } : { name: 'login' })}><IconBack />Geri</button>
+      <button className="back-link" onClick={() => nav(me ? { name: 'settings' } : { name: 'login' })}><IconBack />Geri</button>
       <section className="stack tight">
         <h1>Sertifikatı yoxla</h1>
         <p className="muted">QanunHub yarışlarında verilən sertifikatın kodunu daxil et (məsələn, QH-AB12-CD34).</p>

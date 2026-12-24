@@ -163,7 +163,7 @@ function meDto(ctx: EngineCtx, u: UserRecord, _p?: Progress): MeDto {
     id: u.id, email: u.email, nickname: u.nickname, fullName: u.fullName, role: u.role, category: u.category, subgroup: u.subgroup,
     examDate: u.examDate, dailyGoal: u.dailyGoal, premium, premiumUntil: u.premiumUntil, emailVerified: u.emailVerified,
     xpTotal: u.xpTotal, todayXp: u.today.xp, hearts: heartsDto(u, ctx.now), streak: visibleStreak(u.streak, ctx.now, premium),
-    longestStreak: u.streak.longest, freezesLeft: premium ? u.streak.freezesLeft : 0, rank: rankDto(ctx, u), awards: awardsDto(u),
+    longestStreak: u.streak.longest, activeToday: u.streak.lastDay === dayKey(ctx.now), freezesLeft: premium ? u.streak.freezesLeft : 0, rank: rankDto(ctx, u), awards: awardsDto(u),
   };
 }
 
@@ -194,7 +194,7 @@ export async function getHome(ctx: EngineCtx, userId: string): Promise<HomeDto> 
   const me = meDto(ctx, u, p);
   const cat = u.category;
   if (!cat) {
-    return { me, dueCount: 0, nextLesson: null, readiness: 0, targetPercent: 80, examDaysLeft: null, topicsTotal: 0, topicsPassed: 0, learnedUnits: 0, totalUnits: 0, drillCount: 0 };
+    return { me, dueCount: 0, nextLesson: null, readiness: 0, targetPercent: 80, examDaysLeft: null, topicsTotal: 0, topicsPassed: 0, learnedUnits: 0, totalUnits: 0, drillCount: 0, lessonsToday: 0 };
   }
   const all = ctx.content.unitsForCategory(cat);
   const unitIds = new Set(all.map((x) => x.id));
@@ -217,6 +217,7 @@ export async function getHome(ctx: EngineCtx, userId: string): Promise<HomeDto> 
     learnedUnits: units.filter((x) => isLearned(p.srs.get(x.id), ctx.now)).length,
     totalUnits: units.length,
     drillCount: drillUnits(ctx, u, cat).length,
+    lessonsToday: [...p.lessons.values()].filter((l) => l.completions > 0 && dayKey(l.lastCompletedAt) === dayKey(ctx.now)).length,
   };
 }
 

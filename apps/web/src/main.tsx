@@ -5,10 +5,13 @@ import { App } from './app';
 import { httpApi } from './api/http';
 import type { Api } from './api/types';
 import type { AuthBackend } from './auth/types';
-import { applyTheme, savedTheme } from './screens/Profile';
+import { applyTheme, savedTheme } from './ui/theme';
 import { Splash } from './ui/components';
-import './styles.css';
-
+import './styles/base.css';
+import './styles/app.css';
+import './styles/auth.css';
+import './styles/admin.css';
+import './styles/landing.css';
 
 const theme = savedTheme();
 if (theme !== 'auto') applyTheme(theme);

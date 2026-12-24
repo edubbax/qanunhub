@@ -12,9 +12,7 @@ import { ApiError } from './api/types';
 import type { AuthBackend, AuthUser, Profile } from './auth/types';
 import { isProfileComplete } from './auth/types';
 import { ComingSoonHost, ErrorBox, Splash, ToastHost } from './ui/components';
-import { IconBolt, IconFlame, IconHome, IconMedal, IconPath, IconTrophy, IconUser } from './ui/icons';
-import { LifeStars } from './ui/insignia';
-import logoUrl from './assets/logo.png';
+import { AppFrame } from './ui/frame';
 import { Competitions, CompetitionScreen, CertificateCheck } from './screens/Competitions';
 import { AuthScreen, NewPassword, type AuthMode } from './screens/Auth';
 import { CompleteProfile } from './screens/CompleteProfile';
@@ -23,8 +21,10 @@ import { Home } from './screens/Home';
 import { PathScreen } from './screens/Path';
 import { SessionScreen } from './screens/Session';
 import { Leaderboard } from './screens/Leaderboard';
-import { Weak } from './screens/Weak';
+import { Practice, Weak } from './screens/Practice';
 import { Profile as ProfileScreen } from './screens/Profile';
+import { Ranks } from './screens/Ranks';
+import { Settings } from './screens/Settings';
 import { Premium } from './screens/Premium';
 import { Admin } from './screens/Admin';
 import { Landing } from './screens/Landing';
@@ -35,12 +35,14 @@ export type Route =
   | { name: 'onboarding' } | { name: 'home' } | { name: 'path'; topicId?: string }
   | { name: 'session'; kind: SessionKind; lessonId?: string; topicId?: string; sectionId?: string; competitionId?: string; back?: Route }
   | { name: 'leaderboard' } | { name: 'weak' } | { name: 'profile' } | { name: 'premium' } | { name: 'admin' }
+  | { name: 'practice' } | { name: 'ranks'; code?: string } | { name: 'settings' }
   | { name: 'competitions' } | { name: 'competition'; id: string } | { name: 'certificate'; code?: string } | { name: 'ai' };
 
 const PATHS: Record<string, string> = {
   landing: '/', login: '/giris', register: '/qeydiyyat', forgot: '/sifre-unutdum',
   onboarding: '/baslangic', home: '/bu-gun', path: '/yol', leaderboard: '/reytinq', weak: '/zeif', profile: '/profil',
   premium: '/premium', admin: '/admin', competitions: '/yarislar', certificate: '/sertifikat', ai: '/ai-huquqsunas',
+  practice: '/mesq', ranks: '/rutbeler', settings: '/parametrler',
 };
 const RECOVERY_PATH = '/sifre-yenile';
 
@@ -85,7 +87,8 @@ export function useApp(): Ctx {
 }
 
 const AUTH_ROUTES = new Set(['login', 'register', 'forgot']);
-const TABS = new Set(['home', 'path', 'leaderboard', 'profile', 'weak', 'premium', 'competitions', 'competition']);
+/** Screens inside the frame with the menu; everything else (a lesson, sign-in, the admin panel) takes the whole window. */
+const TABS = new Set(['home', 'path', 'practice', 'leaderboard', 'profile', 'weak', 'premium', 'ranks', 'settings', 'competitions', 'competition']);
 
 /** Where the session stands; 'loading' until the first onAuthStateChange event. */
 type Session = { status: 'loading' } | { status: 'out' } | { status: 'in'; user: AuthUser };
@@ -264,7 +267,10 @@ export function App({ api, auth }: { api: Api; auth: AuthBackend }) {
       case 'path': screen = <PathScreen topicId={route.topicId} />; break;
       case 'session': screen = <SessionScreen key={JSON.stringify(route)} route={route} />; break;
       case 'leaderboard': screen = <Leaderboard />; break;
+      case 'practice': screen = <Practice />; break;
       case 'weak': screen = <Weak />; break;
+      case 'ranks': screen = <Ranks code={route.code} />; break;
+      case 'settings': screen = <Settings />; break;
       case 'profile': screen = <ProfileScreen />; break;
       case 'premium': screen = <Premium />; break;
       case 'admin': screen = <Admin />; break;
@@ -276,54 +282,9 @@ export function App({ api, auth }: { api: Api; auth: AuthBackend }) {
 
   return (
     <AppCtx.Provider value={ctx}>
-      <div className={`shell ${route.name === 'admin' && me ? 'wide' : ''}`}>
-        {chrome && <TopBar />}
-        {screen}
-        {chrome && <TabBar />}
-      </div>
+      {chrome ? <AppFrame>{screen}</AppFrame> : <div className={`shell ${route.name === 'admin' && me ? 'wide' : ''}`}>{screen}</div>}
       <ToastHost />
       <ComingSoonHost />
     </AppCtx.Provider>
-  );
-}
-
-function TopBar() {
-  const { me, nav } = useApp();
-  if (!me) return null;
-  return (
-    <header className="topbar">
-      <button className="brand" onClick={() => nav({ name: 'home' })} aria-label="QanunHub — əsas səhifə">
-        <img src={logoUrl} alt="QanunHub" />
-      </button>
-      <span className="grow" />
-      <span className="stat streak" title="Ardıcıl günlər"><IconFlame />{me.streak}</span>
-      <span className="stat hearts">
-        {me.hearts ? <LifeStars current={me.hearts.current} max={me.hearts.max} size={24} /> : <LifeStars current={3} infinite size={24} />}
-      </span>
-      <span className="stat xp" title="Ümumi XP"><IconBolt />{me.xpTotal}</span>
-    </header>
-  );
-}
-
-function TabBar() {
-  const { route, nav } = useApp();
-  const tabs: { name: Route['name']; label: string; icon: JSX.Element }[] = [
-    { name: 'home', label: 'Bu gün', icon: <IconHome /> },
-    { name: 'path', label: 'Yol', icon: <IconPath /> },
-    { name: 'competitions', label: 'Yarışlar', icon: <IconMedal /> },
-    { name: 'leaderboard', label: 'Reytinq', icon: <IconTrophy /> },
-    { name: 'profile', label: 'Profil', icon: <IconUser /> },
-  ];
-  return (
-    <nav className="tabbar" aria-label="Əsas menyu">
-      <div className="tabbar-inner">
-        {tabs.map((t) => (
-          <button key={t.name} className={`tab ${route.name === t.name || (t.name === 'competitions' && route.name === 'competition') ? 'active' : ''}`} onClick={() => nav({ name: t.name } as Route)} aria-current={route.name === t.name ? 'page' : undefined}>
-            {t.icon}
-            {t.label}
-          </button>
-        ))}
-      </div>
-    </nav>
   );
 }

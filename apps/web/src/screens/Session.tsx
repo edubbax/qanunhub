@@ -8,10 +8,13 @@ import { useApp } from '../app';
 import { ApiError } from '../api/types';
 import { comingSoon, Modal, Progress, Spinner, toast, untilText } from '../ui/components';
 import { AWARDS, ROMAN } from '@qanunhub/core';
+import { buzz, confetti, play } from '../ui/fx';
+import { WeekStrip } from '../ui/standing';
+import { Insignia3D, reducedMotion } from '../ui/viewer';
 import { AiExplainModal } from './Ai';
 import type { AiStatus } from '../api/types';
-import { IconSpark, IconAlert, IconBolt, IconCheck, IconClock, IconFlag, IconFlame, IconInfo, IconShield, IconStar, IconX } from '../ui/icons';
-import { Epaulette, LifeStars, Medal } from '../ui/insignia';
+import { IconSpark, IconAlert, IconCheck, IconClock, IconFlag, IconFlame, IconInfo, IconStar, IconX } from '../ui/icons';
+import { Art, Epaulette, LifeStars, Medal } from '../ui/insignia';
 
 type SessionRoute = Extract<Route, { name: 'session' }>;
 const LETTERS = 'ABCDEFGH';
@@ -32,6 +35,10 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
   const [confirmExit, setConfirmExit] = useState(false);
   const [heartsOut, setHeartsOut] = useState(false);
   const [finishing, setFinishing] = useState(false);
+  const [combo, setCombo] = useState(0);
+  const bestCombo = useRef(0);
+  const started = useRef(Date.now());
+  const elapsed = useRef(0);
   const deadline = useRef<number | null>(null);
 
   useEffect(() => {
@@ -54,6 +61,7 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
     if (!session || finishing) return;
     setFinishing(true);
     try {
+      elapsed.current = Date.now() - started.current;
       const r = await api.complete(session.id);
       setResult(r);
       setPhase('result');
@@ -82,7 +90,10 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
       {phase !== 'result' && (
         <div className="session-top">
           <button className="icon-btn" aria-label="Çıx" onClick={() => setConfirmExit(true)}><IconX /></button>
-          <div className="grow"><Progress value={progress} /></div>
+          <div className={`grow session-bar ${combo >= 3 ? 'hot' : ''}`}>
+            {combo >= 3 && <span className="combo" key={combo}>{combo} ardıcıl düz</span>}
+            <Progress value={progress} tone={combo >= 3 ? 'xp' : undefined} />
+          </div>
           {session.timeLimitSec && <Timer deadline={deadline.current!} onExpire={finish} />}
           {hearts && <span className="stat hearts"><LifeStars current={hearts.current} max={hearts.max} size={24} /></span>}
         </div>
@@ -110,6 +121,13 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
           total={total}
           onAnswered={(res) => {
             if (res.hearts) setHearts(res.hearts);
+            if (res.correct != null) {
+              const c = res.correct ? combo + 1 : 0;
+              setCombo(c);
+              bestCombo.current = Math.max(bestCombo.current, c);
+              play(res.correct ? (c >= 3 && c % 5 === 0 || c === 3 ? 'combo' : 'right') : 'wrong');
+              buzz(res.correct ? 12 : [30, 40, 30]);
+            }
             if (res.appended) setQueue((qq) => [...qq, res.appended!]);
             if (res.heartsOut) setHeartsOut(true);
           }}
@@ -122,14 +140,16 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
       )}
       {phase === 'quiz' && !queue[pos] && <div className="session-body"><Spinner /></div>}
 
-      {phase === 'result' && result && <Result r={result} back={back} cards={session.kind === 'lesson' ? session.cards : []} />}
+      {phase === 'result' && result && <Result r={result} back={back} cards={session.kind === 'lesson' ? session.cards : []} ms={elapsed.current} combo={bestCombo.current} />}
 
       {heartsOut && phase === 'quiz' && (
         <Modal>
-          <div className="row"><LifeStars current={0} size={30} /><h2>Paqonda ulduz qalmadı</h2></div>
+          <div className="stack center" style={{ alignItems: 'center' }}><LifeStars current={0} size={54} /><h2>Paqonda ulduz qalmadı</h2></div>
           <p>Yeni dərslər 4 saat sonra açılacaq. Təkrar ulduz xərcləmir: 10 sualdan 8-ni düzgün cavablandırsan, paqonuna 1 ulduz qayıdır.</p>
-          <button className="btn primary block" onClick={() => { setHeartsOut(false); finish(); }}>Dərsi bitir</button>
-          <button className="btn secondary block" onClick={() => comingSoon('Tükənməyən ulduzlar')}>Premium: ulduzlar tükənmir — tezliklə</button>
+          <div className="actions">
+            <button className="btn primary block" onClick={() => { setHeartsOut(false); finish(); }}>Dərsi bitir</button>
+            <button className="btn ghost block" onClick={() => comingSoon('Tükənməyən ulduzlar')}>Premium: ulduzlar tükənmir, tezliklə</button>
+          </div>
         </Modal>
       )}
 
@@ -137,12 +157,10 @@ export function SessionScreen({ route }: { route: SessionRoute }) {
         <Modal onClose={() => setConfirmExit(false)}>
           <h2>Çıxmaq istəyirsən?</h2>
           <p className="muted">{session.examMode ? 'Verdiyin cavablar nəticəyə sayılacaq, qalan suallar səhv hesablanacaq.' : 'Cavab verdiyin suallar təkrar cədvəlinə düşüb. Dərs bitmiş sayılmayacaq və XP verilməyəcək.'}</p>
-          {session.examMode ? (
-            <button className="btn danger block" onClick={() => { setConfirmExit(false); finish(); }}>Testi bitir</button>
-          ) : (
-            <button className="btn danger block" onClick={() => nav(back)}>Çıx</button>
-          )}
-          <button className="btn secondary block" onClick={() => setConfirmExit(false)}>Davam et</button>
+          <div className="actions">
+            <button className="btn primary block" onClick={() => setConfirmExit(false)}>Davam et</button>
+            <button className="btn ghost block" onClick={() => { if (session.examMode) { setConfirmExit(false); finish(); } else nav(back); }}>{session.examMode ? 'Testi bitir' : 'Çıx'}</button>
+          </div>
         </Modal>
       )}
     </>
@@ -174,15 +192,15 @@ function SessionError({ error, back }: { error: ApiError; back: Route }) {
   const next = typeof error.data?.nextAttemptAt === 'number' ? (error.data.nextAttemptAt as number) : null;
   return (
     <main className="page no-tabs stack loose" style={{ paddingTop: 48 }}>
-        <div className="row" style={{ color: 'var(--xp)' }}>
-          {error.code === 'HEARTS_LOCKED' ? <LifeStars current={0} size={30} /> : <IconAlert />}
+        <div className="stack">
+          {error.code === 'HEARTS_LOCKED' ? <LifeStars current={0} size={64} /> : <Art name="hourglass" size={110} />}
           <h1>{error.code === 'HEARTS_LOCKED' ? 'Ulduzların bitib' : error.code === 'PREMIUM_REQUIRED' ? 'Tezliklə' : 'Başlamaq olmadı'}</h1>
         </div>
         <p>{error.code === 'PREMIUM_REQUIRED' ? 'Bu imkan Premium ilə açılacaq. Premium tezliklə; hazırda Konstitusiya mövzusu hamı üçün açıqdır.' : error.message}</p>
         {lockedUntil && <p className="muted">Ulduzlar {untilText(lockedUntil)} sonra bərpa olunacaq.</p>}
         {next && <p className="muted">Növbəti cəhd {untilText(next)} sonra mümkündür.</p>}
         {error.code === 'HEARTS_LOCKED' && <button className="btn primary block" onClick={() => nav({ name: 'session', kind: 'review', back })}>Təkrar et və ulduz qaytar</button>}
-        {error.code === 'HEARTS_LOCKED' && <button className="btn secondary block" onClick={() => comingSoon('Tükənməyən ulduzlar')}>Premium: ulduzlar tükənmir — tezliklə</button>}
+        {error.code === 'HEARTS_LOCKED' && <button className="btn secondary block" onClick={() => comingSoon('Tükənməyən ulduzlar')}>Premium: ulduzlar tükənmir, tezliklə</button>}
         <button className="btn ghost" onClick={() => nav(back)}>Geri qayıt</button>
     </main>
   );
@@ -197,10 +215,10 @@ function Cards({ title, subtitle, cards, idx, setIdx, onDone }: { title: string;
     <>
       <main className="session-body stack">
         <div className="stack tight">
-          <span className="tiny muted">{subtitle} · izah {idx + 1}/{cards.length}</span>
+          <span className="tiny muted num">{subtitle}, izah {idx + 1} / {cards.length}</span>
           <h2>{title}</h2>
         </div>
-        <article className={`law-card ${c.kind}`}>
+        <article key={c.id} className={`law-card ${c.kind}`}>
           {c.kind === 'qa' ? (
             <>
               <div className="head">{c.title}</div>
@@ -235,7 +253,7 @@ function Cards({ title, subtitle, cards, idx, setIdx, onDone }: { title: string;
         <div className="sheet-inner">
           <div className="row">
             {idx > 0 && <button className="btn secondary" onClick={() => setIdx(idx - 1)}>Geri</button>}
-            <button className="btn primary grow" onClick={next}>{idx + 1 < cards.length ? 'Növbəti' : 'Suallara keç'}</button>
+            <button className="btn primary big grow" onClick={next}>{idx + 1 < cards.length ? 'Növbəti' : 'Suallara keç'}</button>
           </div>
           {idx + 1 < cards.length && <button className="btn ghost small" onClick={onDone}>İzahı keç, suallara başla</button>}
         </div>
@@ -243,6 +261,8 @@ function Cards({ title, subtitle, cards, idx, setIdx, onDone }: { title: string;
     </>
   );
 }
+
+const PRAISE = ['Düzdür', 'Dəqiq cavab', 'Əla', 'Tam doğru', 'Qanunu bilirsən'];
 
 function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: {
   session: SessionDto; q: QuestionDto; index: number; total: number; isLast: boolean;
@@ -264,6 +284,7 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
 
   const toggle = (i: number) => {
     if (res) return;
+    play('tap');
     setSel((s) => (multi ? (s.includes(i) ? s.filter((x) => x !== i) : [...s, i]) : [i]));
   };
 
@@ -307,12 +328,12 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
     <>
       <main className="session-body stack">
         <div className="row between">
-          <span className="tiny muted">{q.requeue ? 'Təkrar · ' : ''}{q.topicTitle} · {index + 1}/{total}</span>
+          <span className="tiny muted num">{q.requeue ? 'Təkrar gələn sual, ' : ''}{q.topicTitle}, {index + 1} / {total}</span>
           {q.points > 1 && <span className="chip xp">{q.points} bal</span>}
         </div>
         {q.format === 'cloze' ? (
           <>
-            <span className="chip num">Rəqəm məşqi · qanunun mətni</span>
+            <span className="chip num">Boşluğu tamamla: qanunun mətni</span>
             <p className="stem cloze"><ClozeStem text={q.stem} /></p>
           </>
         ) : <p className="stem"><DottedStem text={q.stem} /></p>}
@@ -336,7 +357,7 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
       {!res && (
         <div className="sheet">
           <div className="sheet-inner">
-            <button className="btn primary block" disabled={!sel.length || busy} onClick={submit}>
+            <button className="btn primary big block" disabled={!sel.length || busy} onClick={submit}>
               {session.examMode ? (isLast ? 'Cavabla və bitir' : 'Cavabla, növbəti') : 'Yoxla'}
             </button>
           </div>
@@ -345,7 +366,7 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
       {res && (
         <div className={`sheet ${res.correct ? 'right' : 'wrong'}`}>
           <div className="sheet-inner">
-            <div className="verdict">{res.correct ? <><IconCheck />Düzdür!</> : <><IconX />Səhvdir</>}</div>
+            <div className="verdict"><span className="verdict-ico">{res.correct ? <IconCheck /> : <IconX />}</span>{res.correct ? PRAISE[(q.qid + index) % PRAISE.length] : 'Düz cavab yaşıl olandır'}</div>
             {(res.explanation || res.ref || res.source) && (
               <div className="expl stack tight">
                 {res.explanation && <p>{res.explanation}</p>}
@@ -355,10 +376,10 @@ function QuestionView({ session, q, index, total, onAnswered, onNext, isLast }: 
             {aiOn && (
               <button className="btn ghost small" style={{ alignSelf: 'flex-start' }} onClick={() => setAiOpen(true)}><IconSpark />AI ilə izah et</button>
             )}
-            {!res.correct && <p className="small">Bu sual dərsin sonunda yenidən gələcək, sonra 1 və 3 gün sonra təkrarlanacaq.</p>}
+            {!res.correct && <p className="small">Bu sual dərsin sonunda yenidən gələcək, sonra 1 və 3 gün sonra təkrarda çıxacaq.</p>}
             <div className="row">
               <button className="btn secondary" onClick={() => setReport(true)} aria-label="Səhv bildir"><IconFlag /></button>
-              <button className={`btn ${res.correct ? 'ok' : 'danger'} grow`} onClick={onNext}>{isLast ? 'Bitir' : 'Davam et'}</button>
+              <button className={`btn big ${res.correct ? 'ok' : 'danger'} grow`} onClick={onNext}>{isLast ? 'Bitir' : 'Davam et'}</button>
             </div>
           </div>
         </div>
@@ -423,63 +444,62 @@ const LB_NOTES: Partial<Record<CompleteDto['leaderboard'], string>> = {
   banned: 'Hesabın reytinqdə iştirakdan kənarlaşdırılıb.',
 };
 
-function Result({ r, back, cards }: { r: CompleteDto; back: Route; cards: CardDto[] }) {
+/** After the summary the good news comes one screen at a time: the streak, every new award, the new rank. */
+type Moment = { kind: 'streak' } | { kind: 'award'; id: string; title: string; tier: number } | { kind: 'rank' };
+
+function Result({ r, back, cards, ms, combo }: { r: CompleteDto; back: Route; cards: CardDto[]; ms: number; combo: number }) {
   const { nav } = useApp();
+  const moments: Moment[] = [
+    ...(r.streakIncreased ? [{ kind: 'streak' as const }] : []),
+    ...r.awards.map((a) => ({ kind: 'award' as const, ...a })),
+    ...(r.rank.change === 'up' ? [{ kind: 'rank' as const }] : []),
+  ];
+  const [step, setStep] = useState(-1);
+  const good = r.completed && r.passed !== false;
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    if (step === -1) {
+      if (good) { play('done'); confetti(); }
+    } else {
+      play(moments[step].kind === 'streak' ? 'combo' : 'award');
+      buzz([20, 60, 20]);
+      if (moments[step].kind !== 'streak') confetti(110);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [step]);
+  const next = () => (step + 1 < moments.length ? setStep(step + 1) : nav(back));
+  if (step >= 0) return <MomentScreen key={step} m={moments[step]} r={r} onNext={next} />;
+
   const exam = r.kind === 'final' || r.kind === 'mock' || r.kind === 'section' || r.kind === 'competition';
   const mistakes = r.review.filter((x) => !x.correct);
-  const title = !r.completed ? 'Dərs dayandı' : r.kind === 'competition' ? 'Yarış cəhdin qeydə alındı' : exam ? (r.passed ? 'Keçdin!' : 'Keçid balı toplanmadı') : r.kind === 'lesson' ? 'Dərs bitdi!' : r.kind === 'drill' ? 'Məşq bitdi!' : 'Təkrar bitdi!';
+  const title = !r.completed ? 'Dərs dayandı'
+    : r.kind === 'competition' ? 'Yarış cəhdin qeydə alındı'
+      : exam ? (r.passed ? 'Keçdin!' : 'Bu dəfə alınmadı')
+        : r.total > 0 && r.correct === r.total ? 'Səhvsiz bitirdin!'
+          : r.kind === 'lesson' ? 'Dərs bitdi' : r.kind === 'drill' ? 'Məşq bitdi' : 'Təkrar bitdi';
+  const pct = exam ? r.pct : r.total ? Math.round((r.correct / r.total) * 100) : 0;
   return (
-    <main className="page no-tabs stack loose">
-      <section className="result-hero">
-        <span style={{ width: 56, height: 56, color: !r.completed ? 'var(--bad)' : r.passed === false ? 'var(--xp)' : 'var(--ok)' }}>
-          {!r.completed ? <IconAlert /> : r.passed === false ? <IconAlert /> : <IconStar />}
-        </span>
+    <main className="page no-tabs result">
+      <section className={`result-hero ${good ? 'good' : ''}`}>
+        {!r.completed ? <LifeStars current={0} size={72} /> : <Art name={exam ? (good ? 'cup' : 'hourglass') : pct === 100 ? 'target' : 'seal'} size={168} className="stamp" />}
         <h1>{title}</h1>
-        {exam ? (
-          <>
-            <span className="big">{r.pct}%</span>
-            <p className="muted">{r.points} / {r.maxPoints} bal{r.targetPercent != null ? ` · hədəf ${r.targetPercent}%${r.kind === 'mock' ? ' (alt qrupunun keçid faizi)' : ''}` : ''}</p>
-          </>
-        ) : (
-          <p className="muted">İlk cəhddə düzgün: {r.correct} / {r.total}</p>
-        )}
+        {exam
+          ? <p className="muted num">{r.points} / {r.maxPoints} bal{r.targetPercent != null ? `, keçid ${r.targetPercent}%` : ''}</p>
+          : r.completed && <p className="muted num">İlk cəhddə {r.total} sualdan {r.correct}-{suffix(r.correct)} düz{combo >= 3 ? `, ən uzun silsilə ${combo}` : ''}</p>}
       </section>
 
-      <section className="kpi">
-        <div className="card"><b className="row" style={{ gap: 4, color: 'var(--primary)' }}><span style={{ width: 20, display: 'inline-flex' }}><IconBolt /></span>{r.xp}</b><span>XP{r.leaderboardCounted ? ' · reytinqə' : ''}</span></div>
-        <div className="card"><b className="row" style={{ gap: 4, color: 'var(--gold)' }}><span style={{ width: 20, display: 'inline-flex' }}><IconShield /></span>{r.rank.meritDelta > 0 ? '+' : ''}{r.rank.meritDelta}</b><span>xidmət balı</span></div>
-        <div className="card"><b className="row" style={{ gap: 4, color: 'var(--xp)' }}><span style={{ width: 20, display: 'inline-flex' }}><IconFlame /></span>{r.streak}</b><span>{r.streakIncreased ? 'seriya artdı' : 'ardıcıl gün'}</span></div>
+      <section className="tally">
+        <div className="t-xp"><span>XP</span><b className="num">+<CountUp to={r.xp} /></b></div>
+        <div className="t-acc"><span>{exam ? 'Nəticə' : 'Dəqiqlik'}</span><b className="num"><CountUp to={pct} />%</b></div>
+        <div className="t-time"><span>Vaxt</span><b className="num">{clock(ms)}</b></div>
       </section>
+      {r.rank.meritDelta !== 0 && <p className="small muted center num">Xidmət balı: {r.rank.meritDelta > 0 ? '+' : ''}{r.rank.meritDelta}</p>}
 
-      {r.rank.change === 'up' && (
-        <div className="gain">
-          <Epaulette code={r.rank.code} size={56} />
-          <div className="grow stack tight"><b>Təbrik! Yeni rütbə</b><span className="rank-title">{r.rank.title}</span></div>
-        </div>
-      )}
-      {r.rank.change === 'down' && <div className="banner bad"><IconAlert />Rütbən endi: {r.rank.title}. Hər gün məşq edərək geri qaytar.</div>}
-      {r.awards.map((a) => {
-        const def = AWARD_LOOK[a.id] ?? { shape: 'medal' as const, color: 'gold' };
-        return (
-          <div key={a.id} className="gain">
-            <Medal shape={def.shape} color={def.color} tier={a.tier} earned title={a.title} size={56} />
-            <div className="grow stack tight"><b>Yeni təltif</b><span>{a.title} · {ROMAN[a.tier - 1]} dərəcə</span></div>
-          </div>
-        );
-      })}
-      {r.heartEarned && <div className="banner"><IconStar />Paqonuna 1 ulduz qayıtdı.</div>}
-      {!r.completed && <div className="banner bad"><IconAlert /><span>Ulduzlar bitdiyi üçün dərs bitmiş sayılmadı{r.rank.meritDelta < 0 ? ' və xidmət balı azaldı' : ''}. Səhv etdiyin suallar təkrar cədvəlinə düşüb: təkrarda 10 sualdan 8-ni düz cavablandırsan, paqonuna ulduz qayıdır.</span></div>}
-      {LB_NOTES[r.leaderboard] && <div className="banner warn"><IconAlert />{LB_NOTES[r.leaderboard]}</div>}
-      {r.kind === 'mock' && <p className="small muted">Sınaq yalnız qanunvericilik bölməsini (40 tapşırıq) ölçür. Real imtahanda keçid balı dörd fənnin cəmi üzrə hesablanır.</p>}
-
-      {r.kind === 'lesson' && r.completed && cards.some((c) => c.facts?.length) && (
-        <section className="stack">
-          <h2>Dərsin əsas faktları</h2>
-          <aside className="facts">
-            <ul>{cards.flatMap((c) => (c.facts ?? []).map((f, i) => <li key={`${c.id}-${i}`}><Marked text={f} />{c.ref ? <span className="tiny muted"> · {c.ref}</span> : null}</li>))}</ul>
-          </aside>
-        </section>
-      )}
+      {r.rank.change === 'down' && <div className="banner bad"><IconAlert /><span>Rütbən endi: {r.rank.title}. Hər gün məşq edərək geri qaytar.</span></div>}
+      {r.heartEarned && <div className="banner warn"><IconStar /><span>Paqonuna 1 ulduz qayıtdı.</span></div>}
+      {!r.completed && <div className="banner bad"><IconAlert /><span>Ulduzlar bitdiyi üçün dərs bitmiş sayılmadı{r.rank.meritDelta < 0 ? ' və xidmət balı azaldı' : ''}. Səhv etdiyin suallar təkrara düşüb: orada 10 sualdan 8-ni düz cavablandırsan, paqonuna ulduz qayıdır.</span></div>}
+      {LB_NOTES[r.leaderboard] && <div className="banner warn"><IconAlert /><span>{LB_NOTES[r.leaderboard]}</span></div>}
+      {r.kind === 'mock' && <p className="small muted">Sınaq yalnız qanunvericilik bölməsini ölçür. Real imtahanda keçid balı dörd fənnin cəmi üzrə hesablanır.</p>}
 
       {r.review.length > 0 && (exam || mistakes.length > 0) && (
         <section className="stack">
@@ -488,18 +508,85 @@ function Result({ r, back, cards }: { r: CompleteDto; back: Route; cards: CardDt
         </section>
       )}
 
-      <div className="stack">
-        {!r.completed && <button className="btn primary block" onClick={() => nav({ name: 'session', kind: 'review', back })}>Təkrar et və ulduz qaytar</button>}
-        <button className={`btn ${r.completed ? 'primary' : 'secondary'} block`} onClick={() => nav(back)}>Davam et</button>
-        {r.kind === 'lesson' && back.name !== 'path' && <button className="btn ghost" onClick={() => nav({ name: 'path' })}>Öyrənmə yoluna bax</button>}
+      {r.kind === 'lesson' && r.completed && cards.some((c) => c.facts?.length) && (
+        <section className="stack">
+          <h2>Dərsdən yadda qalmalı olan</h2>
+          <aside className="facts">
+            <ul>{cards.flatMap((c) => (c.facts ?? []).map((f, i) => <li key={`${c.id}-${i}`}><Marked text={f} />{c.ref ? <span className="tiny muted"> {c.ref}</span> : null}</li>))}</ul>
+          </aside>
+        </section>
+      )}
+
+      <div className="sheet">
+        <div className="sheet-inner">
+          {!r.completed && <button className="btn primary big block" onClick={() => nav({ name: 'session', kind: 'review', back })}>Təkrar et, ulduz qaytar</button>}
+          <button className={`btn big ${r.completed ? 'primary' : 'secondary'} block`} onClick={next}>Davam et</button>
+        </div>
       </div>
     </main>
   );
 }
 
-const AWARD_LOOK: Record<string, { shape: 'medal' | 'order' | 'badge'; color: string }> = Object.fromEntries(
-  AWARDS.map((a) => [a.id, { shape: a.shape, color: a.color }]),
-);
+function MomentScreen({ m, r, onNext }: { m: Moment; r: CompleteDto; onNext: () => void }) {
+  const def = m.kind === 'award' ? AWARDS.find((a) => a.id === m.id) : null;
+  return (
+    <main className={`moment ${m.kind}`}>
+      {m.kind === 'streak' && (
+        <>
+          <Art name="flame" size={210} className="ignite" />
+          <b className="moment-n num"><CountUp to={r.streak} from={Math.max(0, r.streak - 1)} /></b>
+          <h1>{r.streak === 1 ? 'Seriya başladı' : 'gün ardıcıl'}</h1>
+          <WeekStrip streak={r.streak} activeToday fresh />
+          <p>{r.streak === 1 ? 'Sabah da bir dərs və ya təkrar et, seriya böyüsün.' : 'Bu gün sayıldı. Seriya uzandıqca hər XP daha çox xidmət balı gətirir.'}</p>
+        </>
+      )}
+      {m.kind === 'award' && (
+        <>
+          <p className="moment-tag">Yeni təltif</p>
+          <div className="moment-3d"><Insignia3D reveal subject={{ kind: 'award', id: m.id, tier: m.tier, hangs: def?.shape !== 'badge' }}><Medal id={m.id} tier={m.tier} title={m.title} size={300} /></Insignia3D></div>
+          <h1>{m.title}</h1>
+          <p>{ROMAN[m.tier - 1]} dərəcə. {def ? `${def.rule.replace('{n}', String(def.tiers[m.tier - 1]))}: yerinə yetirildi.` : ''}</p>
+        </>
+      )}
+      {m.kind === 'rank' && (
+        <>
+          <p className="moment-tag">Yeni rütbə</p>
+          <div className="moment-3d"><Insignia3D reveal subject={{ kind: 'rank', code: r.rank.code }}><Epaulette code={r.rank.code} size={330} /></Insignia3D></div>
+          <h1>{r.rank.title}</h1>
+          <p>Bu rütbəni {r.rank.merit} xidmət balı ilə qazandın.</p>
+        </>
+      )}
+      <button className="btn gilt big block" onClick={onNext} autoFocus>Davam et</button>
+    </main>
+  );
+}
+
+function CountUp({ to, from = 0 }: { to: number; from?: number }) {
+  const [v, setV] = useState(() => (reducedMotion() ? to : from));
+  useEffect(() => {
+    if (reducedMotion()) return;
+    let id = 0;
+    const t0 = performance.now() + 250;
+    const run = (now: number) => {
+      const k = Math.max(0, Math.min(1, (now - t0) / 900));
+      setV(Math.round(from + (to - from) * (1 - (1 - k) ** 3)));
+      if (k < 1) id = requestAnimationFrame(run);
+    };
+    id = requestAnimationFrame(run);
+    return () => cancelAnimationFrame(id);
+  }, [to, from]);
+  return <>{v}</>;
+}
+
+const clock = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, '0')}`;
+
+/** Possessive ending after a number read aloud: 1-i, 2-si, 6-sı, 9-u, 10-u. */
+function suffix(n: number): string {
+  if (n === 0) return 'ı';
+  const u: Record<number, string> = { 1: 'i', 2: 'si', 3: 'ü', 4: 'ü', 5: 'i', 6: 'sı', 7: 'si', 8: 'i', 9: 'u' };
+  const t: Record<number, string> = { 1: 'u', 2: 'si', 3: 'u', 4: 'ı', 5: 'si', 6: 'ı', 7: 'i', 8: 'i', 9: 'ı' };
+  return n % 10 ? u[n % 10] : t[Math.floor(n / 10) % 10] ?? 'ü';
+}
 
 function ReviewItem({ x }: { x: ReviewEntryDto }) {
   return (
@@ -513,14 +600,14 @@ function ReviewItem({ x }: { x: ReviewEntryDto }) {
           const given = x.given.includes(i);
           if (!right && !given) return null;
           return (
-            <span key={i} style={{ color: right ? 'var(--ok)' : 'var(--bad)' }}>
-              {right ? '✓' : '✗'} {LETTERS[i]}) {o}{given && !right ? ' (sənin cavabın)' : ''}
+            <span key={i} className={`given ${right ? 'ok' : 'bad'}`}>
+              {right ? <IconCheck /> : <IconX />}<span>{LETTERS[i]}) {o}{given && !right ? ' (sənin cavabın)' : ''}</span>
             </span>
           );
         })}
         {x.given.length === 0 && <span className="muted">Cavab verilməyib</span>}
       </div>
-      {x.explanation && <p className="tiny muted">{x.explanation}{x.ref ? ` · ${x.ref}` : ''}</p>}
+      {x.explanation && <p className="tiny muted">{x.explanation}{x.ref ? ` ${x.ref}` : ''}</p>}
     </article>
   );
 }
@@ -536,21 +623,21 @@ function LessonIntro({ session, onStart, onSkip }: { session: SessionDto; onStar
   return (
     <>
       <main className="session-body stack loose">
-        <div className="stack tight">
-          <span className="tiny muted">{session.subtitle}</span>
+        <header className="intro-head">
+          <Art name="book" size={128} />
+          <span className="small muted">{session.subtitle}</span>
           <h1>{session.title}</h1>
-          <p className="muted">Təxminən {minutes} dəqiqə</p>
-        </div>
+          <span className="chip num">Təxminən {minutes} dəqiqə</span>
+        </header>
         <ol className="lesson-steps">
-          <li><b>Öyrən</b><span>{law.length} maddə{facts ? ` · ${facts} əsas fakt` : ''}{hot ? (hot === law.length ? ' · hamısı imtahanda tez-tez soruşulur' : ` · imtahanda tez-tez soruşulan: ${hot}`) : ''}</span></li>
-          <li><b>Yoxla</b><span>{session.questions.length} sual{drills ? `, onlardan ${drills}-i qanunun mətnindən rəqəm məşqi` : ''}</span></li>
-          <li><b>Yekun</b><span>Əsas faktlar və səhv etdiyin suallar qanunun sözləri ilə</span></li>
+          <li><b>Öyrən</b><span>{law.length} maddə{facts ? `, ${facts} əsas fakt` : ''}{hot ? (hot === law.length ? '. Hamısı imtahanda tez-tez soruşulur' : `. ${hot} maddə imtahanda tez-tez soruşulur`) : ''}</span></li>
+          <li><b>Yoxla</b><span>{session.questions.length} sual{drills ? `, ${drills} sualda qanunun mətnindəki boşluğu tamamlayırsan` : ''}</span></li>
+          <li><b>Yekun</b><span>Əsas faktlar və səhvlərin qanunun sözləri ilə</span></li>
         </ol>
-        <p className="small muted">Qanunun mətnində rəqəmlər, müddətlər, orqanlar və qadağalar rənglə seçilir — imtahanda ən çox onlar soruşulur.</p>
       </main>
       <div className="sheet">
         <div className="sheet-inner">
-          <button className="btn primary block" onClick={onStart}>Başla</button>
+          <button className="btn primary big block" onClick={onStart}>Başla</button>
           <button className="btn ghost small" onClick={onSkip}>Mətni bilirəm, suallara keç</button>
         </div>
       </div>
@@ -562,7 +649,7 @@ function HeatBadge({ heat, count }: { heat: number; count: number }) {
   return (
     <span className={`heat h${heat}`} title={`Bu mətnə aid ${count} imtahan sualı var`}>
       <span style={{ width: 16, display: 'inline-flex' }}><IconFlame /></span>
-      {heat >= 3 ? 'İmtahanın sevimlisi' : 'İmtahanda tez-tez soruşulur'} · {count} sual
+      {heat >= 3 ? 'İmtahanın sevimlisi' : 'İmtahanda tez-tez soruşulur'}: {count} sual
     </span>
   );
 }

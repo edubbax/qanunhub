@@ -56,6 +56,7 @@ export interface MeDto {
   hearts: HeartsDto | null;   // null for premium learners
   streak: number;
   longestStreak: number;
+  activeToday: boolean;       // the streak already counts today
   freezesLeft: number;
   rank: RankDto;
   awards: AwardDto[];
@@ -73,6 +74,7 @@ export interface HomeDto {
   learnedUnits: number;
   totalUnits: number;
   drillCount: number;         // number drills open to the learner
+  lessonsToday: number;       // different lessons finished today
 }
 
 export type LessonState = 'locked' | 'available' | 'done';

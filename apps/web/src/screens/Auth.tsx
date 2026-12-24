@@ -6,7 +6,7 @@ import { validateCredentials } from '../auth/types';
 import { toast } from '../ui/components';
 import { Field, FormError, PasswordField, PasswordStrength, SubmitButton } from '../ui/form';
 import { IconBack, IconKey, IconLock, IconMail } from '../ui/icons';
-import logoUrl from '../assets/logo.png';
+import { Logo } from '../ui/logo';
 
 export type AuthMode = 'login' | 'register' | 'forgot';
 
@@ -33,7 +33,7 @@ export function AuthLayout({ children, footer, wide = false }: { children: React
   return (
     <main className="auth-page">
       <div className={`auth-wrap ${wide ? 'wide' : ''}`}>
-        <img className="auth-logo" src={logoUrl} alt="QanunHub" />
+        <Logo className="auth-logo" />
         <section className="auth-card">{children}</section>
         {footer && <footer className="auth-footer">{footer}</footer>}
       </div>

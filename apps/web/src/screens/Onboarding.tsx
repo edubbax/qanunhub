@@ -45,7 +45,7 @@ export function Onboarding() {
   const today = new Date().toISOString().slice(0, 10);
   return (
     <main className="page no-tabs stack loose">
-      <div className="steps" aria-hidden="true">{[0, 1, 2].map((i) => <span key={i} className={i <= step ? 'on' : ''} />)}</div>
+      <div className="track" aria-hidden="true">{[0, 1, 2].map((i) => <span key={i} className={i <= step ? 'on' : ''} />)}</div>
 
       {step === 0 && (
         <section className="stack">
@@ -65,7 +65,7 @@ export function Onboarding() {
               </button>
             );
           })}
-          <button className="btn primary block" disabled={!category} onClick={() => setStep(1)}>Davam et</button>
+          <button className="btn primary big block" disabled={!category} onClick={() => setStep(1)}>Davam et</button>
         </section>
       )}
 
@@ -103,10 +103,10 @@ export function Onboarding() {
           </div>
           <div className="field">
             <label>Gündəlik hədəf</label>
-            <div className="seg" role="group" aria-label="Gündəlik hədəf">
+            <div className="seg wide" role="group" aria-label="Gündəlik hədəf">
               {[10, 15, 20, 30].map((m) => <button key={m} type="button" className={dailyGoal === m ? 'on' : ''} onClick={() => setDailyGoal(m)}>{m} dəq</button>)}
             </div>
-            <span className="hint">Hədəfi istənilən vaxt profildə dəyişə bilərsən.</span>
+            <span className="hint">Hədəfi istənilən vaxt parametrlərdə dəyişə bilərsən.</span>
           </div>
           {error && <div className="banner bad" role="alert">{error}</div>}
           <div className="row">

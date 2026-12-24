@@ -1,4 +1,4 @@
-import logoUrl from '../assets/logo.png';
+import { Logo } from './logo';
 import type { ReactNode } from 'react';
 import { useEffect, useState } from 'react';
 
@@ -10,7 +10,7 @@ export function Spinner() {
 export function Splash() {
   return (
     <div className="splash" role="status" aria-label="Yüklənir">
-      <img src={logoUrl} alt="" />
+      <Logo />
       <span className="splash-bar"><span /></span>
     </div>
   );

@@ -1,5 +1,5 @@
 // Minimal service worker: caches the app shell so the PWA opens offline; API calls always go to the network.
-const CACHE = 'qanunhub-shell-v1';
+const CACHE = 'qanunhub-shell-v2';
 const SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/favicon.png'];
 
 self.addEventListener('install', (e) => {

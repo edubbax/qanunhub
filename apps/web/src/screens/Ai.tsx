@@ -5,7 +5,8 @@ import { useApp } from '../app';
 import type { AiAnswer, AiItem, AiStatus } from '../api/types';
 import { ApiError } from '../api/types';
 import { Modal, Spinner } from '../ui/components';
-import { IconSpark, IconX } from '../ui/icons';
+import { IconBack, IconSpark, IconX } from '../ui/icons';
+import { Art } from '../ui/insignia';
 
 const EXAMPLES = [
   'Milli Məclisin səlahiyyət müddəti neçə ildir?',
@@ -63,17 +64,21 @@ export function AiScreen() {
 
   return (
     <main className="page no-tabs stack ai-page">
-      <div className="row">
-        <button className="btn ghost small" onClick={back} aria-label="Geri"><IconX /></button>
-        <h1 className="grow" style={{ fontSize: 22, margin: 0 }}>AI Hüquqşünas</h1>
-        {status?.enabled && <span className="chip">{status.remaining}/{status.limit} sual</span>}
+      <div className="row between">
+        <button className="back-link" onClick={back}><IconBack />Geri</button>
+        {status?.enabled && <span className="chip num">{status.remaining} / {status.limit} sual</span>}
       </div>
-      <p className="small muted">Dövlət qulluğu imtahanı proqramındakı qanunlar haqqında sual ver. Cavab qanunun mətninə əsaslanır və maddə göstərilir.</p>
+      {turns.length === 0 && (
+        <header className="ai-head">
+          <Art name="ai" size={124} />
+          <h1>AI Hüquqşünas</h1>
+          <p className="muted">İmtahan proqramındakı qanunlar haqqında soruş. Cavab qanunun mətninə əsaslanır və maddəsi göstərilir.</p>
+        </header>
+      )}
 
       {!status ? <Spinner /> : !status.enabled ? (
-        <div className="card stack">
-          <b className="ai-title"><IconSpark />Tezliklə</b>
-          <p className="small">AI Hüquqşünas hazırlanır və tezliklə hamı üçün açılacaq.</p>
+        <div className="card center">
+          <p>AI Hüquqşünas hazırlanır. Tezliklə hamı üçün açılacaq.</p>
         </div>
       ) : (
         <>
@@ -93,7 +98,7 @@ export function AiScreen() {
             <div ref={end} />
           </div>
           {status.remaining === 0 && !status.signedIn && (
-            <button className="btn secondary" onClick={() => nav({ name: 'register' })}>Qeydiyyatdan keç — daha çox sual</button>
+            <button className="btn secondary" onClick={() => nav({ name: 'register' })}>Qeydiyyatdan keç, daha çox sual ver</button>
           )}
           <form className="ai-input row" onSubmit={(e) => { e.preventDefault(); ask(text); }}>
             <textarea className="grow" rows={2} maxLength={1000} value={text} placeholder="Sualını yaz…" onChange={(e) => setText(e.target.value)}

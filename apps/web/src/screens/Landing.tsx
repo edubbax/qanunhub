@@ -1,15 +1,16 @@
 // The public front page: what QanunHub is, how a lesson works, why it sticks, and a way in.
 // Shown at "/" to visitors who are not signed in; signed-in learners go straight to the app.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import logoUrl from '../assets/logo.png';
+import { AWARDS } from '@qanunhub/core';
 import homeShot from '../assets/landing/home.webp';
-import cardShot from '../assets/landing/m-card.webp';
-import clozeShot from '../assets/landing/cloze-ok.webp';
+import cardShot from '../assets/landing/card.webp';
+import answerShot from '../assets/landing/answer.webp';
 import millinetBadge from '../assets/landing/millinet.webp';
 import pathShot from '../assets/landing/path.webp';
-import recapShot from '../assets/landing/m-recap.webp';
-import { IconBook, IconCheck, IconClock, IconExam, IconFlame, IconMedal, IconRepeat, IconShield, IconTarget, IconTrophy, IconUsers } from '../ui/icons';
-import { Epaulette } from '../ui/insignia';
+import resultShot from '../assets/landing/result.webp';
+import { IconCheck } from '../ui/icons';
+import { Art, Epaulette, Medal, type ArtIcon } from '../ui/insignia';
+import { Logo } from '../ui/logo';
 import { useApp } from '../app';
 
 interface Props {
@@ -25,12 +26,11 @@ function Phone({ src, alt, className = '' }: { src: string; alt: string; classNa
   );
 }
 
-function Section({ id, eyebrow, title, lead, children, tone }: { id?: string; eyebrow: string; title: ReactNode; lead?: ReactNode; children: ReactNode; tone?: 'dark' | 'soft' }) {
+function Section({ id, title, lead, children, tone }: { id?: string; title: string; lead?: string; children: ReactNode; tone?: 'dark' | 'white' }) {
   return (
     <section id={id} className={`lp-section ${tone ? `lp-${tone}` : ''}`}>
       <div className="lp-inner">
         <div className="lp-head">
-          <span className="lp-eyebrow">{eyebrow}</span>
           <h2>{title}</h2>
           {lead && <p className="lp-lead">{lead}</p>}
         </div>
@@ -40,21 +40,21 @@ function Section({ id, eyebrow, title, lead, children, tone }: { id?: string; ey
   );
 }
 
-const STATS: [string, string][] = [['18', 'qanun və məcəllə'], ['384', 'qısa dərs'], ['1 867', 'izah kartı'], ['3 700+', 'yoxlanılmış sual']];
+const STATS: [string, string][] = [['18', 'qanun və məcəllə'], ['384', 'qısa dərs'], ['1 872', 'izah kartı'], ['3 700+', 'yoxlanılmış sual']];
 
-const STEPS: { n: string; title: string; text: string; shot: string; alt: string }[] = [
-  { n: '1', title: 'Öyrən', text: 'Qanunun öz mətni qısa kartlarda. Müddətlər, orqanlar və qadağalar rənglə seçilir, imtahanın ən çox soruşduğu maddələr nişanlanır.', shot: cardShot, alt: 'İzah kartı: Maddə 97' },
-  { n: '2', title: 'Yoxla', text: 'Hər dərsin sonunda test sualları və qanunun öz cümləsindən rəqəm məşqi. Səhv etdiyin sual dərsin sonunda yenidən gəlir.', shot: clozeShot, alt: 'Rəqəm məşqi: düzgün cavab' },
-  { n: '3', title: 'Yadda saxla', text: 'Yekunda dərsin əsas faktları və səhvlərin qanunun sözləri ilə. Sonra sistem həmin sualları vaxtında təkrara gətirir.', shot: recapShot, alt: 'Dərsin yekunu' },
+const STEPS: { title: string; text: string; shot: string; alt: string }[] = [
+  { title: 'Öyrən', text: 'Qanunun öz mətni qısa kartlarda. Müddətlər, orqanlar və qadağalar rənglə seçilir, imtahanda çox soruşulan maddələr nişanlanır.', shot: cardShot, alt: 'İzah kartı: Konstitusiyanın 1-ci maddəsi' },
+  { title: 'Yoxla', text: 'Dərhal test sualı. Cavabın altında qanunun həmin cümləsi yazılır, səhv etdiyin sual dərsin sonunda yenidən gəlir.', shot: answerShot, alt: 'Düz cavab və qanundan sitat' },
+  { title: 'Yadda saxla', text: 'Yekunda səhvlərin izahı qalır. Sonra həmin suallar 1, 3 və 7 gün sonra, unudulmağa başlayanda təkrara qayıdır.', shot: resultShot, alt: 'Dərsin yekunu' },
 ];
 
-const FEATURES: { icon: ReactNode; title: string; text: string }[] = [
-  { icon: <IconRepeat />, title: 'Aralıqlı təkrar', text: 'Sual unudulmağa başlayanda yenidən qarşına çıxır: 10 dəqiqə, 1 gün, 3 gün, 7 gün… İmtahan tarixini yazsan, plan ona uyğunlaşır.' },
-  { icon: <IconTarget />, title: 'Rəqəmlər və müddətlər', text: '«14 gün», «83 səs», «24 saat» — imtahanda ən çox çaşdıran rəqəmlərə ayrıca məşq.' },
-  { icon: <IconExam />, title: 'Real formatda sınaq', text: 'Bölmə testi, mövzu final testi və vaxt sayğaclı sınaq imtahanı: 40 tapşırıq, 50 dəqiqə.' },
-  { icon: <IconFlame />, title: 'Gündəlik seriya', text: 'Gündə 10–20 dəqiqə. Ardıcıl günlər seriya yaradır, ayda iki «dondurma» onu qoruyur.' },
-  { icon: <IconUsers />, title: 'Reytinq və yarışlar', text: 'Həftəlik və aylıq lövhə, eyni suallarla yarışlar və qaliblərə yoxlanıla bilən PDF sertifikat.' },
-  { icon: <IconShield />, title: 'Etibarlı məzmun', text: 'Cavab açarları qanunun mətni ilə yoxlanılıb, şübhəli suallar çıxarılıb. «Sualda səhv var» düyməsi həmişə açıqdır.' },
+const FEATURES: { art: ArtIcon; title: string; text: string }[] = [
+  { art: 'hourglass', title: 'Aralıqlı təkrar', text: 'Sual unudulmağa başlayanda yenidən qarşına çıxır. İmtahan tarixini yazsan, plan ona uyğunlaşır.' },
+  { art: 'number', title: 'Rəqəmlər və müddətlər', text: '«14 gün», «83 səs», «24 saat»: imtahanda ən çox çaşdıran rəqəmlərə ayrıca məşq.' },
+  { art: 'clock', title: 'Sınaq imtahanı', text: 'Bölmə testi, mövzunun final testi və vaxt sayğacı ilə 40 tapşırıqlıq sınaq.' },
+  { art: 'flame', title: 'Gündəlik seriya', text: 'Gündə 10–20 dəqiqə. Hər məşq günü alovu bir gün də yanar saxlayır.' },
+  { art: 'cup', title: 'Reytinq və yarışlar', text: 'Həftəlik və aylıq lövhə, eyni suallarla yarışlar, qaliblərə yoxlanıla bilən PDF sertifikat.' },
+  { art: 'scales', title: 'Yoxlanılmış məzmun', text: 'Cavablar qanunun mətni ilə tutuşdurulub. Hər sualda «Sualda səhv var» düyməsi açıqdır.' },
 ];
 
 const RANKS: [string, string][] = [
@@ -62,7 +62,6 @@ const RANKS: [string, string][] = [
   ['mayor', 'Mayor'], ['pl', 'Polkovnik-leytenant'], ['polkovnik', 'Polkovnik'], ['gm', 'General-mayor'], ['gl', 'General-leytenant'],
   ['gp', 'General-polkovnik'], ['og', 'Ordu generalı'],
 ];
-
 
 // The MilliNet ad banner. The partner's script is loaded inside a sandboxed iframe (no same-origin access), so it
 // can run but cannot read the learner's session. The frame reports its content height so it fits the banner.
@@ -96,7 +95,7 @@ function MilliNetBanner() {
     <aside className={`lp-ad ${height > 0 || fallback ? 'on' : ''}`} aria-label="MilliNet 2026">
       {fallback && height === 0 && (
         <a className="lp-millinet" href="http://millinet.az/site.php?id=842" target="_blank" rel="noopener noreferrer">
-          <img src={millinetBadge} alt="MilliNet 2026 — Milli İnternet Mükafatı. İştirakçı" width={200} height={103} loading="lazy" />
+          <img src={millinetBadge} alt="MilliNet 2026, Milli İnternet Mükafatı. İştirakçı" width={200} height={103} loading="lazy" />
         </a>
       )}
       <iframe
@@ -117,7 +116,7 @@ export function Landing({ onStart, onLogin }: Props) {
     <div className="lp">
       <header className="lp-nav">
         <div className="lp-inner lp-nav-row">
-          <a href="/" className="lp-brand" aria-label="QanunHub"><img src={logoUrl} alt="QanunHub" /></a>
+          <a href="/" className="lp-brand" aria-label="QanunHub"><Logo /></a>
           <nav className="lp-links" aria-label="Bölmələr">
             <a href="#nece-isleyir" onClick={go('nece-isleyir')}>Necə işləyir</a>
             <a href="#imkanlar" onClick={go('imkanlar')}>İmkanlar</a>
@@ -132,118 +131,109 @@ export function Landing({ onStart, onLogin }: Props) {
       </header>
 
       <section className="lp-hero">
-        <div className="lp-arc lp-arc-1" aria-hidden />
-        <div className="lp-arc lp-arc-2" aria-hidden />
         <div className="lp-inner lp-hero-grid">
           <div className="lp-hero-copy">
-            <span className="lp-eyebrow lp-gold">Dövlət qulluğuna qəbul imtahanı · «Qanunvericilik» fənni</span>
-            <h1>Qanunları əzbərləmə.<br /><em>Anla, yadda saxla, keç.</em></h1>
+            <h1>Qanunları əzbərləmə. Anla və yadda saxla.</h1>
             <p className="lp-lead">
-              QanunHub imtahanın qanunvericilik bölməsinə telefonda hazırlıqdır: qanunun öz mətnindən qısa dərslər,
-              unutmağa qoymayan təkrar və real formatda sınaq imtahanı. Gündə 15 dəqiqə kifayətdir.
+              Dövlət qulluğuna qəbul imtahanının qanunvericilik bölməsinə telefonda hazırlıq. Qanunun öz mətnindən qısa dərslər, gündə 15 dəqiqə.
             </p>
             <div className="lp-cta-row">
-              <button className="btn lp-btn-light" onClick={onStart}>Pulsuz başla</button>
-              <button className="btn lp-btn-outline" onClick={onLogin}>Hesabım var</button>
+              <button className="btn gilt big" onClick={onStart}>Pulsuz başla</button>
+              <button className="btn lp-btn-outline big" onClick={() => nav({ name: 'ai' })}>AI-dan soruş</button>
             </div>
-            <p className="lp-note"><IconCheck /> Konstitusiya dərsləri pulsuzdur · kart tələb olunmur</p>
-            <button className="btn lp-btn-outline" style={{ alignSelf: 'flex-start' }} onClick={() => nav({ name: 'ai' })}>Qanun haqqında AI-dan soruş — qeydiyyatsız</button>
-            <div className="lp-stats">
-              {STATS.map(([n, l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}
-            </div>
+            <p className="lp-note"><IconCheck />Konstitusiya dərsləri pulsuzdur, kart tələb olunmur</p>
           </div>
           <div className="lp-hero-art" aria-hidden>
-            <Phone src={pathShot} alt="" className="lp-ph-left" />
-            <Phone src={homeShot} alt="" className="lp-ph-mid" />
-            <Phone src={clozeShot} alt="" className="lp-ph-right" />
+            <span className="lp-float lp-f1"><Epaulette code="og" size={300} /></span>
+            <span className="lp-float lp-f2"><Medal id="mock90" tier={2} size={210} title="" /></span>
+            <Phone src={homeShot} alt="" />
+            <span className="lp-float lp-f3"><Medal id="streak" tier={3} size={190} title="" /></span>
           </div>
+        </div>
+        <div className="lp-inner lp-stats">
+          {STATS.map(([n, l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}
         </div>
       </section>
 
-      <Section eyebrow="Tanış gəlir?" title={<>Qanunu oxuyursan, amma <em>yadda qalmır</em></>} tone="soft">
-        <div className="lp-grid3">
-          <div className="lp-card"><span className="lp-ic"><IconBook /></span><h3>Həcm çox böyükdür</h3><p>18 qanun və məcəllə, yüzlərlə maddə — hamısı bir imtahanda.</p></div>
-          <div className="lp-card"><span className="lp-ic"><IconTarget /></span><h3>Rəqəmlər qarışır</h3><p>Müddətlər, səs sayları, faizlər — imtahanın ən sevdiyi tələ.</p></div>
-          <div className="lp-card"><span className="lp-ic"><IconClock /></span><h3>Tez unudulur</h3><p>Bir dəfə oxunan mətnin böyük hissəsi bir neçə gündə yaddan çıxır.</p></div>
-        </div>
-      </Section>
-
-      <Section id="nece-isleyir" eyebrow="Necə işləyir" title={<>Bir dərs — <em>10 dəqiqə</em></>} lead="Hər dərs 3–5 maddədir. Oxuduğun mətn dərhal yoxlanır, sonunda isə yalnız yadda saxlamalı olduğun qalır.">
-        <div className="lp-steps">
+      <Section id="nece-isleyir" title="Bir dərs, 10 dəqiqə" lead="Hər dərs 3–5 maddədir. Oxuduğun mətn dərhal yoxlanır, sonda yalnız yadda saxlamalı olduğun qalır.">
+        <ol className="lp-steps">
           {STEPS.map((s) => (
-            <article key={s.n} className="lp-step">
-              <div className="lp-step-text"><span className="lp-num">{s.n}</span><div><h3>{s.title}</h3><p>{s.text}</p></div></div>
+            <li key={s.title} className="lp-step">
               <Phone src={s.shot} alt={s.alt} />
-            </article>
+              <h3>{s.title}</h3><p>{s.text}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      <Section title="Gizirdən Ordu generalına" lead="Hər düz cavab xidmət balı gətirir, bal yığıldıqca paqon dəyişir. Uzun fasilə versən, rütbə enə bilər." tone="dark">
+        <div className="lp-ranks" role="list" tabIndex={0} aria-label="Rütbələr">
+          {RANKS.map(([code, title]) => (
+            <div key={code} className="lp-rank" role="listitem"><Epaulette code={code} size={196} /><span>{title}</span></div>
+          ))}
+        </div>
+        <p className="lp-foot-note">Hamı Gizir rütbəsindən başlayır. Zabit rütbələri Premium ilə tezliklə açılacaq.</p>
+      </Section>
+
+      <Section title="12 təltif, 3 dərəcəyə qədər" lead="Dərslər, dəqiqlik, seriya və yarışlar üçün. Hər təltif profilindəki vitrində asılır, barmağınla fırlada bilərsən.">
+        <div className="cabinet lp-cabinet">
+          {AWARDS.map((a, i) => (
+            <div key={a.id} className="slot got">
+              <span className="slot-pic"><Medal id={a.id} tier={Math.min((i % 3) + 1, a.tiers.length)} size={a.shape === 'badge' ? 112 : 134} title="" /></span>
+              <b>{a.title}</b>
+            </div>
           ))}
         </div>
       </Section>
 
-      <Section id="imkanlar" eyebrow="İmkanlar" title={<>Öyrəndiyini <em>unutmağa qoymur</em></>} tone="soft">
-        <div className="lp-grid3">
+      <Section id="imkanlar" title="Öyrəndiyin yadda qalsın deyə" tone="white">
+        <div className="lp-features">
           {FEATURES.map((f) => (
-            <div key={f.title} className="lp-card"><span className="lp-ic">{f.icon}</span><h3>{f.title}</h3><p>{f.text}</p></div>
+            <div key={f.title} className="lp-feature"><Art name={f.art} size={84} /><div><h3>{f.title}</h3><p>{f.text}</p></div></div>
           ))}
         </div>
       </Section>
 
-      <Section eyebrow="Motivasiya" title={<>Gizirdən <em>Ordu generalına</em></>} lead="Hər düz cavab və hər gün xidmət balı qazandırır. Bal yığıldıqca paqondakı ulduzlar artır; uzun fasilə versən, rütbə enə bilər — necə ki, xidmətdə.">
-        <div className="lp-ranks" role="list">
-          {RANKS.map(([code, title], i) => (
-            <div key={code} className={`lp-rank ${i === 0 ? 'cur' : ''}`} role="listitem">
-              <Epaulette code={code} size={92} />
-              <span>{title}</span>
-            </div>
-          ))}
+      <Section id="imtahan" title="Real imtahan formatında yoxla" lead="Hər mövzu addım-addım bağlanır. Sınaq imtahanı kateqoriyanın real formatını və alt qrupunun keçid faizini təkrarlayır.">
+        <div className="lp-exam">
+          <ol className="lp-flow">
+            {[
+              ['Dərslər', '3–5 maddə, izah kartları. Cəmi 21 mövzu, 71 bölmə.'],
+              ['Bölmə testi', '10 sual, keçid 80%.'],
+              ['Mövzunun final testi', '20 sual, keçid 80%.'],
+              ['Sınaq imtahanı', '40 tapşırıq, 50 dəqiqə.'],
+            ].map(([t, x]) => <li key={t}><h3>{t}</h3><p>{x}</p></li>)}
+          </ol>
+          <Phone src={pathShot} alt="Mövzunun dərs yolu" />
+          <dl className="lp-formats">
+            <div><dt>AB və BA</dt><dd>48 bal</dd><p>32 qapalı və 8 açıq tapşırıq</p></div>
+            <div><dt>AC və BB</dt><dd>40 bal</dd><p>40 qapalı tapşırıq</p></div>
+            <div><dt>Keçid</dt><dd>65–85%</dd><p>alt qrupdan asılıdır</p></div>
+          </dl>
         </div>
-        <div className="lp-split">
-          <div className="lp-card lp-row"><span className="lp-ic"><IconMedal /></span><div><h3>12 təltif, 3 dərəcə</h3><p>Təlim nişanı, Dəqiq atıcı, Mövzu medalı, Dəmir iradə, Sınaq qəhrəmanı, Yarış qalibi…</p></div></div>
-          <div className="lp-card lp-row"><span className="lp-ic"><IconTrophy /></span><div><h3>Həftəlik reytinq</h3><p>Ümumi və öz kateqoriyan üzrə lövhə. Botvari sürətli cavablar sayılmır.</p></div></div>
-        </div>
-        <p className="lp-foot-note">Hamı Gizir rütbəsindən başlayır · zabit rütbələri Premium ilə açılacaq — tezliklə</p>
-      </Section>
-
-      <Section id="imtahan" eyebrow="İmtahana hazırlıq" title={<>Real imtahan <em>formatında</em> yoxla</>} lead="Hər mövzu addım-addım bağlanır: dərslərdən sonra bölmə testi, sonra final testi. Sınaq imtahanı kateqoriyanın real formatını və alt qrupunun keçid faizini təkrarlayır." tone="dark">
-        <div className="lp-flow">
-          {[
-            ['Dərslər', '3–5 maddə, izah kartları', ['21 mövzu', '71 bölmə']],
-            ['Bölmə testi', 'rəsmi mənbə sualları', ['10 sual', 'keçid 80%']],
-            ['Mövzu final testi', 'bütün mövzu üzrə', ['20 sual', 'keçid 80%']],
-            ['Sınaq imtahanı', 'vaxt sayğacı ilə', ['40 tapşırıq', '50 dəqiqə']],
-          ].map(([t, s, k], i) => (
-            <div key={t as string} className={`lp-flow-step ${i === 3 ? 'fin' : ''}`}>
-              <span className="lp-flow-n">{i + 1}</span>
-              <h3>{t}</h3><p>{s}</p>
-              <div className="lp-chips">{(k as string[]).map((c) => <span key={c}>{c}</span>)}</div>
-            </div>
-          ))}
-        </div>
-        <div className="lp-formats">
-          <div className="lp-fmt"><div className="lp-cats"><span>AB</span><span>BA</span></div><b>48 <small>bal</small></b><p>32 qapalı + 8 açıq tapşırıq</p></div>
-          <div className="lp-fmt"><div className="lp-cats"><span>AC</span><span>BB</span></div><b>40 <small>bal</small></b><p>40 qapalı tapşırıq</p></div>
-          <div className="lp-fmt"><div className="lp-cats"><span>%</span></div><b>65–85%</b><p>alt qrupuna görə keçid faizi</p></div>
-        </div>
-        <p className="lp-foot-note">Hazırda AC, BA və BB kateqoriyaları açıqdır · AB — tezliklə</p>
+        <p className="lp-foot-note">Hazırda AC, BA və BB kateqoriyaları açıqdır. AB tezliklə.</p>
       </Section>
 
       <section className="lp-final">
-        <div className="lp-inner lp-final-box">
-          <img src={logoUrl} alt="" className="lp-final-logo" />
-          <h2>Bu gün başla.</h2>
-          <p>Konstitusiya dərsləri pulsuzdur. Qeydiyyat bir dəqiqə çəkir.</p>
-          <div className="lp-cta-row center">
-            <button className="btn lp-btn-light" onClick={onStart}>Pulsuz başla</button>
-            <button className="btn lp-btn-outline" onClick={onLogin}>Daxil ol</button>
+        <div className="lp-inner">
+          <div className="plate lp-final-box">
+            <Art name="book" size={150} />
+            <h2>Birinci dərs səni gözləyir</h2>
+            <p>Qeydiyyat bir dəqiqə çəkir, Konstitusiya mövzusu tam pulsuzdur.</p>
+            <div className="lp-cta-row center">
+              <button className="btn gilt big" onClick={onStart}>Pulsuz başla</button>
+              <button className="btn lp-btn-outline big" onClick={onLogin}>Hesabım var</button>
+            </div>
           </div>
         </div>
       </section>
 
       <footer className="lp-footer">
         <div className="lp-inner lp-footer-row">
-          <img src={logoUrl} alt="QanunHub" className="lp-footer-logo" />
+          <Logo className="lp-footer-logo" />
           <MilliNetBanner />
           <p className="lp-founder">Təsisçi - Ömər Heydər</p>
-          <p className="lp-small">© {new Date().getFullYear()} QanunHub · Qanunların rəsmi mətni: e-qanun.az</p>
+          <p className="lp-small">© {new Date().getFullYear()} QanunHub. Qanunların rəsmi mətni: e-qanun.az</p>
         </div>
       </footer>
     </div>

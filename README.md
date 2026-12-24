@@ -14,6 +14,7 @@ apps/server        Hono + Postgres API: Supabase access token-lərinin yoxlanmas
 apps/web           React PWA (mobil-birinci). Supabase Auth (@supabase/supabase-js) + server API; demo rejimində hər şey brauzerdə.
 supabase/          profiles.sql: profiles cədvəli, qeydiyyat triggeri, RLS; api-role.sql: serverin verilənlər bazası rolu.
 tools/content      Python pipeline: PDF → qanun maddələri, testlər, sual-cavab → mövzu/dərs/kart/sual; mətn təmizləmə və yoxlama alətləri.
+tools/insignia     Paqon, təltif və işarələrin 3D şəkilləri: `node tools/insignia/render.mjs` apps/web/src/three modellərindən WebP yaradır.
 content/fixes      Hüquqi yoxlamadan keçmiş düzəlişlər: cavab açarları, sual mətnləri, kartlar, yazı səhvləri.
 content/build      Hazır məzmun paketi (content.json) və keyfiyyət hesabatı (report.md).
 scripts/           dev-db.sh: Docker-siz lokal Postgres 16; supabase-stub.sql: lokal testlər üçün auth sxeminin minimal əvəzi;
