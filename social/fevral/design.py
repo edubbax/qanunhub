@@ -157,7 +157,7 @@ h2{font:800 calc(64px*var(--k))/1.1 PF,serif;color:var(--m);letter-spacing:-.4px
 .tall .cv.hk .art{width:calc(660px*var(--k));height:calc(660px*var(--k))}
 .en .lg{width:210px;height:210px;border-radius:52px;box-shadow:0 0 0 4px rgba(224,185,92,.6),0 30px 60px rgba(20,0,6,.45);margin-bottom:44px}.en h1{font-size:126px}.en .sub{font-size:44px;max-width:780px}
 .go{margin-top:54px;padding:26px 52px;border-radius:999px;background:linear-gradient(160deg,#f7e3a8,#d09c3c);color:var(--md);font:800 38px Inter}
-.cover916 .frame{padding:300px 84px 300px 76px}
+.cover916 .frame{padding:300px 84px 290px 76px}.cover916 .pill{font-size:23px}
 .ring{position:absolute;left:0;right:36px;bottom:250px;margin:auto;width:150px;height:150px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring b{position:absolute;inset:0;display:grid;place-items:center;font:800 66px PF,serif;color:var(--m)}
 #hero{position:absolute;left:0;top:0;width:700px;height:700px;transform-origin:0 0}

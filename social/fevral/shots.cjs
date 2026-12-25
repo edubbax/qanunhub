@@ -1,4 +1,4 @@
-// Renders every slide HTML listed in jobs.json to a 1080x1350 JPEG, in a few pages at once.
+// Renders every slide HTML listed in jobs.json to a JPEG (1080x1350, Reels covers 1080x1920), in a few pages at once.
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
@@ -11,7 +11,8 @@ const { chromium } = require('playwright');
   await Promise.all(Array.from({ length: 4 }, async () => {
     const p = await (await b.newContext({ viewport: { width: 1080, height: 1350 } })).newPage();
     while (next < jobs.length) {
-      const [src, out] = jobs[next++];
+      const [src, out, height = 1350] = jobs[next++];
+      await p.setViewportSize({ width: 1080, height });
       fs.mkdirSync(path.dirname(out), { recursive: true });
       await p.goto('file://' + src);
       await p.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 15000 });

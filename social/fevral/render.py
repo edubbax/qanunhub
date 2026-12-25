@@ -13,7 +13,7 @@ import content as C  # noqa: E402
 import design as D  # noqa: E402
 
 ART = os.path.join(HERE, 'art', 'out')
-HTML, POSTS = os.path.join(HERE, 'html'), os.path.join(HERE, 'posts')
+HTML, POSTS, COVERS = (os.path.join(HERE, d) for d in ('html', 'posts', 'covers'))
 QUESTIONS = json.load(open(os.path.join(HERE, 'questions.json')))
 START, SLOTS = date(2027, 1, 21), 78
 SPECIAL_SLOTS = {24: '2027-02-02 12:00', 72: '2027-02-26 12:00'}
@@ -88,6 +88,13 @@ def main():
             open(f, 'w').write(D.page([D.slide(s, ART, i, len(p['slides']), layout=layout(p))]))
             if not only or f'{p["n"]:02d}' in only:
                 jobs.append([f, os.path.join(POSTS, p['folder'], f'{i + 1}.jpg')])
+        if p['kind'] == 'Sual':  # Reels cover: everything stays inside the 3:4 part that the profile grid shows
+            f = os.path.join(HTML, p['folder'], 'cover.html')
+            os.makedirs(os.path.dirname(f), exist_ok=True)
+            s = dict(kind='hook', art=p['q']['art'], kicker=p['q']['topic'], text=p['q']['hook'])
+            open(f, 'w').write(D.page([D.slide(s, ART, tall=True, cls=' cover916')], tall=True))
+            if not only or f'{p["n"]:02d}' in only:
+                jobs.append([f, os.path.join(COVERS, p['folder'] + '.jpg'), 1920])
     json.dump(jobs, open(os.path.join(HTML, 'jobs.json'), 'w'))
     keep = ('n', 'date', 'time', 'col', 'kind', 'title', 'folder', 'cap', 'tags')
     json.dump([{k: p[k] for k in keep} | {'slides': len(p['slides'])} for p in posts], open(os.path.join(HERE, 'posts.json'), 'w'), ensure_ascii=False, indent=1)

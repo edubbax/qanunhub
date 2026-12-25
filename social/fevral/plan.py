@@ -35,7 +35,7 @@ def sound(p):
     audio.mux(src + '.mp4', src + '.json', p['n'], out)
     if p['kind'] == 'Sual':
         shutil.copy(out, os.path.join(REELS, f + '.mp4'))
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '1.8', '-i', out, '-frames:v', '1', '-q:v', '2', os.path.join(REELS, f + '_ortuk.jpg')], check=True)
+        shutil.copy(os.path.join(HERE, 'covers', f + '.jpg'), os.path.join(REELS, f + '_ortuk.jpg'))
 
 
 def media(p, net):
