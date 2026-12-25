@@ -1,0 +1,470 @@
+[
+ {
+  "id": "konstitusiya-0e3efc-40",
+  "topic": "Konstitusiya",
+  "art": "puzzle",
+  "hook": "Üçü var. Biri yoxdur.",
+  "stem": "Azərbaycan Respublikasının Konstitusiyasına görə mülkiyyətin hansı növü yoxdur?",
+  "options": [
+   "dövlət mülkiyyəti",
+   "şəxsi mülkiyyət",
+   "bələdiyyə mülkiyyəti",
+   "xüsusi mülkiyyət"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«Mülkiyyət dövlət mülkiyyəti, xüsusi mülkiyyət və bələdiyyə mülkiyyəti növündə ola bilər.» «Şəxsi mülkiyyət» Konstitusiyada mülkiyyət növü kimi göstərilmir.",
+  "ref": "Maddə 13.II"
+ },
+ {
+  "id": "dovlet-qullugu-c0655e-95",
+  "topic": "Dövlət qulluğu",
+  "art": "clock",
+  "hook": "Rəhbər iş vaxtını nə qədər uzada bilər?",
+  "stem": "Dövlət qulluqçusunun iş vaxtı ayda əvəzi ödənilmədən maksimum neçə saat artırıla bilər?",
+  "options": [
+   "3 saat",
+   "5 saat",
+   "7 saat",
+   "10 saat"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«Qulluq üçün zəruri olduqda dövlət orqanının rəhbəri müstəsna hallarda iş vaxtını ayda əvəzi ödənilmədən 5 saata qədər artıra bilər.»",
+  "ref": "Maddə 30"
+ },
+ {
+  "id": "korrupsiya-011-f-1945a605",
+  "topic": "Korrupsiya",
+  "art": "envelope",
+  "hook": "Pozuntunu gördün. Necə xəbər verirsən?",
+  "stem": "Korrupsiya ilə əlaqədar hüquqpozma barədə məlumat hansı formada verilə bilər?",
+  "options": [
+   "Yazılı (o cümlədən elektron) və ya şifahi",
+   "Yalnız notarial təsdiqlənmiş ərizə ilə",
+   "Yalnız yazılı",
+   "Yalnız elektron"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Məlumat hər bir şəxs tərəfindən yazılı (o cümlədən elektron) və ya şifahi formada verilə bilər.",
+  "ref": "m. 11-1.1"
+ },
+ {
+  "id": "konstitusiya-0e3efc-7",
+  "topic": "Konstitusiya",
+  "art": "constitution",
+  "hook": "Bu fəsil Konstitusiyada yoxdur.",
+  "stem": "Azərbaycan Respublikasının Konstitusiyasında hansı adda fəsil yoxdur?",
+  "options": [
+   "Xalq hakimiyyəti",
+   "İcra hakimiyyəti",
+   "Azərbaycan Respublikası Konstitusiyasına əlavələr",
+   "Dövlət hakimiyyəti"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«Dövlət hakimiyyəti» fəsil deyil, III bölmənin adıdır. «Xalq hakimiyyəti» I fəsil, «İcra hakimiyyəti» VI fəsil, «Konstitusiyaya əlavələr» isə XII fəsildir.",
+  "ref": "Konstitusiyanın quruluşu"
+ },
+ {
+  "id": "etik-004-f-1dc404b0",
+  "topic": "Etik davranış",
+  "art": "scales",
+  "hook": "Dörd bitərəflik. Biri doğrudur.",
+  "stem": "Qərəzsizlik qaydasına görə dövlət qulluqçusu xidməti vəzifələrini yerinə yetirərkən nəyə əməl etməyə borcludur?",
+  "options": [
+   "Regional bitərəfliyə",
+   "Dini bitərəfliyə",
+   "İqtisadi bitərəfliyə",
+   "Siyasi bitərəfliyə"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«Dövlət qulluqçusu xidməti vəzifələrinin yerinə yetirilməsi zamanı siyasi bitərəfliyə əməl etməyə borcludur.»",
+  "ref": "m. 11.2"
+ },
+ {
+  "id": "muraciet-002-f-b301cc4a",
+  "topic": "Müraciətlər",
+  "art": "pawns",
+  "hook": "Neçə nəfər lazımdır?",
+  "stem": "Qanuna görə kollektiv müraciət hansıdır?",
+  "options": [
+   "Yalnız ictimai birliklərin adından verilən müraciət",
+   "Eyni məsələyə dair iki və daha çox şəxsin birgə müraciəti",
+   "Hüquqi şəxsin kollektivi adından verilən müraciət",
+   "Eyni məsələyə dair beş və daha çox şəxsin birgə müraciəti"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«Kollektiv müraciət: eyni məsələyə dair iki və daha çox şəxsin birgə müraciəti, yaxud ictimai iştirakçılığın həyata keçirilməsi ilə əlaqədar olan müraciətlər.»",
+  "ref": "m. 3.0.13"
+ },
+ {
+  "id": "inzibati-icraat-002-f-6d059347",
+  "topic": "İnzibati icraat",
+  "art": "stamp",
+  "hook": "Bu aktın adı nədir?",
+  "stem": "Maraqlı şəxsi hüquqdan məhrum edən və ya üzərinə vəzifə qoyan inzibati akt necə adlanır?",
+  "options": [
+   "Diskresion akt",
+   "Aralıq inzibati akt",
+   "Əlverişli inzibati akt",
+   "Əlverişsiz (yükləyici) inzibati akt"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«Əlverişsiz (yükləyici) inzibati akt: maraqlı şəxsi hüquqdan məhrum edən, onun hüququnu məhdudlaşdıran və ya üzərinə müəyyən vəzifə qoyan akt.»",
+  "ref": "m. 2.0.11"
+ },
+ {
+  "id": "karguzarliq-010-f-66883045",
+  "topic": "Kargüzarlıq",
+  "art": "law",
+  "hook": "Millimetrinə qədər bilirsən?",
+  "stem": "Sənəd çap olunarkən vərəqin sol tərəfində nə qədər sahə saxlanılır?",
+  "options": [
+   "20 mm",
+   "15 mm",
+   "30 mm",
+   "25 mm"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Soldan 25 mm, sağdan ən azı 8 mm, yuxarıdan 20 mm, aşağıdan A4 üçün ən azı 19 mm.",
+  "ref": "bənd 34"
+ },
+ {
+  "id": "dovlet-qullugu-011-f-8724ab9d",
+  "topic": "Dövlət qulluğu",
+  "art": "folder",
+  "hook": "Neçə şəxsi iş açılır?",
+  "stem": "Dövlət qulluqçusunun qulluq dövrü ərzində neçə şəxsi işi tərtib edilir?",
+  "options": [
+   "Hər dövlət orqanında ayrıca",
+   "İki: əsas və ehtiyat",
+   "Hər vəzifə üçün ayrıca",
+   "Yalnız bir"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«Dövlət qulluqçusunun dövlət qulluğu keçdiyi dövr ərzində yalnız bir şəxsi işi tərtib edilir və aparılır.»",
+  "ref": "m. 15-1.1"
+ },
+ {
+  "id": "konstitusiya-b61376-3",
+  "topic": "Konstitusiya",
+  "art": "book",
+  "hook": "Bu tarixi xatırlayırsan?",
+  "stem": "Azərbaycan Respublikasının konstitusiyasına ilk dəyişikliklər nə zaman olunub?",
+  "options": [
+   "1995-ci il noyabrın 12-də",
+   "2002-ci il avqustun 24-də",
+   "2009-cu il martın 18-də",
+   "2016-cı il sentyabrın 26-da"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Konstitusiya 12 noyabr 1995-ci ildə qəbul olunub. Dəyişikliklər referendumla üç dəfə edilib: 24 avqust 2002, 18 mart 2009 və 26 sentyabr 2016.",
+  "ref": "Maddə 152"
+ },
+ {
+  "id": "dovlet-sirri-025-f-99b1a652",
+  "topic": "Dövlət sirri",
+  "art": "loupe",
+  "hook": "Sirr yayıldı. Qərar nəyə əsaslanır?",
+  "stem": "Məlumatların qeyri-qanuni yayılması üzrə qərar qəbul edilərkən orqanlar nəyə əsaslanırlar?",
+  "options": [
+   "Yayılmış məlumatın dövlət sirri təşkil etməsi haqqında ekspert rəyinə",
+   "Məlumatın KİV-də dərc olunmasına",
+   "Yalnız şahid ifadələrinə",
+   "Rəhbərin şəxsi rəyinə"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Orqanlar qeyri-qanuni yayılmış məlumatın dövlət sirri təşkil etməsi haqqında ekspert rəyinə əsaslanırlar.",
+  "ref": "m. 30.2"
+ },
+ {
+  "id": "nha-008-f-dc5c7a99",
+  "topic": "Normativ hüquqi aktlar",
+  "art": "hourglass",
+  "hook": "Müddət bitdi. Bəs akt?",
+  "stem": "Müddətli normativ hüquqi aktın müddəti başa çatdıqda nə baş verir?",
+  "options": [
+   "Akt avtomatik olaraq müddətsiz olur",
+   "Akt yalnız ayrıca ləğvetmə aktı ilə qüvvədən düşür",
+   "Akt avtomatik olaraq ləğv edilir",
+   "Aktın qüvvəsi Konstitusiya Məhkəməsinin qərarı ilə dayandırılır"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Göstərilən müddət başa çatdıqda normativ hüquqi akt və ya onun struktur elementi avtomatik olaraq ləğv edilir.",
+  "ref": "m. 86.2"
+ },
+ {
+  "id": "dovlet-dili-007-f-14773536",
+  "topic": "Dövlət dili",
+  "art": "speech",
+  "hook": "Kiril əlifbası tam qadağandır?",
+  "stem": "Ərəb və kiril əlifbalarından hansı hallarda istifadə edilə bilər?",
+  "options": [
+   "Dövlət orqanlarının blanklarında",
+   "Rəsmi yazışmalarda",
+   "Xüsusi hallarda: lüğətlərdə, elmi nəşrlərdə ədəbiyyat göstəricisində və s",
+   "Heç bir halda"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Ərəb və kiril əlifbalarından xüsusi hallarda istifadə edilə bilər: lüğətlərdə, elmi nəşrlərin ədəbiyyat göstəricisində və s.",
+  "ref": "m. 15.3"
+ },
+ {
+  "id": "ombudsman-008-f-d7a9cba4",
+  "topic": "Ombudsman",
+  "art": "shield",
+  "hook": "Neçə yaşdan sonra?",
+  "stem": "Milli preventiv qrupun üzvü olmaq üçün yaş həddi necədir?",
+  "options": [
+   "21 yaşdan aşağı olmamalı",
+   "35 yaşdan aşağı olmamalı",
+   "25 yaşdan aşağı olmamalı",
+   "30 yaşdan aşağı olmamalı"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Milli preventiv qrupun üzvü yaşı 25-dən aşağı olmayan, ali təhsilli şəxslərdən təyin olunur.",
+  "ref": "m. 13-2.1"
+ },
+ {
+  "id": "mehkemeler-002-f-5219af3a",
+  "topic": "Məhkəmələr və hakimlər",
+  "art": "gavel",
+  "hook": "Məhkəmə qərarı nə vaxt yayılır?",
+  "stem": "Məhkəmələrin qərarları hansı müddətdə anonimləşdirilməklə elektron qaydada yayılmalıdır?",
+  "options": [
+   "Qəbul olunduğu gündən iki aydan gec olmayaraq",
+   "Qəbul olunduğu gündən bir aydan gec olmayaraq",
+   "Qəbul olunduğu gündən on gündən gec olmayaraq",
+   "Qanuni qüvvəyə mindiyi gündən üç aydan gec olmayaraq"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Məhkəmələrin bütün qərarları qəbul olunduğu gündən bir aydan gec olmayaraq anonimləşdirilməklə elektron qaydada yayılmalıdır.",
+  "ref": "m. 5"
+ },
+ {
+  "id": "mulki-008-f-1bb541e1",
+  "topic": "Mülki Məcəllə",
+  "art": "idbadge",
+  "hook": "Patronaj nəyi dəyişir?",
+  "stem": "Patronaj təyin edilməsi şəxsin hüquqlarına necə təsir edir?",
+  "options": [
+   "Fəaliyyət qabiliyyətini məhdudlaşdırır",
+   "Hüquq qabiliyyətini dayandırır",
+   "Əmlak hüquqlarını patrona keçirir",
+   "Hüquqlarının məhdudlaşdırılmasına səbəb olmur"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«Patronaj təyin edilməsi fiziki şəxsin hüquqlarının məhdudlaşdırılmasına səbəb olmur.»",
+  "ref": "m. 39.1"
+ },
+ {
+  "id": "emek-031-f-53533e91",
+  "topic": "Əmək Məcəlləsi",
+  "art": "clipboard",
+  "hook": "112, 126, 140, yoxsa 180?",
+  "stem": "Hamiləliyə və doğuşa görə (ümumi qayda) ödənişli məzuniyyət neçə təqvim günüdür?",
+  "options": [
+   "126 (doğuşdan əvvəl 70, sonra 56)",
+   "180 (doğuşdan əvvəl 70, sonra 110)",
+   "140 (doğuşdan əvvəl 70, sonra 70)",
+   "112 (doğuşdan əvvəl 56, sonra 56)"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Hamiləlik dövründə və doğuşdan sonra işləyən qadınlara 126 təqvim günü ödənişli məzuniyyət verilir: doğuşdan əvvəl 70, sonra 56 gün.",
+  "ref": "m. 125.1"
+ },
+ {
+  "id": "remzler-9d4278-43",
+  "topic": "Dövlət rəmzləri",
+  "art": "note",
+  "hook": "Himn ingiliscə oxuna bilər?",
+  "stem": "Azərbaycan Respublikası Dövlət Himninin başqa dildə oxunması ilə bağlı qanun hansı müddəanı ehtiva edir?",
+  "options": [
+   "Beynəlxalq tədbirlərdə himnin bir hissəsi ingilis dilində oxuna bilər",
+   "Himn yalnız Azərbaycan dilində oxuna bilər",
+   "Xarici qonaqların iştirakı ilə himnin bir misrası onların dilində oxuna bilər",
+   "Himnin mətninin rəsmi tərcüməsi mövcuddur"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«Azərbaycan Respublikasının Dövlət Himni başqa dildə oxuna bilməz.» Deməli, himn yalnız Azərbaycan dilində oxunur.",
+  "ref": "Himn m. 8"
+ },
+ {
+  "id": "konstitusiya-013-f-90a02747",
+  "topic": "Konstitusiya",
+  "art": "mortar",
+  "hook": "Pulsuz və icbari. Hansı təhsil?",
+  "stem": "Dövlət hansı təhsili pulsuz və icbari təmin edir?",
+  "options": [
+   "Ali təhsili",
+   "Məktəbəqədər təhsili",
+   "Ümumi orta təhsili",
+   "Peşə təhsilini"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "«Dövlət pulsuz icbari ümumi orta təhsil almaq hüququnu təmin edir.»",
+  "ref": "m. 42.II"
+ },
+ {
+  "id": "informasiya-010-f-7cda5533",
+  "topic": "İnformasiya əldə etmək",
+  "art": "coins",
+  "hook": "Ödənişin həddi varmı?",
+  "stem": "İnformasiya xidmətinə görə haqq alındıqda hansı məhdudiyyət var?",
+  "options": [
+   "Ödəniş minimum əmək haqqının 10%-indən çox olmamalıdır",
+   "Məhdudiyyət yoxdur",
+   "Ödəniş yalnız nağd qəbul edilir",
+   "Ödəniş informasiyanın hazırlanması və təqdimi xərcindən artıq olmamalıdır"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "«İnformasiya xidməti üçün haqq alına bilər, bu şərtlə ki, ödəniş məbləği informasiyanın hazırlanması və təqdim edilməsi üçün çəkilən xərcdən artıq olmasın.»",
+  "ref": "Maddə 26.3"
+ },
+ {
+  "id": "konstitusiya-0e3efc-296",
+  "topic": "Konstitusiya",
+  "art": "capitol",
+  "hook": "Kim sorğu verə bilməz?",
+  "stem": "Azərbaycan Respublikasının Konstitusiya Məhkəməsinə hüquqi aktların uyğunluğu ilə bağlı hansı subyekt sorğu verə bilməz?",
+  "options": [
+   "Naxçıvan Muxtar Respublikası Ali Məhkəməsi",
+   "Azərbaycan Respublikası Prokurorluğu",
+   "Naxçıvan Muxtar Respublikası Ali Məclisi",
+   "Azərbaycan Respublikası Ali Məhkəməsi"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Sorğunu Prezident, Milli Məclis, Nazirlər Kabineti, Ali Məhkəmə, Prokurorluq və Naxçıvan MR Ali Məclisi verə bilər. Naxçıvan MR Ali Məhkəməsi bu siyahıda yoxdur.",
+  "ref": "Maddə 130.III"
+ },
+ {
+  "id": "dovlet-qullugu-015-f-cbe1ac01",
+  "topic": "Dövlət qulluğu",
+  "art": "padlock",
+  "hook": "Sirri nə vaxta qədər saxlamalısan?",
+  "stem": "Dövlət qulluqçusu dövlət sirrini nə vaxta qədər saxlamalıdır?",
+  "options": [
+   "Qulluqdan çıxandan sonra 1 il",
+   "Həmişə, o cümlədən qulluğa xitam verildikdən sonra da",
+   "Yalnız qulluqda olduğu müddətdə",
+   "Qulluqdan çıxandan sonra 5 il"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Dövlət qulluqçusu dövlət sirrini və qanunla mühafizə edilən digər sirri həmişə, o cümlədən dövlət qulluğuna xitam verildikdən sonra da saxlamalıdır.",
+  "ref": "m. 18.0.7"
+ },
+ {
+  "id": "konstitusiya-0e3efc-261",
+  "topic": "Konstitusiya",
+  "art": "briefcase",
+  "hook": "İclası kim aparır?",
+  "stem": "Azərbaycan Respublikası Nazirlər Kabinetinin iclaslarına kim sədrlik edir?",
+  "options": [
+   "Azərbaycan Respublikasının Prezidenti",
+   "Azərbaycan Respublikasının Baş naziri",
+   "Azərbaycan Respublikasının Baş nazirinin birinci müavini",
+   "Azərbaycan Respublikasının iqtisadiyyat naziri"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«Azərbaycan Respublikası Nazirlər Kabinetinin iclaslarına, bir qayda olaraq, Azərbaycan Respublikası Baş naziri sədrlik edir.»",
+  "ref": "Maddə 117"
+ },
+ {
+  "id": "emek-006-f-5512463a",
+  "topic": "Əmək Məcəlləsi",
+  "art": "stop",
+  "hook": "14 yaşlı işçi ilə müqavilə?",
+  "stem": "15 yaşına çatmamış şəxslə bağlanılan əmək müqaviləsinin hüquqi nəticəsi nədir?",
+  "options": [
+   "Etibarlıdır, lakin iş vaxtı qısaldılır",
+   "Müddətli müqavilə kimi etibarlıdır",
+   "Valideynin razılığı ilə etibarlıdır",
+   "Etibarsız sayılır, işəgötürən inzibati məsuliyyətə cəlb edilir"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Əmək müqaviləsi 15 yaşına çatmış şəxslərlə bağlanıla bilər. 15 yaşına çatmamış şəxslə bağlanan müqavilə etibarsız sayılır, işəgötürən isə inzibati məsuliyyətə cəlb edilir.",
+  "ref": "m. 46.4"
+ },
+ {
+  "id": "konstitusiya-bb196a-242",
+  "topic": "Konstitusiya",
+  "art": "star",
+  "hook": "Səlahiyyət hansı gün başlayır?",
+  "stem": "Azərbaycan Respublikası Prezidenti hansı gündən başlayaraq öz səlahiyyətlərinin icrasına başlamış sayılır?",
+  "options": [
+   "14 gündən sonra",
+   "And içdiyi gündən",
+   "Konstitusiya Məhkəməsi təsdiq etdikdən sonra",
+   "Seçkinin nəticələri elan olunduqdan 3 gün ərzində"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«And içdiyi gündən Azərbaycan Respublikası Prezidenti öz səlahiyyətlərinin icrasına başlamış sayılır.»",
+  "ref": "Maddə 103.II"
+ },
+ {
+  "id": "elektron-imza-004-f-ab530b30",
+  "topic": "Elektron imza",
+  "art": "phone",
+  "hook": "İmza var, sertifikat yoxdur.",
+  "stem": "İmza sahibi sertifikatı olmayan elektron imzadan istifadə edərkən nə etməlidir?",
+  "options": [
+   "Heç nə etməli deyil",
+   "Qarşı tərəfi xəbərdar etməlidir",
+   "Notariusa müraciət etməlidir",
+   "İmzanı əl imzası ilə təkrarlamalıdır"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "«İmza sahibi sertifikatı olmayan elektron imzadan istifadə edərkən qarşı tərəfi xəbərdar etməlidir.»",
+  "ref": "m. 5.5"
+ }
+]
