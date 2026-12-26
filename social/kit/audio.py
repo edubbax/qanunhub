@@ -103,7 +103,7 @@ def make(meta, seed, out):
             elif k == 'rise':
                 for i, s in enumerate((0, 4, 7, 12)): add(fx, at + i * .07, pluck(hz(key + 24 + s), .9, .8), .1, -.3 + .2 * i)
             elif k.startswith('pluck'):  # one step higher with every fact
-                for i, q in enumerate((0, 2, 4)): add(fx, at + i * .06, pluck(hz(scale[int(k[5:]) + q]), 1.0, .8), .12, -.25 + .25 * i)
+                for i, q in enumerate((0, 2, 4)): add(fx, at + i * .06, pluck(hz(scale[(int(k[5:]) or 4) + q]), 1.0, .8), .12, -.25 + .25 * i)
             elif k == 'ding':
                 for i, s in enumerate((4, 12)): add(fx, at + i * .11, bell(hz(key + 24 + s)), .2, (-.2, .2)[i])
             elif k == 'end':
