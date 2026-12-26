@@ -19,7 +19,7 @@ HOOKS = [
   'Gizirdən generala neçə xal var?', 'Baş naziri kim təyin edir?', 'Hansı medal sənin olacaq?', 'Bu 18 nəfəri kim təyin edir?', 'Qanunu əzbərləmədən öyrənmək olar?',
   'Prezident vaxtından əvvəl getsə, kim əvəz edir?', '28 gün davam edə bilərsən?', '42 deputat nəyi tələb edə bilər?', 'Ali Baş Komandan kimdir?', 'Hazırlığa haradan başlamalısan?',
   'Apellyasiya, yoxsa kassasiya?', 'Bu həftə neçənci olacaqsan?', 'Yerli icra başçısını kim təyin edir?', '80% yığa bilərsən?', 'Naxçıvanın Ali Məclisində neçə üzv var?',
-  'Sən hansı kateqoriyadansan?', 'Müsahibədə qarşında kim oturacaq?', 'QanunHub-u telefona necə quraşdırmalı?', 'Valideynlərdən biri vətəndaşdırsa?', 'Sertifikatın əsl olduğunu necə bilək?',
+  'Sən hansı kateqoriyadansan?', 'Müsahibədə qarşında kim oturacaq?', 'Tətbiqi telefona necə quraşdırmalı?', 'Valideynlərdən biri vətəndaşdırsa?', 'Sertifikatın əsl olduğunu necə bilək?',
   'Dövlət dilini bilmək borcdur?', 'Hazır olduğunu haradan bilirsən?', 'Himn səslənəndə nə etməlisən?', 'Etik qaydalara orqanda kim baxır?',
 ]
 COL1 = [
