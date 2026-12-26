@@ -1,7 +1,9 @@
-// Runs in headless Chromium: draws the February objects with the app's studio lights.
-import { ART, POSE, SIZE } from './props';
+// Runs in headless Chromium: draws the objects of the posts with the app's studio lights.
+import * as FEB from './props';
+import * as MAR from './props-mart';
 import { createStage } from '../../../apps/web/src/three/stage';
 
+const ART = { ...FEB.ART, ...MAR.ART }, POSE = { ...FEB.POSE, ...MAR.POSE }, SIZE = { ...FEB.SIZE, ...MAR.SIZE };
 const canvas = document.querySelector('canvas')!;
 const stage = createStage(canvas, { preserve: true, margin: 1.06 });
 const out = document.createElement('canvas');

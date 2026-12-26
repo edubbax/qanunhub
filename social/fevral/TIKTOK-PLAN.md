@@ -1,26 +1,26 @@
-# TikTok planı · 21.01.2027 – 28.02.2027 (39 gün, 76 paylaşım)
+# TikTok planı · 21.01.2027 – 28.02.2027 (76 paylaşım: 50 video + 26 karusel)
 
 Saatlar Bakı vaxtı ilə (UTC+4). Hesabın saat qurşağını yoxla.
-Gündə 2 paylaşım: 12:00 və 18:00. Sıra yanvar paketindəki kimidir: tək şəkil → karusel → izahlı sual.
+Sıra: **video → karusel → video**. Yəni hər 3 paylaşımdan 2-si video, 1-i karuseldir. Gündə 2 paylaşım: 12:00 və 18:00.
 İki tarix bu plana daxil deyil və həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md): 02.02 saat 12:00 və 26.02 saat 12:00. 26 fevralda başqa paylaşım yoxdur, ona görə 27 fevralda üç paylaşım var (12:00, 18:00, 21:00).
 
-Hər paylaşım 9:16 səsli videodur (`tiktok/`). Musiqi və effektlər orijinaldır, müəllif hüququ problemi yoxdur.
+**Video** (`reels/`, 1080×1920, səsli): TikTok Studio → Upload → videonu seç → açıqlamanı yapışdır → örtüyü seç → When to post: Schedule → tarix və saat. Musiqi və effektlər orijinaldır.
+**Karusel** (`tiktok/`, 1080×1920 şəkillər): TikTok Studio → Upload → şəkilləri sıra ilə seç → açıqlama → Schedule. Hesabında şəkil yükləmək seçimi görünmürsə, həmin gün telefondakı TikTok tətbiqindən paylaş: + → qalereyadan şəkilləri seç.
+Karusel üçün TikTok-un öz kitabxanasından sakit, sözsüz musiqi seçə bilərsən.
 
-**Planlama:** TikTok Studio (kompüterdə) → Upload → videonu seç → açıqlamanı yapışdır → örtük üçün 2-ci saniyəni seç → When to post: Schedule → tarix və saat.
+TikTok təxminən 10 gün əvvəldən planlamağa icazə verir. Ona görə plan 4 hissəyə bölünüb:
 
-TikTok yalnız təxminən 10 gün əvvəldən planlamağa icazə verir. Ona görə plan dörd hissəyə bölünüb:
-
-- **Hissə 1:** 21.01.2027 – 30.01.2027, 20 paylaşım. Planlama günü: 20.01.2027
-- **Hissə 2:** 31.01.2027 – 09.02.2027, 19 paylaşım. Planlama günü: 30.01.2027
-- **Hissə 3:** 10.02.2027 – 19.02.2027, 20 paylaşım. Planlama günü: 09.02.2027
-- **Hissə 4:** 20.02.2027 – 28.02.2027, 17 paylaşım. Planlama günü: 19.02.2027
+- **Hissə 1:** 21.01.2027 – 30.01.2027, 20 paylaşım (13 video + 7 karusel). Planlama günü: 20.01.2027
+- **Hissə 2:** 31.01.2027 – 09.02.2027, 19 paylaşım (13 video + 6 karusel). Planlama günü: 30.01.2027
+- **Hissə 3:** 10.02.2027 – 19.02.2027, 20 paylaşım (13 video + 7 karusel). Planlama günü: 09.02.2027
+- **Hissə 4:** 20.02.2027 – 28.02.2027, 17 paylaşım (11 video + 6 karusel). Planlama günü: 19.02.2027
 
 ---
 
 # Hissə 1 · 21.01.2027 – 30.01.2027
 
-## 1. 21.01.2027 · 12:00 — 13 rütbə hamıya açıqdır
-Video: `tiktok/01_13-rutbe-hamiya-aciqdir.mp4`
+## 1. 21.01.2027 · 12:00 · 13 rütbə hamıya açıqdır
+🎬 **Video:** `reels/01_13-rutbe-hamiya-aciqdir.mp4` · örtük: `reels/01_13-rutbe-hamiya-aciqdir_ortuk.jpg`
 
 ```
 🎖 QanunHub-da bütün rütbələr hamıya açıqdır.
@@ -40,8 +40,8 @@ Hər rütbənin öz 3D paqonu var. Sən hansı rütbədəsən? Şərhdə yaz �
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 2. 21.01.2027 · 18:00 — Qanun necə doğulur?
-Video: `tiktok/02_qanun-nece-dogulur.mp4`
+## 2. 21.01.2027 · 18:00 · Qanun necə doğulur?
+🖼 **Karusel:** `tiktok/02_qanun-nece-dogulur/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 📜 Qanun necə doğulur?
@@ -53,15 +53,15 @@ Video: `tiktok/02_qanun-nece-dogulur.mp4`
 
 Bu 4 rəqəmi bir dəfə öyrən, imtahanda vaxt itirmə.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 3. 22.01.2027 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/03_sual-konstitusiya.mp4`
+## 3. 22.01.2027 · 12:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/03_sual-konstitusiya.mp4` · örtük: `reels/03_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -83,8 +83,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 4. 22.01.2027 · 18:00 — Baş nazir
-Video: `tiktok/04_bas-nazir.mp4`
+## 4. 22.01.2027 · 18:00 · Baş nazir
+🎬 **Video:** `reels/04_bas-nazir.mp4` · örtük: `reels/04_bas-nazir_ortuk.jpg`
 
 ```
 💼 Baş nazir: bilməli olduğun 4 fakt
@@ -101,8 +101,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 5. 23.01.2027 · 12:00 — 63, 83 və ya 95?
-Video: `tiktok/05_63-83-ve-ya-95.mp4`
+## 5. 23.01.2027 · 12:00 · 63, 83 və ya 95?
+🖼 **Karusel:** `tiktok/05_63-83-ve-ya-95/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔢 63, 83, 95: hansı nə vaxt?
@@ -113,15 +113,15 @@ Video: `tiktok/05_63-83-ve-ya-95.mp4`
 
 Prezidentin etirazından sonra hədd bir pillə qalxır: 63 → 83, 83 → 95.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 6. 23.01.2027 · 18:00 — Sual: Dövlət qulluğu
-Video: `tiktok/06_sual-dovlet-qullugu.mp4`
+## 6. 23.01.2027 · 18:00 · Sual: Dövlət qulluğu
+🎬 **Video:** `reels/06_sual-dovlet-qullugu.mp4` · örtük: `reels/06_sual-dovlet-qullugu_ortuk.jpg`
 
 ```
 📚 Dövlət qulluğu
@@ -143,8 +143,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 7. 24.01.2027 · 12:00 — 12 təltif. Hamısı 3D.
-Video: `tiktok/07_12-teltif-hamisi-3d.mp4`
+## 7. 24.01.2027 · 12:00 · 12 təltif. Hamısı 3D.
+🎬 **Video:** `reels/07_12-teltif-hamisi-3d.mp4` · örtük: `reels/07_12-teltif-hamisi-3d_ortuk.jpg`
 
 ```
 🏅 QanunHub-da 12 təltif var, hər biri 3D medal və ya nişandır.
@@ -162,8 +162,8 @@ Dərəcələrlə birlikdə qazana biləcəyin 31 təltif var. İlk hansını ala
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 8. 24.01.2027 · 18:00 — Dövlət qulluğuna 5 addım
-Video: `tiktok/08_dovlet-qulluguna-5-addim.mp4`
+## 8. 24.01.2027 · 18:00 · Dövlət qulluğuna 5 addım
+🖼 **Karusel:** `tiktok/08_dovlet-qulluguna-5-addim/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🪜 Dövlət qulluğuna 5 addım
@@ -176,15 +176,15 @@ Video: `tiktok/08_dovlet-qulluguna-5-addim.mp4`
 
 Sertifikat 5 il qüvvədədir. Hər il 5 müsahibəyə ödənişsiz müraciət edə bilərsən.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 9. 25.01.2027 · 12:00 — Sual: Korrupsiya
-Video: `tiktok/09_sual-korrupsiya.mp4`
+## 9. 25.01.2027 · 12:00 · Sual: Korrupsiya
+🎬 **Video:** `reels/09_sual-korrupsiya.mp4` · örtük: `reels/09_sual-korrupsiya_ortuk.jpg`
 
 ```
 📚 Korrupsiya
@@ -206,8 +206,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 10. 25.01.2027 · 18:00 — Dövlət Qulluğunu İdarəetmə Şurası
-Video: `tiktok/10_dovlet-qullugunu-idareetme-surasi.mp4`
+## 10. 25.01.2027 · 18:00 · Dövlət Qulluğunu İdarəetmə Şurası
+🎬 **Video:** `reels/10_dovlet-qullugunu-idareetme-surasi.mp4` · örtük: `reels/10_dovlet-qullugunu-idareetme-surasi_ortuk.jpg`
 
 ```
 ⭐ Dövlət Qulluğunu İdarəetmə Şurası
@@ -224,8 +224,8 @@ Tələ: «Şura dövlət orqanıdır» variantı yanlışdır 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 11. 26.01.2027 · 12:00 — Prezident kimi özü təyin edir?
-Video: `tiktok/11_prezident-kimi-ozu-teyin-edir.mp4`
+## 11. 26.01.2027 · 12:00 · Prezident kimi özü təyin edir?
+🖼 **Karusel:** `tiktok/11_prezident-kimi-ozu-teyin-edir/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 ♟ Kim kimi təyin edir?
@@ -236,15 +236,15 @@ Video: `tiktok/11_prezident-kimi-ozu-teyin-edir.mp4`
 
 «Razılıq» və «təqdimat» sözlərinə diqqət et.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 12. 26.01.2027 · 18:00 — Sual: Konstitusiya
-Video: `tiktok/12_sual-konstitusiya.mp4`
+## 12. 26.01.2027 · 18:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/12_sual-konstitusiya.mp4` · örtük: `reels/12_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -266,8 +266,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 13. 27.01.2027 · 12:00 — Bir dərs. Üç addım.
-Video: `tiktok/13_bir-ders-uc-addim.mp4`
+## 13. 27.01.2027 · 12:00 · Bir dərs. Üç addım.
+🎬 **Video:** `reels/13_bir-ders-uc-addim.mp4` · örtük: `reels/13_bir-ders-uc-addim_ortuk.jpg`
 
 ```
 📖 QanunHub-da bir dərs belə keçir:
@@ -285,8 +285,8 @@ Bu gün bir dərs keç 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 14. 27.01.2027 · 18:00 — Referendum
-Video: `tiktok/14_referendum.mp4`
+## 14. 27.01.2027 · 18:00 · Referendum
+🖼 **Karusel:** `tiktok/14_referendum/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🗳 Referendum: 3 siyahı
@@ -296,15 +296,15 @@ Video: `tiktok/14_referendum.mp4`
 
 Azərbaycan xalqı hüquq və mənafelərinə toxunan digər məsələləri referendumla həll edə bilər.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 15. 28.01.2027 · 12:00 — Sual: Etik davranış
-Video: `tiktok/15_sual-etik-davranis.mp4`
+## 15. 28.01.2027 · 12:00 · Sual: Etik davranış
+🎬 **Video:** `reels/15_sual-etik-davranis.mp4` · örtük: `reels/15_sual-etik-davranis_ortuk.jpg`
 
 ```
 📚 Etik davranış
@@ -326,8 +326,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 16. 28.01.2027 · 18:00 — Birinci vitse-prezident
-Video: `tiktok/16_birinci-vitse-prezident.mp4`
+## 16. 28.01.2027 · 18:00 · Birinci vitse-prezident
+🎬 **Video:** `reels/16_birinci-vitse-prezident.mp4` · örtük: `reels/16_birinci-vitse-prezident_ortuk.jpg`
 
 ```
 ⭐ Birinci vitse-prezident
@@ -344,8 +344,8 @@ Tələ: ilk sırada Baş nazir deyil, Birinci vitse-prezidentdir 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 17. 29.01.2027 · 12:00 — Hərbi, yoxsa fövqəladə vəziyyət?
-Video: `tiktok/17_herbi-yoxsa-fovqelade-veziyyet.mp4`
+## 17. 29.01.2027 · 12:00 · Hərbi, yoxsa fövqəladə vəziyyət?
+🖼 **Karusel:** `tiktok/17_herbi-yoxsa-fovqelade-veziyyet/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🚨 Hərbi vəziyyət və fövqəladə vəziyyət
@@ -357,15 +357,15 @@ Ortaq cəhət: fərman 24 saat ərzində Milli Məclisin təsdiqinə verilir.
 
 Açar söz: xarici təhdid 111, daxili fəlakət və iğtişaş 112.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 18. 29.01.2027 · 18:00 — Sual: Müraciətlər
-Video: `tiktok/18_sual-muracietler.mp4`
+## 18. 29.01.2027 · 18:00 · Sual: Müraciətlər
+🎬 **Video:** `reels/18_sual-muracietler.mp4` · örtük: `reels/18_sual-muracietler_ortuk.jpg`
 
 ```
 📚 Müraciətlər
@@ -387,8 +387,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 19. 30.01.2027 · 12:00 — 28 gün. 28 dərs.
-Video: `tiktok/19_28-gun-28-ders.mp4`
+## 19. 30.01.2027 · 12:00 · 28 gün. 28 dərs.
+🎬 **Video:** `reels/19_28-gun-28-ders.mp4` · örtük: `reels/19_28-gun-28-ders_ortuk.jpg`
 
 ```
 🔥 Fevral çağırışı: 28 gün, 28 dərs
@@ -406,8 +406,8 @@ Varsan? Şərhdə «Mən varam» yaz və birlikdə hazırlaşdığın dostu qeyd
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 20. 30.01.2027 · 18:00 — Staj, sonra sınaq
-Video: `tiktok/20_staj-sonra-sinaq.mp4`
+## 20. 30.01.2027 · 18:00 · Staj, sonra sınaq
+🖼 **Karusel:** `tiktok/20_staj-sonra-sinaq/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🎓 Staj və sınaq: iki fərqli mərhələ
@@ -418,7 +418,7 @@ Video: `tiktok/20_staj-sonra-sinaq.mp4`
 
 İncə məqam: yenidən müsabiqə keçsən, əvvəlki staj nəzərə alınır, əvvəlki sınaq isə alınmır (Maddə 28.8).
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
@@ -427,8 +427,8 @@ Yadda saxla 📌
 
 # Hissə 2 · 31.01.2027 – 09.02.2027
 
-## 21. 31.01.2027 · 12:00 — Sual: İnzibati icraat
-Video: `tiktok/21_sual-inzibati-icraat.mp4`
+## 21. 31.01.2027 · 12:00 · Sual: İnzibati icraat
+🎬 **Video:** `reels/21_sual-inzibati-icraat.mp4` · örtük: `reels/21_sual-inzibati-icraat_ortuk.jpg`
 
 ```
 📚 İnzibati icraat
@@ -450,8 +450,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 22. 31.01.2027 · 18:00 — Milli Məclis necə işləyir?
-Video: `tiktok/22_milli-meclis-nece-isleyir.mp4`
+## 22. 31.01.2027 · 18:00 · Milli Məclis necə işləyir?
+🎬 **Video:** `reels/22_milli-meclis-nece-isleyir.mp4` · örtük: `reels/22_milli-meclis-nece-isleyir_ortuk.jpg`
 
 ```
 🏛 Milli Məclis necə işləyir?
@@ -468,8 +468,8 @@ Video: `tiktok/22_milli-meclis-nece-isleyir.mp4`
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 23. 01.02.2027 · 12:00 — Hədiyyə: 55 manat həddi
-Video: `tiktok/23_hediyye-55-manat-heddi.mp4`
+## 23. 01.02.2027 · 12:00 · Hədiyyə: 55 manat həddi
+🖼 **Karusel:** `tiktok/23_hediyye-55-manat-heddi/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🎁 Hədiyyədə hədd: 55 manat
@@ -480,15 +480,15 @@ Video: `tiktok/23_hediyye-55-manat-heddi.mp4`
 
 Diqqət: hədd hər hədiyyəyə yox, illik cəmə aiddir.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 24. 01.02.2027 · 18:00 — Sual: Kargüzarlıq
-Video: `tiktok/24_sual-karguzarliq.mp4`
+## 24. 01.02.2027 · 18:00 · Sual: Kargüzarlıq
+🎬 **Video:** `reels/24_sual-karguzarliq.mp4` · örtük: `reels/24_sual-karguzarliq_ortuk.jpg`
 
 ```
 📚 Kargüzarlıq
@@ -510,8 +510,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 26. 02.02.2027 · 18:00 — Müraciətə nə vaxt baxılmır?
-Video: `tiktok/26_muraciete-ne-vaxt-baxilmir.mp4`
+## 26. 02.02.2027 · 18:00 · Müraciətə nə vaxt baxılmır?
+🖼 **Karusel:** `tiktok/26_muraciete-ne-vaxt-baxilmir/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 ✉️ Müraciət nə vaxt baxılmamış qalır?
@@ -523,15 +523,15 @@ Video: `tiktok/26_muraciete-ne-vaxt-baxilmir.mp4`
 
 Bu barədə 5 iş günü ərzində məlumat verilir. Səbəb aradan qalxsa, müraciətə baxılır.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 27. 03.02.2027 · 12:00 — Sual: Dövlət qulluğu
-Video: `tiktok/27_sual-dovlet-qullugu.mp4`
+## 27. 03.02.2027 · 12:00 · Sual: Dövlət qulluğu
+🎬 **Video:** `reels/27_sual-dovlet-qullugu.mp4` · örtük: `reels/27_sual-dovlet-qullugu_ortuk.jpg`
 
 ```
 📚 Dövlət qulluğu
@@ -553,8 +553,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 28. 03.02.2027 · 18:00 — Silahlı Qüvvələr
-Video: `tiktok/28_silahli-quvveler.mp4`
+## 28. 03.02.2027 · 18:00 · Silahlı Qüvvələr
+🎬 **Video:** `reels/28_silahli-quvveler.mp4` · örtük: `reels/28_silahli-quvveler_ortuk.jpg`
 
 ```
 🛡 Silahlı Qüvvələr: Konstitusiyada nə yazılıb?
@@ -571,8 +571,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 29. 04.02.2027 · 12:00 — Vətəndaşın 7 vəzifəsi
-Video: `tiktok/29_vetendasin-7-vezifesi.mp4`
+## 29. 04.02.2027 · 12:00 · Vətəndaşın 7 vəzifəsi
+🖼 **Karusel:** `tiktok/29_vetendasin-7-vezifesi/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🇦🇿 Vətəndaşın əsas vəzifələri
@@ -587,15 +587,15 @@ Video: `tiktok/29_vetendasin-7-vezifesi.mp4`
 
 Və qızıl qayda: «Qanunu bilməmək məsuliyyətdən azad etmir» (Maddə 72.III).
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 30. 04.02.2027 · 18:00 — Sual: Konstitusiya
-Video: `tiktok/30_sual-konstitusiya.mp4`
+## 30. 04.02.2027 · 18:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/30_sual-konstitusiya.mp4` · örtük: `reels/30_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -617,8 +617,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 31. 05.02.2027 · 12:00 — Konstitusiya mövzusu tam açıqdır
-Video: `tiktok/31_konstitusiya-movzusu-tam-aciqdir.mp4`
+## 31. 05.02.2027 · 12:00 · Konstitusiya mövzusu tam açıqdır
+🎬 **Video:** `reels/31_konstitusiya-movzusu-tam-aciqdir.mp4` · örtük: `reels/31_konstitusiya-movzusu-tam-aciqdir_ortuk.jpg`
 
 ```
 📕 QanunHub-da Konstitusiya mövzusu tam açıqdır.
@@ -636,8 +636,8 @@ Haradan başlayacağını bilmirsənsə, buradan başla. Digər qanunların çox
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 32. 05.02.2027 · 18:00 — Konstitusiya necə dəyişir?
-Video: `tiktok/32_konstitusiya-nece-deyisir.mp4`
+## 32. 05.02.2027 · 18:00 · Konstitusiya necə dəyişir?
+🖼 **Karusel:** `tiktok/32_konstitusiya-nece-deyisir/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔐 Konstitusiya necə dəyişir?
@@ -649,15 +649,15 @@ Toxunulmaz maddələr: 1, 2, 6, 7, 8, 21.
 
 «Dəyişiklik» və «əlavə» sözlərini sualda diqqətlə oxu.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 33. 06.02.2027 · 12:00 — Sual: Dövlət sirri
-Video: `tiktok/33_sual-dovlet-sirri.mp4`
+## 33. 06.02.2027 · 12:00 · Sual: Dövlət sirri
+🎬 **Video:** `reels/33_sual-dovlet-sirri.mp4` · örtük: `reels/33_sual-dovlet-sirri_ortuk.jpg`
 
 ```
 📚 Dövlət sirri
@@ -679,8 +679,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 34. 06.02.2027 · 18:00 — Apellyasiya məhkəmələri
-Video: `tiktok/34_apellyasiya-mehkemeleri.mp4`
+## 34. 06.02.2027 · 18:00 · Apellyasiya məhkəmələri
+🎬 **Video:** `reels/34_apellyasiya-mehkemeleri.mp4` · örtük: `reels/34_apellyasiya-mehkemeleri_ortuk.jpg`
 
 ```
 ⚖️ Apellyasiya məhkəmələri
@@ -697,8 +697,8 @@ Apellyasiya və kassasiyanı qarışdırma 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 35. 07.02.2027 · 12:00 — Deputat mandatı
-Video: `tiktok/35_deputat-mandati.mp4`
+## 35. 07.02.2027 · 12:00 · Deputat mandatı
+🖼 **Karusel:** `tiktok/35_deputat-mandati/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🎤 Deputat mandatı
@@ -709,15 +709,15 @@ Ola bilər: elmi, pedaqoji və yaradıcılıq fəaliyyəti ilə məşğul olmaq.
 
 Toxunulmazlığa Baş prokurorun təqdimatı ilə Milli Məclis xitam verir.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 36. 07.02.2027 · 18:00 — Sual: Normativ hüquqi aktlar
-Video: `tiktok/36_sual-normativ-huquqi-aktlar.mp4`
+## 36. 07.02.2027 · 18:00 · Sual: Normativ hüquqi aktlar
+🎬 **Video:** `reels/36_sual-normativ-huquqi-aktlar.mp4` · örtük: `reels/36_sual-normativ-huquqi-aktlar_ortuk.jpg`
 
 ```
 📚 Normativ hüquqi aktlar
@@ -739,8 +739,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 37. 08.02.2027 · 12:00 — Yeni həftə. Yeni lövhə.
-Video: `tiktok/37_yeni-hefte-yeni-lovhe.mp4`
+## 37. 08.02.2027 · 12:00 · Yeni həftə. Yeni lövhə.
+🎬 **Video:** `reels/37_yeni-hefte-yeni-lovhe.mp4` · örtük: `reels/37_yeni-hefte-yeni-lovhe_ortuk.jpg`
 
 ```
 🏆 Bu gün bazar ertəsidir: həftəlik reytinq sıfırdan başlayır.
@@ -758,8 +758,8 @@ Hədəfin neçənci yerdir? Şərhdə yaz 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 38. 08.02.2027 · 18:00 — Etibarsız inzibati akt
-Video: `tiktok/38_etibarsiz-inzibati-akt.mp4`
+## 38. 08.02.2027 · 18:00 · Etibarsız inzibati akt
+🖼 **Karusel:** `tiktok/38_etibarsiz-inzibati-akt/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 ⛔ İnzibati akt nə vaxt etibarsızdır?
@@ -773,15 +773,15 @@ Video: `tiktok/38_etibarsiz-inzibati-akt.mp4`
 
 Belə akt qəbul edildiyi andan heç bir hüquqi nəticə yaratmır (Maddə 65.2).
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 39. 09.02.2027 · 12:00 — Sual: Dövlət dili
-Video: `tiktok/39_sual-dovlet-dili.mp4`
+## 39. 09.02.2027 · 12:00 · Sual: Dövlət dili
+🎬 **Video:** `reels/39_sual-dovlet-dili.mp4` · örtük: `reels/39_sual-dovlet-dili_ortuk.jpg`
 
 ```
 📚 Dövlət dili
@@ -803,8 +803,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 40. 09.02.2027 · 18:00 — Yerli icra hakimiyyəti
-Video: `tiktok/40_yerli-icra-hakimiyyeti.mp4`
+## 40. 09.02.2027 · 18:00 · Yerli icra hakimiyyəti
+🎬 **Video:** `reels/40_yerli-icra-hakimiyyeti.mp4` · örtük: `reels/40_yerli-icra-hakimiyyeti_ortuk.jpg`
 
 ```
 📍 Yerli icra hakimiyyəti
@@ -823,8 +823,8 @@ Tələ: bələdiyyə yerli icra hakimiyyəti deyil 📌
 
 # Hissə 3 · 10.02.2027 – 19.02.2027
 
-## 41. 10.02.2027 · 12:00 — Qohumla bir yerdə işləmək
-Video: `tiktok/41_qohumla-bir-yerde-islemek.mp4`
+## 41. 10.02.2027 · 12:00 · Qohumla bir yerdə işləmək
+🖼 **Karusel:** `tiktok/41_qohumla-bir-yerde-islemek/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔗 Yaxın qohumlar və maraqların toqquşması
@@ -836,15 +836,15 @@ Video: `tiktok/41_qohumla-bir-yerde-islemek.mp4`
 
 Açar söz: «bilavasitə tabeliyində».
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 42. 10.02.2027 · 18:00 — Sual: Ombudsman
-Video: `tiktok/42_sual-ombudsman.mp4`
+## 42. 10.02.2027 · 18:00 · Sual: Ombudsman
+🎬 **Video:** `reels/42_sual-ombudsman.mp4` · örtük: `reels/42_sual-ombudsman_ortuk.jpg`
 
 ```
 📚 Ombudsman
@@ -866,8 +866,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 43. 11.02.2027 · 12:00 — Bölməni bağla
-Video: `tiktok/43_bolmeni-bagla.mp4`
+## 43. 11.02.2027 · 12:00 · Bölməni bağla
+🎬 **Video:** `reels/43_bolmeni-bagla.mp4` · örtük: `reels/43_bolmeni-bagla_ortuk.jpg`
 
 ```
 ✅ Hər bölmənin sonunda test var.
@@ -883,8 +883,8 @@ Keçmədin? Səhvlərin izahını oxu və yenidən yoxla. İmtahanda yox, burada
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 44. 11.02.2027 · 18:00 — İş vaxtı: 40, 36, 24
-Video: `tiktok/44_is-vaxti-40-36-24.mp4`
+## 44. 11.02.2027 · 18:00 · İş vaxtı: 40, 36, 24
+🖼 **Karusel:** `tiktok/44_is-vaxti-40-36-24/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 ⏰ Həftəlik iş vaxtı
@@ -895,15 +895,15 @@ Video: `tiktok/44_is-vaxti-40-36-24.mp4`
 
 Bayramqabağı iş günü 1 saat qısalır (Maddə 108).
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 45. 12.02.2027 · 12:00 — Sual: Məhkəmələr və hakimlər
-Video: `tiktok/45_sual-mehkemeler-ve-hakimler.mp4`
+## 45. 12.02.2027 · 12:00 · Sual: Məhkəmələr və hakimlər
+🎬 **Video:** `reels/45_sual-mehkemeler-ve-hakimler.mp4` · örtük: `reels/45_sual-mehkemeler-ve-hakimler_ortuk.jpg`
 
 ```
 📚 Məhkəmələr və hakimlər
@@ -925,8 +925,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 46. 12.02.2027 · 18:00 — Naxçıvan Muxtar Respublikası
-Video: `tiktok/46_naxcivan-muxtar-respublikasi.mp4`
+## 46. 12.02.2027 · 18:00 · Naxçıvan Muxtar Respublikası
+🎬 **Video:** `reels/46_naxcivan-muxtar-respublikasi.mp4` · örtük: `reels/46_naxcivan-muxtar-respublikasi_ortuk.jpg`
 
 ```
 🏔 Naxçıvan Muxtar Respublikası
@@ -943,8 +943,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 47. 13.02.2027 · 12:00 — Bayramdır. İş günüdürmü?
-Video: `tiktok/47_bayramdir-is-gunudurmu.mp4`
+## 47. 13.02.2027 · 12:00 · Bayramdır. İş günüdürmü?
+🖼 **Karusel:** `tiktok/47_bayramdir-is-gunudurmu/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 📅 Bu üç bayram iş günüdür:
@@ -955,15 +955,15 @@ Video: `tiktok/47_bayramdir-is-gunudurmu.mp4`
 
 Qalan bayramlar iş günü sayılmır. Fərqi yadda saxla.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 48. 13.02.2027 · 18:00 — Sual: Mülki Məcəllə
-Video: `tiktok/48_sual-mulki-mecelle.mp4`
+## 48. 13.02.2027 · 18:00 · Sual: Mülki Məcəllə
+🎬 **Video:** `reels/48_sual-mulki-mecelle.mp4` · örtük: `reels/48_sual-mulki-mecelle_ortuk.jpg`
 
 ```
 📚 Mülki Məcəllə
@@ -985,8 +985,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 49. 14.02.2027 · 12:00 — Kateqoriyan hansıdır?
-Video: `tiktok/49_kateqoriyan-hansidir.mp4`
+## 49. 14.02.2027 · 12:00 · Kateqoriyan hansıdır?
+🎬 **Video:** `reels/49_kateqoriyan-hansidir.mp4` · örtük: `reels/49_kateqoriyan-hansidir_ortuk.jpg`
 
 ```
 📝 AB, AC, BA yoxsa BB?
@@ -1007,8 +1007,8 @@ Sən hansına hazırlaşırsan? Şərhdə yaz 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 50. 14.02.2027 · 18:00 — Dövlət sirrinə buraxılış
-Video: `tiktok/50_dovlet-sirrine-buraxilis.mp4`
+## 50. 14.02.2027 · 18:00 · Dövlət sirrinə buraxılış
+🖼 **Karusel:** `tiktok/50_dovlet-sirrine-buraxilis/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔑 Dövlət sirri ilə işləməyə buraxılış
@@ -1020,15 +1020,15 @@ Video: `tiktok/50_dovlet-sirrine-buraxilis.mp4`
 
 (Dövlət sirri haqqında Qanun, Maddə 21, 22)
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 51. 15.02.2027 · 12:00 — Sual: Əmək Məcəlləsi
-Video: `tiktok/51_sual-emek-mecellesi.mp4`
+## 51. 15.02.2027 · 12:00 · Sual: Əmək Məcəlləsi
+🎬 **Video:** `reels/51_sual-emek-mecellesi.mp4` · örtük: `reels/51_sual-emek-mecellesi_ortuk.jpg`
 
 ```
 📚 Əmək Məcəlləsi
@@ -1050,8 +1050,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 52. 15.02.2027 · 18:00 — Müsahibə komissiyası
-Video: `tiktok/52_musahibe-komissiyasi.mp4`
+## 52. 15.02.2027 · 18:00 · Müsahibə komissiyası
+🎬 **Video:** `reels/52_musahibe-komissiyasi.mp4` · örtük: `reels/52_musahibe-komissiyasi_ortuk.jpg`
 
 ```
 👥 Müsahibə komissiyası
@@ -1068,8 +1068,8 @@ Müsahibəni imtahan mərkəzi yox, vəzifənin aid olduğu dövlət orqanı tə
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 53. 16.02.2027 · 12:00 — Akt nə vaxt qüvvəyə minir?
-Video: `tiktok/53_akt-ne-vaxt-quvveye-minir.mp4`
+## 53. 16.02.2027 · 12:00 · Akt nə vaxt qüvvəyə minir?
+🖼 **Karusel:** `tiktok/53_akt-ne-vaxt-quvveye-minir/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 ⏳ Normativ hüquqi akt nə vaxt qüvvəyə minir?
@@ -1079,15 +1079,15 @@ Video: `tiktok/53_akt-ne-vaxt-quvveye-minir.mp4`
 • Daha gec müddət yazılmayıbsa, dərc günündən qüvvəyə minir
 • Vəziyyəti yaxşılaşdıran aktın geriyə qüvvəsi var, ağırlaşdıranın yoxdur
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 54. 16.02.2027 · 18:00 — Sual: Dövlət rəmzləri
-Video: `tiktok/54_sual-dovlet-remzleri.mp4`
+## 54. 16.02.2027 · 18:00 · Sual: Dövlət rəmzləri
+🎬 **Video:** `reels/54_sual-dovlet-remzleri.mp4` · örtük: `reels/54_sual-dovlet-remzleri_ortuk.jpg`
 
 ```
 📚 Dövlət rəmzləri
@@ -1109,8 +1109,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 55. 17.02.2027 · 12:00 — Tətbiq kimi işləyir
-Video: `tiktok/55_tetbiq-kimi-isleyir.mp4`
+## 55. 17.02.2027 · 12:00 · Tətbiq kimi işləyir
+🎬 **Video:** `reels/55_tetbiq-kimi-isleyir.mp4` · örtük: `reels/55_tetbiq-kimi-isleyir_ortuk.jpg`
 
 ```
 📱 QanunHub-u telefonunun əsas ekranına əlavə et.
@@ -1125,8 +1125,8 @@ Sonra adi tətbiq kimi açılır. Yolda, növbədə, çay fasiləsində bir dər
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 56. 17.02.2027 · 18:00 — Dövlət qulluqçusuna nə olmaz?
-Video: `tiktok/56_dovlet-qulluqcusuna-ne-olmaz.mp4`
+## 56. 17.02.2027 · 18:00 · Dövlət qulluqçusuna nə olmaz?
+🖼 **Karusel:** `tiktok/56_dovlet-qulluqcusuna-ne-olmaz/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔒 Dövlət qulluqçusuna nə olmaz?
@@ -1141,15 +1141,15 @@ Video: `tiktok/56_dovlet-qulluqcusuna-ne-olmaz.mp4`
 
 Xəbərdarlıqdan sonra seçim üçün 30 gün verilir.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 57. 18.02.2027 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/57_sual-konstitusiya.mp4`
+## 57. 18.02.2027 · 12:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/57_sual-konstitusiya.mp4` · örtük: `reels/57_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -1171,8 +1171,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 58. 18.02.2027 · 18:00 — Vətəndaşlıq
-Video: `tiktok/58_vetendasliq.mp4`
+## 58. 18.02.2027 · 18:00 · Vətəndaşlıq
+🎬 **Video:** `reels/58_vetendasliq.mp4` · örtük: `reels/58_vetendasliq_ortuk.jpg`
 
 ```
 🛂 Vətəndaşlıq: Konstitusiya nə deyir?
@@ -1189,8 +1189,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 59. 19.02.2027 · 12:00 — Qiymətləndirmə: 50 / 40 / 10
-Video: `tiktok/59_qiymetlendirme-50-40-10.mp4`
+## 59. 19.02.2027 · 12:00 · Qiymətləndirmə: 50 / 40 / 10
+🖼 **Karusel:** `tiktok/59_qiymetlendirme-50-40-10/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 📊 Dövlət qulluqçusu necə qiymətləndirilir?
@@ -1203,15 +1203,15 @@ Hər ilin sonunda, bilavasitə rəhbər tərəfindən. Qiymətlər: əla, yaxş�
 
 Vəzifədə 6 aydan az qulluq edən qiymətləndirilmir.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 60. 19.02.2027 · 18:00 — Sual: İnformasiya əldə etmək
-Video: `tiktok/60_sual-informasiya-elde-etmek.mp4`
+## 60. 19.02.2027 · 18:00 · Sual: İnformasiya əldə etmək
+🎬 **Video:** `reels/60_sual-informasiya-elde-etmek.mp4` · örtük: `reels/60_sual-informasiya-elde-etmek_ortuk.jpg`
 
 ```
 📚 İnformasiya əldə etmək
@@ -1235,8 +1235,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 
 # Hissə 4 · 20.02.2027 – 28.02.2027
 
-## 61. 20.02.2027 · 12:00 — Yoxlanıla bilən sertifikat
-Video: `tiktok/61_yoxlanila-bilen-sertifikat.mp4`
+## 61. 20.02.2027 · 12:00 · Yoxlanıla bilən sertifikat
+🎬 **Video:** `reels/61_yoxlanila-bilen-sertifikat.mp4` · örtük: `reels/61_yoxlanila-bilen-sertifikat_ortuk.jpg`
 
 ```
 📜 QanunHub yarışlarının qalibləri PDF sertifikat alır.
@@ -1252,8 +1252,8 @@ Növbəti yarışa hazırsan? 💪
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 62. 20.02.2027 · 18:00 — İxtisas dərəcələri
-Video: `tiktok/62_ixtisas-dereceleri.mp4`
+## 62. 20.02.2027 · 18:00 · İxtisas dərəcələri
+🖼 **Karusel:** `tiktok/62_ixtisas-dereceleri/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🎖 Dövlət qulluğunda ixtisas dərəcələri
@@ -1265,15 +1265,15 @@ Video: `tiktok/62_ixtisas-dereceleri.mp4`
 
 Yadda saxla: «vaxtından əvvəl» üçün müddətin azı yarısı keçməlidir.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 63. 21.02.2027 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/63_sual-konstitusiya.mp4`
+## 63. 21.02.2027 · 12:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/63_sual-konstitusiya.mp4` · örtük: `reels/63_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -1295,8 +1295,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 64. 21.02.2027 · 18:00 — Dövlət dili
-Video: `tiktok/64_dovlet-dili.mp4`
+## 64. 21.02.2027 · 18:00 · Dövlət dili
+🎬 **Video:** `reels/64_dovlet-dili.mp4` · örtük: `reels/64_dovlet-dili_ortuk.jpg`
 
 ```
 🗣 21 fevral: Beynəlxalq Ana Dili Günü
@@ -1315,8 +1315,8 @@ Dövlət dili haqqında Qanundan 4 fakt:
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 65. 22.02.2027 · 12:00 — 65 yaş həddi
-Video: `tiktok/65_65-yas-heddi.mp4`
+## 65. 22.02.2027 · 12:00 · 65 yaş həddi
+🖼 **Karusel:** `tiktok/65_65-yas-heddi/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 📅 Dövlət qulluğunda yaş həddi: 65
@@ -1328,15 +1328,15 @@ Video: `tiktok/65_65-yas-heddi.mp4`
 
 «1 il» və «5 il» rəqəmlərini qarışdırma.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 66. 22.02.2027 · 18:00 — Sual: Dövlət qulluğu
-Video: `tiktok/66_sual-dovlet-qullugu.mp4`
+## 66. 22.02.2027 · 18:00 · Sual: Dövlət qulluğu
+🎬 **Video:** `reels/66_sual-dovlet-qullugu.mp4` · örtük: `reels/66_sual-dovlet-qullugu_ortuk.jpg`
 
 ```
 📚 Dövlət qulluğu
@@ -1358,8 +1358,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 67. 23.02.2027 · 12:00 — Neçə faiz hazırsan?
-Video: `tiktok/67_nece-faiz-hazirsan.mp4`
+## 67. 23.02.2027 · 12:00 · Neçə faiz hazırsan?
+🎬 **Video:** `reels/67_nece-faiz-hazirsan.mp4` · örtük: `reels/67_nece-faiz-hazirsan_ortuk.jpg`
 
 ```
 📊 «Hazıram» hiss deyil, rəqəmdir.
@@ -1375,8 +1375,8 @@ Sənin faizin indi neçədir? 👇
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 68. 23.02.2027 · 18:00 — Prezident vəzifədən getdikdə
-Video: `tiktok/68_prezident-vezifeden-getdikde.mp4`
+## 68. 23.02.2027 · 18:00 · Prezident vəzifədən getdikdə
+🖼 **Karusel:** `tiktok/68_prezident-vezifeden-getdikde/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🏛 Prezident vaxtından əvvəl vəzifədən getdikdə
@@ -1388,15 +1388,15 @@ Sıra: Birinci vitse-prezident → vitse-prezident → Baş nazir → Milli Məc
 
 (Maddə 104, 105, 107)
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 69. 24.02.2027 · 12:00 — Sual: Konstitusiya
-Video: `tiktok/69_sual-konstitusiya.mp4`
+## 69. 24.02.2027 · 12:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/69_sual-konstitusiya.mp4` · örtük: `reels/69_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -1418,8 +1418,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 70. 24.02.2027 · 18:00 — Dövlət himni
-Video: `tiktok/70_dovlet-himni.mp4`
+## 70. 24.02.2027 · 18:00 · Dövlət himni
+🎬 **Video:** `reels/70_dovlet-himni.mp4` · örtük: `reels/70_dovlet-himni_ortuk.jpg`
 
 ```
 🎼 Dövlət himni
@@ -1437,8 +1437,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 71. 25.02.2027 · 12:00 — Məxfi, yoxsa konfidensial?
-Video: `tiktok/71_mexfi-yoxsa-konfidensial.mp4`
+## 71. 25.02.2027 · 12:00 · Məxfi, yoxsa konfidensial?
+🖼 **Karusel:** `tiktok/71_mexfi-yoxsa-konfidensial/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🗂 Məxfi və konfidensial eyni deyil
@@ -1450,15 +1450,15 @@ Yadda saxlamaq üçün: dövlətinki məxfidir, peşənin və işinki konfidensi
 
 Özün haqqında məlumatla tanış olmaq və onun dəqiqləşdirilməsini tələb etmək hüququn var.
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 72. 25.02.2027 · 18:00 — Sual: Əmək Məcəlləsi
-Video: `tiktok/72_sual-emek-mecellesi.mp4`
+## 72. 25.02.2027 · 18:00 · Sual: Əmək Məcəlləsi
+🎬 **Video:** `reels/72_sual-emek-mecellesi.mp4` · örtük: `reels/72_sual-emek-mecellesi_ortuk.jpg`
 
 ```
 📚 Əmək Məcəlləsi
@@ -1480,8 +1480,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 74. 27.02.2027 · 12:00 — Qarışdırılan 6 anlayış
-Video: `tiktok/74_qarisdirilan-6-anlayis.mp4`
+## 74. 27.02.2027 · 12:00 · Qarışdırılan 6 anlayış
+🖼 **Karusel:** `tiktok/74_qarisdirilan-6-anlayis/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🧩 Asan qarışdırılan anlayışlar
@@ -1492,15 +1492,15 @@ Video: `tiktok/74_qarisdirilan-6-anlayis.mp4`
 
 Sən ən çox hansını qarışdırırsan? Şərhdə yaz 👇
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 75. 27.02.2027 · 18:00 — Sual: Konstitusiya
-Video: `tiktok/75_sual-konstitusiya.mp4`
+## 75. 27.02.2027 · 18:00 · Sual: Konstitusiya
+🎬 **Video:** `reels/75_sual-konstitusiya.mp4` · örtük: `reels/75_sual-konstitusiya_ortuk.jpg`
 
 ```
 📚 Konstitusiya
@@ -1522,8 +1522,8 @@ Belə izahlı suallarla hər gün məşq et, QanunHub-da.
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 76. 27.02.2027 · 21:00 — Etik davranış üzrə müvəkkil
-Video: `tiktok/76_etik-davranis-uzre-muvekkil.mp4`
+## 76. 27.02.2027 · 21:00 · Etik davranış üzrə müvəkkil
+🎬 **Video:** `reels/76_etik-davranis-uzre-muvekkil.mp4` · örtük: `reels/76_etik-davranis-uzre-muvekkil_ortuk.jpg`
 
 ```
 🛡 Etik davranış üzrə müvəkkil kimdir?
@@ -1540,8 +1540,8 @@ Yadda saxla 📌
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 77. 28.02.2027 · 12:00 — İmtahan həftəsi: 12 rəqəm
-Video: `tiktok/77_imtahan-heftesi-12-reqem.mp4`
+## 77. 28.02.2027 · 12:00 · İmtahan həftəsi: 12 rəqəm
+🖼 **Karusel:** `tiktok/77_imtahan-heftesi-12-reqem/` · 5 şəkil, 1-dən 5-ə sıra ilə
 
 ```
 🔢 İmtahandan əvvəl 12 rəqəm
@@ -1554,15 +1554,15 @@ Hər birini gördükdə nəyə aid olduğunu ucadan de. Çaşdığın rəqəmin 
 
 Mart imtahanlarına girən hər kəsə uğurlar! 💪
 
-Yadda saxla 📌
+Karusel sürüşdür 👉 Yadda saxla 📌
 
 👤 Daha çoxu profildə
 
 #qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #hüquq
 ```
 
-## 78. 28.02.2027 · 18:00 — Sual: Elektron imza
-Video: `tiktok/78_sual-elektron-imza.mp4`
+## 78. 28.02.2027 · 18:00 · Sual: Elektron imza
+🎬 **Video:** `reels/78_sual-elektron-imza.mp4` · örtük: `reels/78_sual-elektron-imza_ortuk.jpg`
 
 ```
 📚 Elektron imza

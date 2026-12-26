@@ -1,0 +1,344 @@
+[
+ {
+  "id": "konstitusiya-0e3efc-22",
+  "topic": "Konstitusiya",
+  "art": "megaphone",
+  "hook": "Xalqın adından kim danışa bilməz?",
+  "stem": "Aşağıdakılardan hansının xalqı təmsil etmək, xalqın adından danışmaq və xalqın adından müraciət etmək hüququ yoxdur?",
+  "options": [
+   "Prezident",
+   "Xarici işlər naziri",
+   "Deputatlar",
+   "Bələdiyyə üzvləri"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 4: «Xalqın seçdiyi səlahiyyətli nümayəndələrindən başqa heç kəsin xalqı təmsil etmək, xalqın adından danışmaq və xalqın adından müraciət etmək hüququ yoxdur.»",
+  "ref": "Maddə 4"
+ },
+ {
+  "id": "dovlet-qullugu-4122f4-43",
+  "topic": "Dövlət qulluğu",
+  "art": "idbadge",
+  "hook": "Neçə yaşdan qəbul olmaq olar?",
+  "stem": "Dövlət qulluğuna qəbul üçün yaş həddi minimum neçədir?",
+  "options": [
+   "18 yaş",
+   "16 yaş",
+   "21 yaş",
+   "25 yaş"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 27.1-ə görə, dövlət qulluğuna qəbul edilmək hüququ 16 yaşına çatmış Azərbaycan Respublikası vətəndaşlarına məxsusdur. 65 isə qulluqda olmanın yuxarı yaş həddidir (Maddə 32-1).",
+  "ref": "Maddə 27.1"
+ },
+ {
+  "id": "konstitusiya-0e3efc-91",
+  "topic": "Konstitusiya",
+  "art": "mic",
+  "hook": "Neçə azadlığın var?",
+  "stem": "Konstitusiyaya əsasən neçə adda azadlığımız vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Konstitusiyada adında «azadlığı» sözü olan 5 maddə var: Fikir və söz azadlığı (47), Vicdan azadlığı (48), Toplaşmaq azadlığı (49), Məlumat azadlığı (50), Yaradıcılıq azadlığı (51).",
+  "ref": "Maddə 47–51"
+ },
+ {
+  "id": "emek-001-f-6bd688a1",
+  "topic": "Əmək Məcəlləsi",
+  "art": "briefcase",
+  "hook": "Əmək Məcəlləsi kimə aiddir?",
+  "stem": "Əmək Məcəlləsi bunlardan hansına şamil edilir?",
+  "options": [
+   "Məhkəmə hakimlərinə",
+   "Milli Məclisin deputatlarına",
+   "Nazirlikdə kargüzar işləyən şəxsə",
+   "Hərbi qulluqçulara"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Maddə 6: Məcəllə hərbi qulluqçulara, hakimlərə, deputatlara və bələdiyyələrə seçilmiş şəxslərə, xarici hüquqi şəxslə xaricdə müqavilə bağlamış əcnəbilərə və mülki-hüquqi müqavilə ilə işləyənlərə şamil edilmir.",
+  "ref": "m. 6"
+ },
+ {
+  "id": "muraciet-006-f-d1d47c8a",
+  "topic": "Müraciətlər",
+  "art": "calClock",
+  "hook": "Sorğuya neçə günə cavab verilir?",
+  "stem": "Müraciətə baxan subyektin əlavə məlumat üçün aidiyyəti üzrə göndərdiyi sorğuya hansı müddətdə cavab verilməlidir?",
+  "options": [
+   "On beş iş günündən gec olmayaraq",
+   "Bir ay ərzində",
+   "Üç iş günündən gec olmayaraq",
+   "Yeddi iş günündən gec olmayaraq"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Maddə 7.9: «Müraciətə baxan subyekt və ya onun vəzifəli şəxsi müraciətdə göstərilən məsələnin həlli ilə əlaqədar əlavə məlumatların öyrənilməsi üçün aidiyyəti üzrə sorğu göndərdikdə həmin sorğuya yeddi iş günündən gec olmayaraq cavab verilməlidir.»",
+  "ref": "Maddə 7.9"
+ },
+ {
+  "id": "inzibati-icraat-0fa410-17",
+  "topic": "İnzibati icraat",
+  "art": "coins",
+  "hook": "Qanundakı ən qəribə məbləğ",
+  "stem": "Hüquqi yardımla bağlı çəkilmiş xərclər hansı məbləğdən yuxarı olduqda, müraciət etmiş orqan tərəfindən ödənilməlidir?",
+  "options": [
+   "On manatdan",
+   "İyirmi iki manatdan",
+   "Əlli manatdan",
+   "Yüz manatdan"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 8: «Hüquqi yardımla bağlı müraciət etmiş orqan, belə yardımın göstərilməsi ilə əlaqədar çəkilmiş xərclər iyirmi iki manatdan yuxarı olduqda, həmin xərcləri ödəməlidir.»",
+  "ref": "Maddə 8"
+ },
+ {
+  "id": "korrupsiya-cdc2e9-37",
+  "topic": "Korrupsiya",
+  "art": "pricetag",
+  "hook": "Vəzifəli şəxsə endirim olar?",
+  "stem": "Vəzifəli şəxsin xidməti fəaliyyəti ilə əlaqədar olaraq mülki-hüquqi əqdlər zamanı güzəşt əldə etməsi:",
+  "options": [
+   "55 manatdan aşağıdırsa, icazəlidir",
+   "Qadağan olunur",
+   "Yalnız rəhbərliyin icazəsi ilə mümkündür",
+   "Yalnız ailə üzvləri üçün mümkündür"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 8.4: «Fiziki və hüquqi şəxslərlə mülki-hüquqi əqdlərin bağlanması və ya onların icrası zamanı vəzifəli şəxslər tərəfindən xidməti fəaliyyəti ilə əlaqədar olaraq hər hansı güzəştlərin və ya imtiyazların əldə edilməsi qadağan olunur.»",
+  "ref": "Maddə 8"
+ },
+ {
+  "id": "dovlet-sirri-481696-7",
+  "topic": "Dövlət sirri",
+  "art": "padlock",
+  "hook": "Bunu gizlətmək olmaz",
+  "stem": "Aşağıdakı məlumatlardan hansı dövlət sirrinə aid edilmir?",
+  "options": [
+   "Müdafiə planları",
+   "İnsan hüquqlarının pozulması faktları",
+   "Kəşfiyyat planları",
+   "Silahların istehsal məlumatları"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 7.0.4-ə görə, insan və vətəndaş hüquqlarının və azadlıqlarının pozulması faktları haqqında məlumatlar dövlət sirrinə aid edilmir və məxfiləşdirilmir.",
+  "ref": "Maddə 7.0.4"
+ },
+ {
+  "id": "mulki-001-f-0ce2a66b",
+  "topic": "Mülki Məcəllə",
+  "art": "hourglass",
+  "hook": "Qanuna görə ölüm anı nədir?",
+  "stem": "Mülki Məcəlləyə görə ölüm anı nə sayılır?",
+  "options": [
+   "Ürəyin dayanması",
+   "Ölüm şəhadətnaməsinin verilməsi",
+   "Beyinin fəaliyyətinin dayanması",
+   "Tənəffüsün dayanması"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Maddə 25.2: «Beyinin fəaliyyətinin dayanması ölüm anı sayılır.»",
+  "ref": "m. 25.2"
+ },
+ {
+  "id": "ombudsman-003-f-6be66ca0",
+  "topic": "Ombudsman",
+  "art": "shield",
+  "hook": "Ombudsmana kim şikayət edə bilməz?",
+  "stem": "Aşağıdakılardan hansı Müvəkkilə şikayət verə bilməz?",
+  "options": [
+   "Hüquqi şəxslər",
+   "Dövlət orqanları",
+   "Vətəndaşlığı olmayan şəxslər",
+   "Əcnəbilər"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 8.3: «Dövlət orqanları Müvəkkilə şikayət verə bilməzlər.»",
+  "ref": "m. 8.3"
+ },
+ {
+  "id": "karguzarliq-919e39-15",
+  "topic": "Kargüzarlıq",
+  "art": "envelope",
+  "hook": "Bir məktub, neçə ünvan?",
+  "stem": "Sənəddə ən çox neçə ünvan ola bilər?",
+  "options": [
+   "Bir",
+   "Üç",
+   "İki",
+   "Dörd"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Qanun: «Sənəddə dörddən çox ünvan olmamalıdır.»",
+  "ref": "bənd 17"
+ },
+ {
+  "id": "remzler-9d4278-10",
+  "topic": "Dövlət rəmzləri",
+  "art": "whistle",
+  "hook": "Oyunda himnin qaydasını kim qoyur?",
+  "stem": "İdman yarışları zamanı Dövlət himninin ifa edilmə qaydasını kim müəyyən edir?",
+  "options": [
+   "Gənclər və İdman Nazirliyi",
+   "Həmin yarışları təşkil edən idman təşkilatı",
+   "Milli Olimpiya Komitəsi",
+   "Prezident"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Maddə 7.4: «İdman yarışları zamanı Azərbaycan Respublikası Dövlət Himninin ifa edilməsi qaydası bu Qanunun tələbləri əsas götürülməklə həmin yarışları təşkil edən idman təşkilatı tərəfindən müəyyən edilir.»",
+  "ref": "Maddə 7.4"
+ },
+ {
+  "id": "dovlet-dili-007-f-bb262f51",
+  "topic": "Dövlət dili",
+  "art": "dict",
+  "hook": "Orfoqrafiya lüğəti neçə ildən bir çıxır?",
+  "stem": "Azərbaycan dilinin orfoqrafiya lüğəti hansı tezliklə nəşr olunmalıdır?",
+  "options": [
+   "5 ildə bir dəfədən az olmayaraq",
+   "Hər il",
+   "3 ildə bir dəfədən az olmayaraq",
+   "10 ildə bir dəfədən az olmayaraq"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Maddə 13.2: «…5 ildə bir dəfədən az olmayaraq yazı dili normalarını təsbit edən lüğətin (orfoqrafiya lüğətinin) nəşr olunmasını təmin edir.»",
+  "ref": "m. 13.2"
+ },
+ {
+  "id": "nha-47e4c5-35",
+  "topic": "Normativ hüquqi aktlar",
+  "art": "scroll",
+  "hook": "Hansı akt məsuliyyət müəyyən edə bilməz?",
+  "stem": "Hansı aktlar onların icra olunmamasına görə məsuliyyət müəyyən edə bilməz?",
+  "options": [
+   "Normativ hüquqi aktlar",
+   "Hüquqi aktlar",
+   "Qeyri-normativ hüquqi aktlar",
+   "Normativ xarakterli aktlar"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Maddə 4.2: «Normativ xarakterli aktlar onların icra olunmamasına görə məsuliyyət müəyyən edə bilməz.»",
+  "ref": "Maddə 4.2"
+ },
+ {
+  "id": "elektron-imza-001-f-f2e57bfa",
+  "topic": "Elektron imza",
+  "art": "key",
+  "hook": "Şirkətin elektron imzası olur?",
+  "stem": "Qanuna görə elektron imza sahibi kim ola bilər?",
+  "options": [
+   "Fiziki və hüquqi şəxs",
+   "Yalnız hüquqi şəxs",
+   "Fiziki şəxs",
+   "Yalnız dövlət orqanı"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Qanun: «Elektron imza sahibi - öz adından və ya … ona səlahiyyət vermiş şəxs adından çıxış edən fiziki şəxs».",
+  "ref": "m. 1.1.6"
+ },
+ {
+  "id": "mehkemeler-001-f-d21e6ff6",
+  "topic": "Məhkəmələr və hakimlər",
+  "art": "gavel",
+  "hook": "Hansı məhkəməni yaratmaq qadağandır?",
+  "stem": "Qanuna görə hansı məhkəmələrin yaradılması qadağandır?",
+  "options": [
+   "İnzibati məhkəmələrin",
+   "İxtisaslaşdırılmış məhkəmələrin",
+   "Apellyasiya məhkəmələrinin",
+   "Fövqəladə məhkəmələrin"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Maddə 1: «…fövqəladə məhkəmələrin, eləcə də xarici dövlətlərin, yaxud bu qanunla nəzərdə tutulmayan qaydada məhkəmələrin yaradılması qadağandır.»",
+  "ref": "m. 1"
+ },
+ {
+  "id": "informasiya-1fa27c-14",
+  "topic": "İnformasiya əldə etmək",
+  "art": "clipboard",
+  "hook": "Akt reyestrə nə vaxt düşür?",
+  "stem": "Hüquqi aktlar reyestrə nə vaxt daxil edilir?",
+  "options": [
+   "İmzalandığı gün",
+   "5 gün sonra",
+   "İstənilən vaxt",
+   "Yalnız təsdiqləndikdən sonra"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Maddə 12.3.2: «İnformasiya sahibi reyestrdə aşağıda göstərilən sənədləri bu maddədə göstərilən müddətdə qeydə almalıdır: … hüquqi aktlar - imzalandığı gün»",
+  "ref": "Maddə 12.3.2"
+ },
+ {
+  "id": "etik-b3cc18-14",
+  "topic": "Etik davranış",
+  "art": "pawns",
+  "hook": "Dövlət orqanında nə yaratmaq olar?",
+  "stem": "Dövlət qulluqçusuna dövlət orqanlarında hansı struktur bölmələri yaratmaq və ya yaradılmasına yardım etmək qadağan deyil?",
+  "options": [
+   "Siyasi partiyaların bölmələri",
+   "Dini təşkilatların bölmələri",
+   "Həmkarlar ittifaqları",
+   "İctimai birliklərin bölmələri"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Maddə 18.4: «Dövlət qulluqçusuna dövlət orqanlarında ictimai və siyasi birliklərin (həmkarlar ittifaqları istisna olmaqla), dini təşkilatların struktur bölmələrini yaratmaq, yaxud həmin orqanlarda göstərilən struktur bölmələrin yaradılmasına yardım etmək qadağandır.»",
+  "ref": "Maddə 18.4"
+ },
+ {
+  "id": "konstitusiya-0e3efc-123",
+  "topic": "Konstitusiya",
+  "art": "chain",
+  "hook": "Hüquqlarını kim məhdudlaşdıra bilər?",
+  "stem": "İnsan və vətəndaş hüquqlarının və azadlıqlarının həyata keçirilməsini kim məhdudlaşdıra bilər?",
+  "options": [
+   "Heç kəs",
+   "Prezident",
+   "Konstitusiya Məhkəməsinin sədri",
+   "Ali Məhkəmənin sədri"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Maddə 71.II: «İnsan və vətəndaş hüquqlarının və azadlıqlarının həyata keçirilməsini heç kəs məhdudlaşdıra bilməz.»",
+  "ref": "Maddə 71.II"
+ }
+]

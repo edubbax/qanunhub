@@ -1,4 +1,4 @@
-// 3D objects for the February posts, built from the same materials as the app's insignia (apps/web/src/three).
+// 3D objects for the social posts, built from the same materials as the app's insignia (apps/web/src/three).
 // Every object fits a box of about 3.2 units around the origin.
 import * as THREE from 'three';
 import { coin, COLORS, facetStar, laurel, mat, mesh, shape, slab } from '../../../apps/web/src/three/kit';
@@ -8,18 +8,18 @@ import { buildBoard } from '../../../apps/web/src/three/board';
 import { PROPS as APP } from '../../../apps/web/src/three/props';
 
 type Obj = THREE.Object3D;
-const gold = (r = 0.24) => mat.metal('gold', r);
-const silver = (r = 0.24) => mat.metal('silver', r);
-const wine = () => std('#8b0a26', 0.42, { envMapIntensity: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.32 });
+export const gold = (r = 0.24) => mat.metal('gold', r);
+export const silver = (r = 0.24) => mat.metal('silver', r);
+export const wine = () => std('#8b0a26', 0.42, { envMapIntensity: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.32 });
 /** Satin gold for large flat faces, which would otherwise mirror the dark studio. */
-const satin = () => std('#f3bd45', 0.36, { metalness: 0.55, envMapIntensity: 0.95, clearcoat: 0.3 });
-const deep = () => mat.enamel(COLORS.maroonDeep);
-const std = (color: string, roughness = 0.5, o: THREE.MeshPhysicalMaterialParameters = {}) => new THREE.MeshPhysicalMaterial({ color, roughness, clearcoat: 0.4, clearcoatRoughness: 0.3, envMapIntensity: 0.7, ...o });
-const paper = () => std('#fbf4e4', 0.62);
-const leather = (c = '#7a0f26') => std(c, 0.48, { clearcoat: 0.25, sheen: 0.4, sheenColor: new THREE.Color('#ff9a9a') });
-const wood = (c = '#6b2a1c') => std(c, 0.36, { clearcoat: 0.8, clearcoatRoughness: 0.18 });
+export const satin = () => std('#f3bd45', 0.36, { metalness: 0.55, envMapIntensity: 0.95, clearcoat: 0.3 });
+export const deep = () => mat.enamel(COLORS.maroonDeep);
+export const std = (color: string, roughness = 0.5, o: THREE.MeshPhysicalMaterialParameters = {}) => new THREE.MeshPhysicalMaterial({ color, roughness, clearcoat: 0.4, clearcoatRoughness: 0.3, envMapIntensity: 0.7, ...o });
+export const paper = () => std('#fbf4e4', 0.62);
+export const leather = (c = '#7a0f26') => std(c, 0.48, { clearcoat: 0.25, sheen: 0.4, sheenColor: new THREE.Color('#ff9a9a') });
+export const wood = (c = '#6b2a1c') => std(c, 0.36, { clearcoat: 0.8, clearcoatRoughness: 0.18 });
 
-function rr(w: number, h: number, r: number): THREE.Shape {
+export function rr(w: number, h: number, r: number): THREE.Shape {
   const s = new THREE.Shape();
   s.moveTo(-w / 2 + r, -h / 2); s.lineTo(w / 2 - r, -h / 2); s.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r);
   s.lineTo(w / 2, h / 2 - r); s.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2);
@@ -28,17 +28,17 @@ function rr(w: number, h: number, r: number): THREE.Shape {
   return s;
 }
 /** A rounded box centred on the origin. */
-function box(w: number, h: number, d: number, m: THREE.Material, r = 0.12, b = 0.05): THREE.Mesh {
+export function box(w: number, h: number, d: number, m: THREE.Material, r = 0.12, b = 0.05): THREE.Mesh {
   const g = slab(rr(w, h, r), d, b, 5);
   g.translate(0, 0, -d / 2);
   return mesh(g, m);
 }
-const cyl = (r1: number, r2: number, h: number, m: THREE.Material, seg = 48) => mesh(new THREE.CylinderGeometry(r1, r2, h, seg), m);
-const lathe = (p: [number, number][], m: THREE.Material, seg = 64) => mesh(new THREE.LatheGeometry(p.map(([x, y]) => new THREE.Vector2(x, y)), seg), m);
-const rot = <T extends Obj>(o: T, x = 0, y = 0, z = 0): T => { o.rotation.set(x, y, z); return o; };
-const put = <T extends Obj>(o: T, x = 0, y = 0, z = 0): T => { o.position.set(x, y, z); return o; };
-const scale = <T extends Obj>(o: T, k: number): T => { o.scale.setScalar(k); return o; };
-const tube = (pts: [number, number, number][], r: number, m: THREE.Material, closed = false) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p)), closed), 80, r, 14, closed), m);
+export const cyl = (r1: number, r2: number, h: number, m: THREE.Material, seg = 48) => mesh(new THREE.CylinderGeometry(r1, r2, h, seg), m);
+export const lathe = (p: [number, number][], m: THREE.Material, seg = 64) => mesh(new THREE.LatheGeometry(p.map(([x, y]) => new THREE.Vector2(x, y)), seg), m);
+export const rot = <T extends Obj>(o: T, x = 0, y = 0, z = 0): T => { o.rotation.set(x, y, z); return o; };
+export const put = <T extends Obj>(o: T, x = 0, y = 0, z = 0): T => { o.position.set(x, y, z); return o; };
+export const scale = <T extends Obj>(o: T, k: number): T => { o.scale.setScalar(k); return o; };
+export const tube = (pts: [number, number, number][], r: number, m: THREE.Material, closed = false) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p)), closed), 80, r, 14, closed), m);
 
 /** Lettering printed on a face: a transparent plane with the text drawn on a canvas. */
 export function print(text: string, w: number, h: number, color: string, font: string, size = 0.78): THREE.Mesh {
@@ -57,19 +57,19 @@ export function print(text: string, w: number, h: number, color: string, font: s
   const o = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshPhysicalMaterial({ map: t, transparent: true, roughness: 0.42, metalness: 0.05, envMapIntensity: 0.5, polygonOffset: true, polygonOffsetFactor: -2 }));
   return o;
 }
-const SERIF = '800 $ PF';
-const SANS = '800 $ InterB';
-const lines = (n: number, w: number, step: number, m: THREE.Material, z: number, y0 = 0, x0 = 0, last = 0.6) => G(...Array.from({ length: n }, (_, i) => { const lw = i === n - 1 ? w * last : w; return mesh(slab(rr(lw, 0.07, 0.03), 0.03, 0.01, 1), m, x0 - (w - lw) / 2, y0 - i * step, z); }));
-const tick = () => shape([[-0.62, 0.02], [-0.42, 0.22], [-0.14, -0.08], [0.44, 0.52], [0.64, 0.32], [-0.14, -0.48]]);
+export const SERIF = '800 $ PF';
+export const SANS = '800 $ InterB';
+export const lines = (n: number, w: number, step: number, m: THREE.Material, z: number, y0 = 0, x0 = 0, last = 0.6) => G(...Array.from({ length: n }, (_, i) => { const lw = i === n - 1 ? w * last : w; return mesh(slab(rr(lw, 0.07, 0.03), 0.03, 0.01, 1), m, x0 - (w - lw) / 2, y0 - i * step, z); }));
+export const tick = () => shape([[-0.62, 0.02], [-0.42, 0.22], [-0.14, -0.08], [0.44, 0.52], [0.64, 0.32], [-0.14, -0.48]]);
 
-function sheet(w = 1.9, h = 2.5): THREE.Group {
+export function sheet(w = 1.9, h = 2.5): THREE.Group {
   const g = G(box(w, h, 0.07, paper(), 0.08, 0.02));
   g.add(put(mesh(facetStar(8, 0.2, 0.56, 0.06, 0.03), mat.flat('gold', 0.2)), 0, h / 2 - 0.42, 0.03));
   g.add(lines(5, w * 0.68, 0.24, std('#c9b79c', 0.7), 0.03, h / 2 - 0.86));
   return g;
 }
-const seal = (k = 0.26) => scale(APP.seal(), k);
-function pen(): THREE.Group { // points down (-y)
+export const seal = (k = 0.26) => scale(APP.seal(), k);
+export function pen(): THREE.Group { // points down (-y)
   const g = new THREE.Group();
   g.add(put(cyl(0.17, 0.17, 1.35, wine()), 0, 0.75), put(cyl(0.185, 0.185, 0.1, gold()), 0, 0.08), put(cyl(0.18, 0.18, 0.07, gold()), 0, 1.44), put(cyl(0.14, 0.17, 0.2, wine()), 0, 1.57));
   g.add(put(cyl(0.155, 0.1, 0.42, std('#22080f', 0.3)), 0, -0.18));
@@ -78,17 +78,17 @@ function pen(): THREE.Group { // points down (-y)
   g.add(nib);
   return g;
 }
-function pawn(m: THREE.Material, trim: THREE.Material = gold()): THREE.Group {
+export function pawn(m: THREE.Material, trim: THREE.Material = gold()): THREE.Group {
   return G(lathe([[0, -1], [0.56, -1], [0.58, -0.9], [0.5, -0.78], [0.34, -0.66], [0.22, -0.2], [0.18, 0.12], [0.32, 0.2], [0.3, 0.28], [0, 0.3]], m), put(mesh(new THREE.SphereGeometry(0.36, 40, 30), m), 0, 0.56, 0), put(rot(mesh(new THREE.TorusGeometry(0.24, 0.05, 12, 48), trim), Math.PI / 2), 0, 0.21, 0), put(rot(mesh(new THREE.TorusGeometry(0.54, 0.04, 12, 64), trim), Math.PI / 2), 0, -0.86, 0));
 }
-function gavel(): THREE.Group {
+export function gavel(): THREE.Group {
   const w = wood();
   const head = G(rot(lathe([[0, -0.78], [0.42, -0.78], [0.5, -0.72], [0.5, -0.52], [0.4, -0.46], [0.4, 0.46], [0.5, 0.52], [0.5, 0.72], [0.42, 0.78], [0, 0.78]], w), 0, 0, Math.PI / 2));
   for (const x of [-0.42, 0.42]) head.add(put(rot(mesh(new THREE.TorusGeometry(0.41, 0.05, 12, 64), gold()), 0, Math.PI / 2), x, 0, 0));
   const handle = G(lathe([[0, -2.1], [0.13, -2.1], [0.17, -1.98], [0.14, -1.8], [0.1, -1.6], [0.12, -0.9], [0.09, -0.4], [0.09, 0], [0, 0]], w), put(cyl(0.12, 0.12, 0.1, gold()), 0, -0.52), put(cyl(0.125, 0.125, 0.08, gold()), 0, -1.7));
   return G(head, handle);
 }
-function calendar(top: string, big: string, small = ''): THREE.Group {
+export function calendar(top: string, big: string, small = ''): THREE.Group {
   const g = G(box(2.6, 2.6, 0.34, gold(0.28), 0.32, 0.1), put(box(2.36, 2.36, 0.2, paper(), 0.24, 0.05), 0, 0, 0.12), put(box(2.36, 0.62, 0.1, wine(), 0.2, 0.04), 0, 0.88, 0.24));
   g.add(put(print(top, 2.1, 0.46, '#f6dc9c', SANS, 0.62), 0, 0.87, 0.3));
   g.add(put(print(big, 2.2, small ? 1.2 : 1.6, '#7a0a22', SERIF, 0.92), 0, small ? -0.12 : -0.32, 0.235));
@@ -351,9 +351,9 @@ export const ART: Record<string, () => THREE.Group> = {
   testDone: APP['test-done'],
 };
 
-function ringOf(r: number, t: number, m: THREE.Material = gold()): THREE.Mesh { return mesh(new THREE.TorusGeometry(r, t, 14, 72), m); }
+export function ringOf(r: number, t: number, m: THREE.Material = gold()): THREE.Mesh { return mesh(new THREE.TorusGeometry(r, t, 14, 72), m); }
 function ringG(r: number, t: number): THREE.Mesh { return mesh(new THREE.TorusGeometry(r, t, 18, 96), gold(), 0, 0, 0.33); }
-function frame(w: number, h: number, t: number): THREE.Group { const m = gold(0.3); return G(put(box(w, t, t, m, t / 3, t / 6), 0, h / 2), put(box(w, t, t, m, t / 3, t / 6), 0, -h / 2), put(box(t, h, t, m, t / 3, t / 6), w / 2, 0), put(box(t, h, t, m, t / 3, t / 6), -w / 2, 0)); }
+export function frame(w: number, h: number, t: number): THREE.Group { const m = gold(0.3); return G(put(box(w, t, t, m, t / 3, t / 6), 0, h / 2), put(box(w, t, t, m, t / 3, t / 6), 0, -h / 2), put(box(t, h, t, m, t / 3, t / 6), w / 2, 0), put(box(t, h, t, m, t / 3, t / 6), -w / 2, 0)); }
 function frameDoor(): THREE.Group { const m = gold(0.28); return G(put(box(0.2, 3.0, 0.3, m, 0.04, 0.03), -0.92, 0), put(box(0.2, 3.0, 0.3, m, 0.04, 0.03), 0.92, 0), put(box(2.04, 0.22, 0.3, m, 0.04, 0.03), 0, 1.42), put(box(1.64, 2.7, 0.04, std('#fff1cf', 0.6, { emissive: new THREE.Color('#ffd98a'), emissiveIntensity: 0.45 }), 0.02, 0.01), 0, -0.05, -0.1), put(box(2.5, 0.14, 0.7, m, 0.04, 0.03), 0, -1.52, 0.1)); }
 function sheetTilt(): THREE.Group { return rot(put(sheet(2.1, 2.7), -0.1, 0.1, -0.25), 0, 0, 0.12); }
 function shapeBust(): THREE.Shape { const s = new THREE.Shape(); s.moveTo(-0.32, 0); s.bezierCurveTo(-0.32, 0.3, -0.12, 0.34, 0, 0.34); s.bezierCurveTo(0.12, 0.34, 0.32, 0.3, 0.32, 0); s.closePath(); return s; }

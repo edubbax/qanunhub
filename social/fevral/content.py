@@ -1,15 +1,27 @@
-# QanunHub: 21.01 – 28.02.2027. Slide content and captions, in the same 1-2-3 order as the January pack.
+# QanunHub: 21.01 – 28.02.2027. Slide content and captions: Reels → carousel → Reels (explained question), so two Reels for every carousel.
 # Facts come from the law texts in the QanunHub content base (content/build/content.json).
-# Slide kinds: feature, inst, ranks, awards, cover, steps, list, vs, table, tiles, big, trap, quote, q, a, cta, special, memorial.
+from datetime import date, timedelta
 
-TAGS_BASE = '#qanunhub #dövlətqulluğu #dqmimtahan #imtahanahazırlıq #azərbaycan #hüquq'
-END = '\n\n🔗 Link bioda'
+from base import B, F, I, L, N, Q, S, T, V, X, car, one
 
-F = lambda art, kicker, title, sub, stats: dict(kind='feature', art=art, kicker=kicker, title=title, sub=sub, stats=stats)
-I = lambda art, title, sub, facts: dict(kind='inst', art=art, kicker='Qurum', title=title, sub=sub, facts=facts)
-one = lambda slide, cap, tags: dict(slides=[slide], cap=cap + END, tags=tags + ' ' + TAGS_BASE)
+SCHEDULE = [((date(2027, 1, 21) + timedelta(s // 2)).isoformat(), '18:00' if s % 2 else '12:00') for s in range(78)]
+SPECIAL_SLOTS = {24: '2027-02-02 12:00', 72: '2027-02-26 12:00'}
+# 26 February belongs to the memorial post alone: the evening carousel moves to the next day, which gets three posts.
+SCHEDULE[73:76] = [('2027-02-27', '12:00'), ('2027-02-27', '18:00'), ('2027-02-27', '21:00')]
+# How far ahead each app lets you schedule: Instagram at least 29 days, TikTok 10 days. Each part fits in one sitting.
+IG_PARTS = ['2027-01-21', '2027-02-10', '2027-03-01']
+TT_PARTS = ['2027-01-21', '2027-01-31', '2027-02-10', '2027-02-20', '2027-03-01']
+AWAY_NOTE = 'İki tarix bu plana daxil deyil və həmin gün ayrıca paylaşılır (BAYRAM-GUNLERI.md): 02.02 saat 12:00 və 26.02 saat 12:00. 26 fevralda başqa paylaşım yoxdur, ona görə 27 fevralda üç paylaşım var (12:00, 18:00, 21:00).'
 
-# ---------------------------------------------------------------- Column 1: QanunHub + institutions, in turn
+# ---------------------------------------------------------------- Column 1: QanunHub + institutions, in turn (Reels)
+# The opening line of each Reel, also written on its cover; same order as COL1.
+HOOKS = [
+  'Gizirdən generala neçə xal var?', 'Baş naziri kim təyin edir?', 'Hansı medal sənin olacaq?', 'Bu 18 nəfəri kim təyin edir?', 'Qanunu əzbərləmədən öyrənmək olar?',
+  'Prezident vaxtından əvvəl getsə, kim əvəz edir?', '28 gün davam edə bilərsən?', '42 deputat nəyi tələb edə bilər?', 'Ali Baş Komandan kimdir?', 'Hazırlığa haradan başlamalısan?',
+  'Apellyasiya, yoxsa kassasiya?', 'Bu həftə neçənci olacaqsan?', 'Yerli icra başçısını kim təyin edir?', '80% yığa bilərsən?', 'Naxçıvanın Ali Məclisində neçə üzv var?',
+  'Sən hansı kateqoriyadansan?', 'Müsahibədə qarşında kim oturacaq?', 'QanunHub-u telefona necə quraşdırmalı?', 'Valideynlərdən biri vətəndaşdırsa?', 'Sertifikatın əsl olduğunu necə bilək?',
+  'Dövlət dilini bilmək borcdur?', 'Hazır olduğunu haradan bilirsən?', 'Himn səslənəndə nə etməlisən?', 'Etik qaydalara orqanda kim baxır?',
+]
 COL1 = [
   # 1 · 21.01
   one(dict(kind='ranks', art='boards', kicker='Rütbələr', title='13 rütbə hamıya açıqdır', sub='Gizirdən başlayırsan. Hər dərs səni növbəti ulduza yaxınlaşdırır.'),
@@ -135,21 +147,6 @@ SPECIALS = {
 }
 
 # ---------------------------------------------------------------- Column 2: carousels (cover + 3 + closing slide)
-def car(art, kicker, title, sub, ref, slides, ask, cap, tags):
-    for s in slides:
-        s['art'] = art
-    return dict(cover=dict(kind='cover', art=art, kicker=kicker, title=title, sub=sub, ref=ref), slides=slides, cta=dict(kind='cta', ask=ask, art=art),
-                cap=cap + '\n\nKarusel sürüşdür 👉 Yadda saxla 📌' + END, tags=tags + ' ' + TAGS_BASE)
-
-S = lambda title, items, ref=None: dict(kind='steps', title=title, items=items, ref=ref)
-L = lambda title, items, ref=None: dict(kind='list', title=title, items=items, ref=ref)
-V = lambda title, a, b, ref=None: dict(kind='vs', title=title, a=a, b=b, ref=ref)
-T = lambda title, rows, ref=None: dict(kind='table', title=title, rows=rows, ref=ref)
-N = lambda title, items, ref=None: dict(kind='tiles', title=title, items=items, ref=ref)
-B = lambda number, text, ref=None: dict(kind='big', number=number, text=text, ref=ref)
-X = lambda pairs, ref=None, title='İmtahanda tələ': dict(kind='trap', title=title, pairs=pairs, ref=ref)
-Q = lambda text, note, ref: dict(kind='quote', text=text, note=note, ref=ref)
-
 COL2 = [
   # 1
   car('law', 'Konstitusiya', 'Qanun necə doğulur?', 'Təşəbbüsdən imzaya qədər 4 addım', 'Konstitusiya, Maddə 96–98, 110', [

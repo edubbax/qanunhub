@@ -7,7 +7,7 @@ const inOut = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - (-2 * x + 
 const back = (x, s = 1.6) => { x = cl(x) - 1; return 1 + (s + 1) * x * x * x + s * x * x; };
 const lerp = (a, b, k) => a + (b - a) * k;
 const DUR = { title: .75, up: .55, left: .5, right: .5, pop: .55, step: .5, line: 1.6, row: .55, num: 1.1, bar: 1.1, rule: .6, fade: .45 };
-const GAP = { title: .22, up: .16, left: .15, right: .15, pop: .1, step: .34, row: .24, num: .5, fade: .08, rule: .08, bar: .02, line: 0 };
+const GAP = { fill: 0, title: .22, up: .16, left: .15, right: .15, pop: .1, step: .34, row: .24, num: .5, fade: .08, rule: .08, bar: .02, line: 0 };
 let scenes = [], total = 0, events = [], hero = null, frames = [], ring = null, CFG = {};
 
 function splitWords(el) {
@@ -44,13 +44,15 @@ async function setup(cfg) {
       const m = a === 'num' && e.textContent.match(/^(\d+)(\D*)$/);
       els.push({ e, a, t: at, w, count: m ? [Number(m[1]), m[2]] : null });
       if (['left', 'row', 'step', 'up', 'pop'].includes(a) && !['q', 'ranks', 'awards', 'end'].includes(kind)) events.push([t + at + .08, 'tap']);
-      if (a === 'num') events.push([t + at, 'rise']);
+      if (a === 'num' && kind !== 'fact') events.push([t + at, 'rise']);
+      if (a === 'num' && kind === 'fact') events.push([t + at, 'pluck' + (si % 4)]);
       at += (GAP[a] ?? .1) * slow * (kind === 'ranks' || kind === 'awards' ? .8 : 1);
     }
     for (const x of els) if (x.a === 'line') x.dur = els.filter((y) => y.a === 'step').length * GAP.step + .2;
-    const n = s.querySelector('.main').innerText.trim().split(/\s+/).length;
+    const n = (kind === 'fact' ? s.querySelector('.fv').innerText + ' ' + s.querySelector('.tx').innerText : s.querySelector('.main').innerText).trim().split(/\s+/).length;
     let d = cfg.durs?.[si];
-    if (!d) d = kind === 'cover' ? 2.9 : kind === 'cta' ? 4.6 : kind === 'end' ? 2.4 : kind === 'hook' ? 2.2 : kind === 'memorial' ? 9 : kind === 'special' ? 8 : Math.max(4.6, Math.min(kind === 'a' ? 9 : 10.5, at + n / 3.1));
+    if (!d) d = kind === 'cover' ? 2.9 : kind === 'cta' ? 4.6 : kind === 'fact' ? Math.max(3.1, Math.min(5.2, 1.3 + n / 2.8)) : kind === 'end' ? 2.4 : kind === 'hook' ? 2.2 : kind === 'memorial' ? 9 : kind === 'special' ? 8 : Math.max(4.6, Math.min(kind === 'a' ? 9 : 10.5, at + n / 3.1));
+    for (const x of els) if (x.a === 'fill') { x.t = 0; x.dur = d; }
     const sc = { s, kind, els, start: t, dur: d, rect: artRect(s) };
     if (kind === 'q') {
       const think = 5, read = Math.max(3.6, Math.min(8, n / 3.4)); // read, five seconds to answer, then the answer lights up
@@ -93,6 +95,7 @@ function el(x, lt, slow) {
     case 'line': st.transform = `scaleY(${inOut(p)})`; break;
     case 'row': st.clipPath = p >= 1 ? '' : `inset(0 ${(1 - outExpo(p)) * 100}% 0 0)`; { const v = x.e.querySelector('.tl'); v.style.opacity = outCubic((p - .3) * 1.6); } break;
     case 'num': if (x.count) { x.e.textContent = Math.round(x.count[0] * outExpo(p * .9)) + x.count[1]; if (p >= 1) x.e.textContent = x.count[0] + x.count[1]; } o(outCubic(p * 3)); st.transformOrigin = '0 60%'; tf(`scale(${lerp(.7, 1, back(p * 1.4, 1.7))})`); break;
+    case 'fill': st.transform = `scaleX(${cl(p)})`; break;
     case 'bar': st.transform = `scaleX(${outExpo(p)})`; break;
     case 'rule': st.transform = `scaleX(${outExpo(p)})`; break;
     default: o(outCubic(p));
@@ -115,6 +118,7 @@ function seek(f) {
   sc.els.forEach((x) => el(x, lt, slow));
   // Living hold: the engraving keeps turning while the object sways; the text stays still so it reads well.
   const bg = sc.s.querySelector('.bg'); bg.style.transform = `rotate(${t * 2.2}deg)`;
+  if (sc.kind === 'fact') sc.s.querySelector('.ghost').style.transform = `translate(${-26 * lt}px,${10 * Math.sin(lt)}px)`;
   if (sc.kind === 'memorial') sc.s.style.setProperty('--fl', .86 + .08 * Math.sin(t * 2.3) + .06 * Math.sin(t * 5.1 + 1));
   if (sc.kind === 'q') {
     const c = cl((lt - sc.t0) / (sc.t1 - sc.t0)), left = Math.ceil(sc.t1 - lt - 1e-6), show = back((lt - sc.t0 + .5) / .5, 2), hide = inOut((lt - sc.t1) / .3);

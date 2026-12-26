@@ -1,5 +1,5 @@
-// Draws the 3D objects of the February posts.
-//   node social/fevral/art/render.mjs <outDir> [size] [frames] [filter]
+// Draws the 3D objects of the posts.
+//   node social/kit/art/render.mjs <outDir> [size] [frames] [filter]
 // frames = 1: one still per object (<name>.webp); more: a turn from left to right in N steps (<name>/00.webp …); the videos play it back and forth.
 import { build } from 'esbuild';
 import { createRequire } from 'node:module';

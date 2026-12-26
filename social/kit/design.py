@@ -60,9 +60,10 @@ h2{font:800 calc(64px*var(--k))/1.1 PF,serif;color:var(--m);letter-spacing:-.4px
 .card .v.s{font-size:calc(40px*var(--k))}.card .v.xs{font-size:calc(34px*var(--k))}
 .card .l{font:500 calc(27px*var(--k))/1.32 Inter;color:var(--c);text-wrap:pretty}
 .card .r{font:600 calc(20px*var(--k)) Inter;color:var(--gl);opacity:.85;letter-spacing:.4px;margin-top:auto;padding-top:4px}
+.light .card .r{color:#8f6a2a;opacity:1}
 .light .card{background:#fff;border-color:rgba(128,0,32,.14);box-shadow:0 14px 34px rgba(74,14,23,.08)}
 .light .card .v{color:var(--m)}.light .card .l{color:var(--t)}
-.light .card .v{font-size:calc(74px*var(--k))}.light .card .v.s{font-size:calc(52px*var(--k))}.light .card .v.xs{font-size:calc(42px*var(--k))}.light .card .l{font-size:calc(30px*var(--k))}
+.light .card .v{font-size:calc(74px*var(--k))}.light .card .v.s{font-size:calc(52px*var(--k))}.light .card .v.xs{font-size:calc(42px*var(--k))}.tall.light .card .v{font-size:calc(66px*var(--k))}.tall.light .card .v.s{font-size:calc(50px*var(--k))}.tall.light .card .v.xs{font-size:calc(41px*var(--k))}.light .card .l{font-size:calc(30px*var(--k))}
 .items{display:flex;flex-direction:column;gap:calc(18px*var(--k));margin-top:calc(40px*var(--k))}
 .it{display:flex;gap:calc(24px*var(--k));align-items:center;background:#fff;border-radius:24px;padding:calc(25px*var(--k)) calc(28px*var(--k));box-shadow:0 12px 30px rgba(74,14,23,.075);border:1.5px solid rgba(128,0,32,.1)}
 .it .h{flex:none;min-width:calc(68px*var(--k));padding:calc(10px*var(--k)) calc(16px*var(--k));border-radius:15px;background:linear-gradient(160deg,#9a1735,#6d0019);color:var(--gl);font:800 calc(29px*var(--k))/1.2 Inter;text-align:center;box-shadow:inset 0 1px 0 rgba(255,220,170,.35)}
@@ -164,6 +165,21 @@ h2{font:800 calc(64px*var(--k))/1.1 PF,serif;color:var(--m);letter-spacing:-.4px
 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.06em .05em .2em;margin:-.06em -.05em -.2em}.w>span{display:inline-block}
 .live .art img{visibility:hidden}.live .bg,#hero{will-change:transform}
 .center{display:flex;flex-direction:column;align-items:center;text-align:center}
+.fx{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}
+.seg{display:flex;gap:12px;flex:none}.seg i{flex:1;height:9px;border-radius:6px;overflow:hidden;background:rgba(128,0,32,.14)}.dark .seg i{background:rgba(255,236,200,.2)}
+.seg b{display:block;height:100%;border-radius:6px;transform-origin:left;background:linear-gradient(90deg,#8c0b2a,#c4122f)}.dark .seg b{background:linear-gradient(90deg,#d09c3c,#f7e3a8)}
+.ctx{font:700 34px/1.25 Inter;color:var(--mu);margin-top:26px;display:flex;gap:20px;align-items:baseline;flex:none}.ctx em{font:800 34px PF,serif;color:var(--m)}.dark .ctx{color:rgba(255,253,252,.8)}.dark .ctx em{color:var(--gl)}
+.ghost{position:absolute;font:800 1040px/.8 PF,serif;color:var(--m);opacity:.05;right:-30px;bottom:150px;pointer-events:none}.dark .ghost{color:#ffe2a0;opacity:.07}
+.fv{font:800 calc(300px*var(--k))/1 PF,serif;letter-spacing:-5px;padding:.06em 10px .2em 0;margin:-.06em 0 -.13em;background:linear-gradient(175deg,#b3203f 10%,#6d0019 80%);-webkit-background-clip:text;color:transparent;text-wrap:balance}
+.fv.m{font-size:calc(200px*var(--k));letter-spacing:-3px}.fv.s{font-size:calc(140px*var(--k));letter-spacing:-1.5px;line-height:1.04}.fv.xs{font-size:calc(104px*var(--k));letter-spacing:-1px;line-height:1.08}
+.dark .fv{background-image:linear-gradient(175deg,#fdf0c4 10%,#e0b95c 55%,#bd8629 95%)}
+.fx .tx{font:600 calc(52px*var(--k))/1.3 Inter;text-wrap:pretty}.fx .ref{font-size:30px;margin-top:26px}
+.fx .art{width:calc(560px*var(--k));height:calc(560px*var(--k));flex:none}
+.f0 .bd0{margin:auto 0}.f0 .art{align-self:flex-end;margin:0 -60px -40px 0}
+.f1 .art{margin:auto 0 0 -60px}.f1 .bd0{margin:10px 0 auto}
+.f2{text-align:center}.f2 .ctx{justify-content:center}.f2 .bd0{margin:auto 0;display:flex;flex-direction:column;align-items:center}.f2 .art{margin:-10px 0 0;width:calc(500px*var(--k));height:calc(500px*var(--k))}.f2 .fv{padding-right:0}
+.f3 .art{align-self:flex-end;margin:auto -60px -50px 0}.f3 .plate{margin:0 0 auto;border-radius:40px;padding:calc(44px*var(--k)) calc(46px*var(--k)) calc(48px*var(--k));background:linear-gradient(155deg,#fff4d6 0%,#f0cf83 52%,#d9a545 100%);box-shadow:0 34px 70px rgba(20,0,6,.42),inset 0 2px 0 rgba(255,255,255,.7);color:#3f0a13}
+.plate .fv{margin-bottom:-.05em}.dark .plate .fv{background-image:linear-gradient(175deg,#a51b3b 10%,#5f0a1d 80%)}.dark .plate .ref{color:#6d0019;opacity:.9}
 .stripe{position:absolute;left:0;right:0;bottom:0;height:22px;display:flex}.stripe i{flex:1}
 .sp .art{width:calc(600px*var(--k));height:calc(600px*var(--k))}
 .mem .art{width:560px;height:560px}.mem .art::before{opacity:var(--fl,1);inset:-34%;background:radial-gradient(closest-side at 50% 40%,rgba(255,190,100,.36) 0%,rgba(255,160,80,.15) 38%,rgba(255,150,70,.04) 70%,transparent 100%)}
@@ -256,7 +272,16 @@ def inner(s, src, layout=0):
         return 'light', None, (f'<div class="lab" data-a="fade">Düzgün cavab</div><div class="opts" style="margin-top:20px"><div class="op ok" data-a="pop"><b>{LETTERS[i]}</b><span>{E(s["options"][i])}</span></div></div>'
             f'<div class="box" data-a="up"><div class="lab">İzah</div><div class="expl">{E(s["explanation"])}</div></div>{ref(s)}')
     if k == 'hook':
-        return 'dark', s['kicker'], f'<div class="cv hk">{art(s["art"], src)}<div class="rule" data-a="rule"></div><h1 data-a="title">{E(s["text"])}</h1><div class="sub gold" data-a="fade">Cavabı videonun sonundadır</div></div>'
+        return 'dark', s['kicker'], f'<div class="cv hk">{art(s["art"], src)}<div class="rule" data-a="rule"></div><h1 data-a="title">{E(s["text"])}</h1><div class="sub gold" data-a="fade">{E(s.get("sub") or "Cavabı videonun sonundadır")}</div></div>'
+    if k == 'fact':  # one fact of a Reel; `at` picks the composition, so that no two neighbours look alike
+        i, n = s['at'], s['of']
+        v = s['value']; w = max(map(len, v.split())); c = '' if len(v) <= 4 else ('m' if len(v) <= 7 else ('s' if w <= 12 and len(v) <= 24 else 'xs'))
+        seg = '<div class="seg">' + ''.join('<i>' + ('<b></b>' if j < i else '<b data-a="fill"></b>' if j == i else '') + '</i>' for j in range(n)) + f'</div><div class="ctx" data-a="fade"><em>{i + 1}/{n}</em>{E(s["title"])}</div>'
+        val, txt = f'<div class="fv {c}" data-a="num">{E(v)}</div>', f'<div class="tx" data-a="up">{E(s["text"])}</div>{ref(s)}'
+        rule, pic, g = '<div class="rule" data-a="rule"></div>', art(s['art'], src), f'<div class="ghost">{i + 1}</div>'
+        lay = i % 4
+        body = [f'<div class="bd0">{val}{rule}{txt}</div>{pic}', f'{pic}<div class="bd0">{val}{rule}{txt}</div>', f'<div class="bd0">{pic}{val}{rule}{txt}</div>', f'{pic}<div class="plate" data-a="pop">{val}{txt}</div>'][lay]
+        return ('light', 'dark')[i % 2], None, f'<div class="fx f{lay}">{g}{seg}{body}</div>'
     if k == 'end':
         return 'dark', None, (f'<div class="center en"><img class="lg" data-a="pop" src="{FONTS}/logo.png"><h1 data-a="title">QanunHub</h1><div class="rule" data-a="rule"></div>'
             f'<div class="sub" data-a="up" style="margin-top:0">{E(s["text"])}</div><div class="go" data-a="pop">Profilə keç, izlə</div></div>')
@@ -285,7 +310,7 @@ def slide(s, src, idx=0, total=1, tall=False, layout=0, extra='', cls=''):
     hd = f'<div class="hd"><div class="brand"><img src="{FONTS}/logo.png">QanunHub</div>' + (f'<div class="pill">{E(kicker)}</div>' if kicker else '') + '</div>'
     stripe = '<div class="stripe"><i style="background:#00b5e2"></i><i style="background:#ef3340"></i><i style="background:#509e2f"></i></div>' if s['kind'] == 'special' else ''
     g = 'm' if theme == 'light' else 'g'
-    if theme == 'light' and s.get('art') and not cls and s['kind'] not in ('big', 'quote'):
+    if theme == 'light' and s.get('art') and not cls and s['kind'] not in ('big', 'quote', 'fact'):
         extra += f'<div class="mini">{art(s["art"], src)}</div>'
     return (f'<section class="slide {theme}{" tall" if tall else ""}{cls}" data-kind="{s["kind"]}"><div class="bg"><img src="{FONTS}/guilloche-{g}.svg"></div>'
             f'<div class="frame">{hd}<div class="main">{body}</div><div class="ft">{"" if mem else dots + right}</div></div>{stripe}{extra}</section>')
@@ -294,10 +319,10 @@ def slide(s, src, idx=0, total=1, tall=False, layout=0, extra='', cls=''):
 FIT_JS = """
 async function fitAll(){await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));
 for(const s of document.querySelectorAll('.slide')){const m=s.querySelector('.main');const tall=s.classList.contains('tall');
-const d=s.dataset.kind;let k=(d=='inst'||d=='feature')?(tall?1.4:1.26):d=='ranks'||d=='awards'?(tall?1.35:1.1):d=='hook'||d=='end'||d=='memorial'?1:d=='special'?(tall?1.15:1.06):d=='cover'?(tall?1.1:1.06):(tall?1.34:1.2);const set=()=>s.style.setProperty('--k',k);set();
-const over=()=>{const b=m.getBoundingClientRect();let h=0,w=0;for(const e of m.querySelectorAll('*')){const r=e.getBoundingClientRect();if(e.closest('.art')){if(e.className=='art')h=Math.max(h,r.bottom-(e.parentNode.className=='low'?14:60));continue}h=Math.max(h,r.bottom);if(e.className!='low')w=Math.max(w,r.right)}
-let top=1e9;for(const e of m.querySelectorAll(':scope>*,.cv>*')){const a=e.className=='art'?46:0;top=Math.min(top,e.getBoundingClientRect().top+a)}return h>b.bottom-4||w>b.right+1||top<b.top-1||[...m.querySelectorAll('h1,h2,.ctab,.stem')].some(e=>e.scrollWidth>e.clientWidth+(e.closest('.hero')?5:16))};
-while(over()&&k>.5){k-=.02;set()}s.dataset.k=k.toFixed(2)}document.body.dataset.ready=1}
+const d=s.dataset.kind;let k=(d=='inst'||d=='feature')?(tall?1.4:1.26):d=='ranks'||d=='awards'?(tall?1.35:1.1):d=='hook'||d=='end'||d=='memorial'?1:d=='fact'?1.12:d=='special'?(tall?1.15:1.06):d=='cover'?(tall?1.1:1.06):(tall?1.34:1.2);const set=()=>s.style.setProperty('--k',k);set();
+const over=()=>{const b=m.getBoundingClientRect();let h=0,w=0;for(const e of m.querySelectorAll('*:not(.fx):not(.ghost)')){const r=e.getBoundingClientRect();if(e.closest('.art')){if(e.className=='art')h=Math.max(h,r.bottom-(e.parentNode.className=='low'?14:60));continue}h=Math.max(h,r.bottom);if(e.className!='low')w=Math.max(w,r.right)}
+let top=1e9;for(const e of m.querySelectorAll(':scope>*,.cv>*,.fx>:not(.ghost)')){const a=e.className=='art'?46:0;top=Math.min(top,e.getBoundingClientRect().top+a)}return h>b.bottom-4||w>b.right+1||top<b.top-1||[...m.querySelectorAll('h1,h2,.ctab,.stem')].some(e=>e.scrollWidth>e.clientWidth+(e.closest('.hero')?5:16))};
+while(over()&&k>.5){k-=.02;set()}for(const e of s.querySelectorAll('.fv')){let f=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth&&f>40){f-=2;e.style.fontSize=f+'px'}}s.dataset.k=k.toFixed(2)}document.body.dataset.ready=1}
 """
 
 
